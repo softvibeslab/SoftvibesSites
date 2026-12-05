@@ -1,0 +1,41 @@
+{
+  "nicho": "salud",
+  "descripcion": "Médicos especialistas, clínicas y consultorios de ticket alto (cirugía, odontología, dermatología, psicología). Decisión íntima basada en confianza; en zonas turísticas, turismo médico bilingüe. Molde: Dra. Karla Duarte.",
+  "caso_molde": ["karla-duarte-cirujana", "analisis-fabiola"],
+  "fugas_tipicas": ["resenas_terreno_rentado", "agenda_rota", "wa_sin_texto", "marca_partida", "nap_inconsistente", "sin_precios", "gbp_sin_responder", "contenido_sin_sistema"],
+  "fuentes_prioritarias": ["doctoralia", "google_maps", "instagram", "facebook", "sitio_web", "youtube"],
+  "benchmark_queries": ["{especialidad} {ciudad}", "mejor {especialidad} {ciudad} opiniones", "{procedimiento} precio {ciudad}", "medical tourism {ciudad} {especialidad}"],
+  "secciones_landing": ["hero", "intent", "procedimientos", "credenciales", "prueba_social", "faq", "contacto"],
+  "pilares_contenido": ["educación del padecimiento (sin miedo)", "procedimiento explicado paso a paso", "mitos y preguntas incómodas", "detrás del consultorio / humano"],
+  "tiers_mxn": [2900, 5900, 9900],
+  "tiers_nombres": ["Valoración", "Tratamiento", "Alta total"],
+  "contadores": [
+    { "key": "doctoralia_opiniones", "label": "opiniones en Doctoralia" },
+    { "key": "maps_resenas", "label": "reseñas en Google" },
+    { "key": "instagram_seguidores", "label": "seguidores en Instagram" },
+    { "key": "facebook_seguidores", "label": "seguidores en Facebook" },
+    { "key": "instagram_publicaciones", "label": "publicaciones en Instagram" },
+    { "key": "anos_experiencia", "label": "años de experiencia" },
+    { "key": "cirugias_realizadas", "label": "procedimientos realizados" }
+  ],
+  "avatares": [
+    { "id": "paciente-urgido", "nombre": "Paciente local con molestia activa", "dolor": "Lleva meses posponiendo por pena o miedo; busca de noche desde el celular.", "detona": "Lenguaje sin prejuicios, WhatsApp directo con mensaje listo, respuesta rápida y discreta." },
+    { "id": "paciente-informada", "nombre": "Paciente que investiga y compara", "dolor": "Ya tiene diagnóstico; compara especialistas, credenciales y precios entre 3-5 opciones.", "detona": "Credenciales verificables, procedimiento explicado, precios 'desde $' y reseñas reales." },
+    { "id": "turista-medico", "nombre": "Paciente internacional (EUA/Canadá)", "dolar": true, "dolor": "El mismo procedimiento en su país cuesta 3-8×; teme calidad y logística a distancia.", "detona": "Sección en inglés, precios en USD, comparativa de ahorro y plan de viaje médico." }
+  ],
+  "kpis": ["valoraciones_agendadas", "leads_whatsapp", "tiempo_primera_respuesta", "resenas_en_dominio_propio"],
+  "paleta_default": { "primario": "#0F6E6E", "profundo": "#123A4A", "fondo": "#F7F3EC", "acento": "#FF6B5E", "tinta": "#15262B" },
+  "copy": {
+    "bilingue": true,
+    "hero_claim": "Atiende eso que llevas tiempo posponiendo, <em>con alguien que te explica todo.</em>",
+    "hero_sub": "Valoración honesta, procedimiento claro y acompañamiento antes, durante y después. Sin prejuicios y sin letras chiquitas.",
+    "cta_principal": "Agendar valoración",
+    "wa_text_default": "Hola, vi la página de {marca} y me gustaría agendar una valoración.",
+    "faq": [
+      { "q": "¿Cuánto cuesta la primera consulta?", "a": "El costo de la valoración se publica aquí mismo; en ella sale tu diagnóstico y un presupuesto cerrado del tratamiento, sin sorpresas." },
+      { "q": "¿Aceptan seguros de gastos médicos?", "a": "Trabajamos con los principales seguros; te ayudamos con la carta de autorización y el papeleo." },
+      { "q": "Me da pena mi padecimiento, ¿es normal?", "a": "Completamente. Es más común de lo que crees y aquí se trata con total discreción: consulta privada y cero juicios." },
+      { "q": "¿Atienden pacientes de fuera / internacionales?", "a": "Sí. Coordinamos valoración a distancia, fechas de viaje y recuperación para pacientes de otros estados y del extranjero." }
+    ]
+  }
+}

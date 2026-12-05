@@ -94,7 +94,7 @@ def wa_num(cfg):
 
 def wa_link(num, text):
     from urllib.parse import quote
-    return f"https://wa.me/{num}?text={quote(text)}" if num else "#"
+    return f"https://wa.me/{num}?text={quote(text)}" if num else ""
 
 def pick(d, keys):
     for k in keys:
@@ -105,11 +105,11 @@ def resolver_paleta(cfg, nicho):
     src = cfg.get("paleta") or cfg.get("paleta_sugerida") or {}
     dflt = nicho.get("paleta_default", {})
     return {
-        "primario": pick(src, ["primario", "leaf", "primary", "deep"]) or dflt.get("primario", "#0F3D36"),
-        "profundo": pick(src, ["profundo", "ink", "deep"]) or dflt.get("profundo", "#071D1A"),
+        "primario": pick(src, ["primario", "leaf", "primary", "deep", "dorado"]) or dflt.get("primario", "#0F3D36"),
+        "profundo": pick(src, ["profundo", "ink", "deep", "superficie"]) or dflt.get("profundo", "#071D1A"),
         "fondo":    pick(src, ["crema", "cream", "fondo", "bg"]) or dflt.get("fondo", "#F4F7F1"),
-        "acento":   pick(src, ["acento_cta", "acento", "gold", "sand", "accent"]) or dflt.get("acento", "#A18443"),
-        "tinta":    pick(src, ["tinta"]) or dflt.get("tinta", "#10201C"),
+        "acento":   pick(src, ["acento_cta", "acento", "gold", "dorado_claro", "dorado", "sand", "accent"]) or dflt.get("acento", "#A18443"),
+        "tinta":    pick(src, ["tinta", "papel", "hueso"]) or dflt.get("tinta", "#10201C"),
     }
 
 def normalizar_hallazgos(cfg):
@@ -139,7 +139,7 @@ def construir_contexto(cfg, nicho):
     for cdef in nicho.get("contadores", []):
         v = cifras.get(cdef["key"])
         if isinstance(v, (int, float)) and v > 0:
-            contadores.append({"n": int(v), "label": cdef["label"]})
+            contadores.append({"n": int(v), "n_fmt": f"{int(v):,}", "label": cdef["label"]})
         if len(contadores) >= 5: break
 
     productos = []
@@ -158,8 +158,9 @@ def construir_contexto(cfg, nicho):
 
     c = cfg.get("contacto", {})
     etiquetas = [("instagram", "Instagram"), ("facebook", "Facebook"), ("tiktok", "TikTok"), ("youtube", "YouTube"),
-                 ("linkedin_empresa", "LinkedIn"), ("linkedin_perfil", "LinkedIn"), ("google_maps", "Google Maps"),
-                 ("doctoralia", "Doctoralia"), ("sitio", "Sitio web")]
+                 ("linkedin_empresa", "LinkedIn"), ("linkedin_perfil", "LinkedIn"), ("linkedin_personal", "LinkedIn"),
+                 ("google_maps", "Google Maps"), ("doctoralia", "Doctoralia"), ("tripadvisor", "Tripadvisor"),
+                 ("sitio", "Sitio web")]
     redes, vistos = [], set()
     for k, label in etiquetas:
         v = c.get(k)
@@ -172,7 +173,9 @@ def construir_contexto(cfg, nicho):
     benchmark = cfg.get("benchmark", {})
     competidores = [x if isinstance(x, str) else x.get("nombre", "") for x in cfg.get("competidores", [])]
 
+    diseno = cfg.get("diseno_actual") or {}
     gancho = cfg.get("gancho") or (cfg.get("gancho_personalizacion", {}) or {}).get("principal", "")
+    if not isinstance(gancho, str): gancho = (gancho or {}).get("principal", "") if isinstance(gancho, dict) else ""
     deploy = cfg.get("deploy", {})
     return {
         "slug": cfg.get("slug", ""), "nombre": cfg.get("nombre", ""), "marca": marca,
@@ -186,11 +189,15 @@ def construir_contexto(cfg, nicho):
         "cta": copy.get("cta_principal", "Escríbenos"),
         "contadores": contadores, "productos": productos, "tiers": tiers, "redes": redes,
         "hallazgos": hallazgos, "n_hallazgos": len(hallazgos),
-        "fortalezas": cfg.get("fortalezas", []) or (cfg.get("diseno_actual", {}) or {}).get("fortalezas_list", []),
-        "fortalezas_txt": (cfg.get("diseno_actual", {}) or {}).get("fortalezas", ""),
+        "fortalezas": cfg.get("fortalezas", []) or (diseno.get("fortalezas_list", []) if isinstance(diseno, dict) else []),
+        "fortalezas_txt": diseno.get("fortalezas", "") if isinstance(diseno, dict) else "",
         "benchmark": benchmark, "competidores": competidores,
         "faq": copy.get("faq", []), "personas": cfg.get("personas", []),
         "gancho": gancho, "pendientes": cfg.get("pendientes", []),
+        "credenciales": cfg.get("credenciales", []),
+        "horario": cfg.get("horario", ""), "direccion": cfg.get("direccion", ""),
+        "instagram_url": c.get("instagram", ""),
+        "linkedin_url": c.get("linkedin_personal") or c.get("linkedin_perfil") or c.get("linkedin_empresa") or "",
         "demo_url": deploy.get("url_sitio", "../"), "analisis_url": deploy.get("url_analisis", ""),
         "wa_softvibes": WA_SOFTVIBES,
     }
