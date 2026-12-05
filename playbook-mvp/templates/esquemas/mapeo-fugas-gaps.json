@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "nota": "Mapeo fuga del embudo (playbook /chamba) → gap del catálogo AgenticOS (regla TPL-03). Una fuga verificada en analisis.json cuenta como señal de regla_deteccion del gap, con evidencia. Los gaps viven en AgenticOS-Skool/catalogo/gaps/.",
+  "fugas": {
+    "linktree_rentado":      { "nombre": "Link-in-bio rentado (Linktree u otro)", "gaps": ["gap-007"], "senal": "activo digital clave en terreno rentado" },
+    "wa_sin_texto":          { "nombre": "wa.me sin mensaje precargado", "gaps": ["gap-001"], "senal": "fricción de contacto por WhatsApp" },
+    "whatsapp_manual":       { "nombre": "Atención por WhatsApp 100% manual", "gaps": ["gap-001"], "senal": "horas diarias respondiendo a mano" },
+    "agenda_rota":           { "nombre": "Sin booking funcional / agenda rota", "gaps": ["gap-002", "gap-006"], "senal": "citas y seguimiento sin sistema" },
+    "marca_partida":         { "nombre": "Marca partida (dominios/handles/nombres múltiples)", "gaps": ["gap-005"], "senal": "identidad digital fragmentada" },
+    "nap_inconsistente":     { "nombre": "Nombre/dirección/teléfono inconsistentes", "gaps": ["gap-005"], "senal": "datos públicos contradictorios" },
+    "sin_gbp":               { "nombre": "Sin ficha de Google Business o sin verificar", "gaps": ["gap-005"], "senal": "invisible en búsqueda local" },
+    "gbp_sin_responder":     { "nombre": "Reseñas de Google sin responder", "gaps": ["gap-005"], "senal": "reputación desatendida" },
+    "resenas_terreno_rentado": { "nombre": "Reseñas/booking en plataforma de terceros (Doctoralia, etc.)", "gaps": ["gap-007"], "senal": "prueba social no capitaliza en dominio propio" },
+    "sin_precios":           { "nombre": "Cero transparencia de precios", "gaps": ["gap-003"], "senal": "embudo de ventas sin filtro de decisión" },
+    "catalogo_pdf":          { "nombre": "Catálogo/menú en PDF o Drive", "gaps": ["gap-004"], "senal": "contenido no indexable ni compartible" },
+    "contenido_sin_sistema": { "nombre": "Publica mucho con poco alcance / sin calendario", "gaps": ["gap-004"], "senal": "esfuerzo de contenido sin sistema" },
+    "sitio_lento_roto":      { "nombre": "Sitio lento, secciones 404 o carga en cliente", "gaps": ["gap-005"], "senal": "activo web degradado" },
+    "sin_seguimiento":       { "nombre": "Leads sin CRM ni seguimiento", "gaps": ["gap-003"], "senal": "prospección montaña rusa" },
+    "papeleo_manual":        { "nombre": "Alta de cliente/cotización/factura a mano", "gaps": ["gap-006"], "senal": "horas de papeleo por cliente" },
+    "datos_expuestos":       { "nombre": "Datos internos expuestos en HTML público", "gaps": ["gap-005"], "senal": "higiene técnica; urgente, no misión" },
+    "sin_contexto_ia":       { "nombre": "No usa IA o la usa sin contexto del negocio", "gaps": ["gap-007"], "senal": "gap raíz del diagnóstico" }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "nicho": "inmobiliaria",
+  "descripcion": "Brokers, asesores e inmobiliarias boutique. Ticket alto, decisión larga, bilingüe en zonas turísticas. El nicho más probado de Softvibes (13 clientes).",
+  "caso_molde": ["grupo-zamna-realty", "vivemar", "frank-hernandez", "valmadero"],
+  "fugas_tipicas": ["sin_gbp", "nap_inconsistente", "marca_partida", "wa_sin_texto", "catalogo_pdf", "contenido_sin_sistema", "sin_seguimiento", "sin_precios", "linktree_rentado"],
+  "fuentes_prioritarias": ["instagram", "google_maps", "facebook", "sitio_web", "tiktok", "youtube", "linkedin"],
+  "benchmark_queries": ["inmobiliaria {ciudad}", "{zona} departamentos en venta", "real estate {ciudad}", "broker {ciudad} reseñas"],
+  "secciones_landing": ["hero", "intent", "producto_estrella", "propiedades", "ecosistema", "equipo", "prueba_social", "faq", "contacto"],
+  "pilares_contenido": ["propiedades y avances de obra", "zona y lifestyle", "educación para comprar/invertir", "detrás de cámara / equipo"],
+  "tiers_mxn": [2500, 4900, 8900],
+  "tiers_nombres": ["Cimiento", "Estructura", "Llave en mano"],
+  "contadores": [
+    { "key": "facebook_opiniones", "label": "opiniones en Facebook" },
+    { "key": "maps_resenas", "label": "reseñas en Google" },
+    { "key": "instagram_seguidores", "label": "seguidores en Instagram" },
+    { "key": "facebook_seguidores", "label": "seguidores en Facebook" },
+    { "key": "propiedades_publicadas", "label": "propiedades publicadas" },
+    { "key": "tiktok_videos", "label": "videos en TikTok" },
+    { "key": "instagram_publicaciones", "label": "publicaciones en Instagram" }
+  ],
+  "avatares": [
+    { "id": "extranjero-inversionista", "nombre": "Inversionista extranjero (EUA/Canadá)", "dolar": true, "dolor": "No confía en comprar a distancia; teme fraudes y trámites en otro idioma.", "detona": "ROI claro en USD, proceso legal explicado, alguien local que responda rápido en inglés." },
+    { "id": "familia-local", "nombre": "Familia local que compra primera vivienda", "dolor": "Se pierde entre créditos, preventas y promesas; miedo a equivocarse.", "detona": "Acompañamiento paso a paso, opciones dentro de presupuesto, trato humano." },
+    { "id": "inversionista-patrimonial", "nombre": "Inversionista patrimonial MX", "dolor": "Tiene capital pero no tiempo; desconfía de brokers que solo empujan inventario.", "detona": "Números fríos (cap rate, plusvalía), inventario curado, gestión post-venta." }
+  ],
+  "kpis": ["leads_whatsapp", "visitas_agendadas", "tiempo_primera_respuesta", "citas_por_semana"],
+  "paleta_default": { "primario": "#0F3D36", "profundo": "#071D1A", "fondo": "#F4F7F1", "acento": "#A18443", "tinta": "#10201C" },
+  "copy": {
+    "bilingue": true,
+    "hero_claim": "Invierte en {ciudad} con quien vive aquí.",
+    "hero_sub": "Propiedades verificadas, números claros y acompañamiento antes, durante y después de las llaves.",
+    "cta_principal": "Quiero ver opciones",
+    "wa_text_default": "Hola {marca}, vi su página y me interesa conocer opciones de inversión en {ciudad}.",
+    "faq": [
+      { "q": "¿Puedo comprar si soy extranjero?", "a": "Sí. En zona restringida se usa fideicomiso bancario; te acompañamos en todo el trámite." },
+      { "q": "¿Qué costos extra debo considerar?", "a": "Escrituración (4–7%), fideicomiso si aplica y mantenimiento. Te damos el desglose real antes de apartar." },
+      { "q": "¿Las propiedades están verificadas?", "a": "Solo publicamos inventario con documentación revisada y desarrollador identificado." },
+      { "q": "¿Me ayudan a rentarla después?", "a": "Sí, administramos la propiedad y la renta si lo necesitas." }
+    ]
+  }
+}

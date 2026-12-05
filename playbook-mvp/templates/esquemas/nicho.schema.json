@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "softvibes/nicho.schema.json",
+  "title": "nicho.config.json — el ADN de un nicho (T1)",
+  "type": "object",
+  "required": ["nicho", "fugas_tipicas", "fuentes_prioritarias", "secciones_landing", "tiers_mxn", "contadores", "avatares"],
+  "properties": {
+    "nicho": { "type": "string", "enum": ["inmobiliaria", "salud", "restaurante", "belleza", "consultor", "creador", "comercio", "b2b"] },
+    "descripcion": { "type": "string" },
+    "caso_molde": { "type": "array", "items": {"type": "string"}, "description": "clientes reales de los que nace el template" },
+    "fugas_tipicas": { "type": "array", "items": { "type": "string" }, "description": "claves de mapeo-fugas-gaps.json, en orden de frecuencia en el nicho" },
+    "fuentes_prioritarias": { "type": "array", "items": { "enum": ["instagram", "facebook", "tiktok", "google_maps", "sitio_web", "linkedin", "youtube", "doctoralia", "tripadvisor", "linkinbio", "soundcloud"] } },
+    "benchmark_queries": { "type": "array", "items": {"type": "string"}, "description": "con placeholders {ciudad} {zona} {marca}" },
+    "secciones_landing": { "type": "array", "items": {"type": "string"} },
+    "pilares_contenido": { "type": "array", "items": {"type": "string"} },
+    "tiers_mxn": { "type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3, "description": "default si el cliente no trae tiers propios" },
+    "tiers_nombres": { "type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3 },
+    "contadores": { "type": "array", "items": { "type": "object", "required": ["key", "label"], "properties": { "key": {"type": "string", "description": "clave de cifras_reales"}, "label": {"type": "string"} } }, "description": "qué cifras mostrar como contadores animados, en orden de preferencia (se muestran las primeras 4-5 presentes)" },
+    "avatares": { "type": "array", "items": { "type": "object", "required": ["id", "nombre"], "properties": { "id": {"type": "string"}, "nombre": {"type": "string"}, "dolor": {"type": "string"}, "detona": {"type": "string"} } } },
+    "kpis": { "type": "array", "items": {"type": "string"} },
+    "paleta_default": { "type": "object", "description": "tokens primario/profundo/fondo/acento/tinta si el cliente no trae paleta" },
+    "copy": { "type": "object", "description": "frases base del nicho: hero_claim, cta_principal, faq[{q,a}], bilingue(bool)" }
+  }
+}
