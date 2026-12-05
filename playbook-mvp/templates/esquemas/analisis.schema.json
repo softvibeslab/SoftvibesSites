@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "softvibes/analisis.schema.json",
+  "title": "Contrato analisis.json — extensión de cliente.config.json (T1)",
+  "description": "Salida del squad de análisis (/chamba pasos 0-2). Compatible con los cliente.config.json existentes (Karla = referencia). Lo nuevo: nicho_detectado, avatar_probable, inventario_activos, y hallazgos[].gap_ref para alimentar el motor de misiones de AgenticOS.",
+  "type": "object",
+  "required": ["slug", "nombre", "marca", "nicho", "ciudad", "contacto", "cifras_reales", "hallazgos"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "nombre": { "type": "string" },
+    "marca": { "type": "string" },
+    "nicho": { "type": "string", "description": "texto libre como hoy" },
+    "nicho_detectado": { "type": "string", "enum": ["inmobiliaria", "salud", "restaurante", "belleza", "consultor", "creador", "comercio", "b2b", "otro"], "description": "NUEVO: clave del template a usar" },
+    "avatar_probable": { "type": "string", "description": "NUEVO: id de avatar del nicho.config (ej. extranjero-inversionista)" },
+    "ciudad": { "type": "string" },
+    "personas": { "type": "array", "items": { "type": "object", "properties": { "nombre": {"type": "string"}, "cargo": {"type": "string"}, "instagram": {"type": "string"}, "foto": {"type": "string"} }, "required": ["nombre"] } },
+    "contacto": {
+      "type": "object",
+      "properties": {
+        "whatsapp": { "type": "string", "description": "formato +52 XX XXXX XXXX o 52XXXXXXXXXX" },
+        "telefono": { "type": "string" }, "email": { "type": "string" },
+        "sitio": { "type": "string" }, "sitios": { "type": "array", "items": {"type": "string"} },
+        "instagram": { "type": "string" }, "facebook": { "type": "string" }, "tiktok": { "type": "string" },
+        "linkedin_perfil": { "type": "string" }, "linkedin_empresa": { "type": "string" },
+        "youtube": {}, "doctoralia": { "type": "string" }, "google_maps": { "type": "string" }
+      }
+    },
+    "cifras_reales": { "type": "object", "description": "cifras públicas verificadas; claves estándar: instagram_seguidores, instagram_publicaciones, facebook_seguidores, facebook_opiniones, tiktok_seguidores, tiktok_videos, maps_resenas, maps_rating…", "additionalProperties": true },
+    "diseno_actual": { "type": "object" },
+    "hallazgos": {
+      "type": "array", "minItems": 3,
+      "items": {
+        "anyOf": [
+          { "type": "string", "description": "forma corta (estilo Zamna); render.py la normaliza" },
+          { "type": "object", "required": ["titulo", "detalle", "solucion"],
+            "properties": {
+              "icono": { "type": "string" }, "titulo": { "type": "string" }, "detalle": { "type": "string" },
+              "evidencia": { "type": "string" }, "solucion": { "type": "string" },
+              "fuga_tipo": { "type": "string", "description": "NUEVO: clave de mapeo-fugas-gaps.json (ej. linktree_rentado)" },
+              "gap_ref": { "type": "string", "pattern": "^gap-[0-9]{3}$", "description": "NUEVO: gap del catálogo AgenticOS que esta fuga evidencia" }
+            } }
+        ]
+      }
+    },
+    "inventario_activos": {
+      "type": "array",
+      "description": "NUEVO (estandariza lo que hoy solo tiene Cisne Negro): tabla por fuente",
+      "items": { "type": "object", "required": ["fuente", "estado"],
+        "properties": { "fuente": {"type": "string"}, "url": {"type": "string"}, "estado": {"enum": ["activo", "abandonado", "rentado", "inexistente", "roto"]}, "cobertura": {"type": "string"}, "notas": {"type": "string"} } }
+    },
+    "benchmark": { "type": "object", "properties": { "patrones_ganadores": {"type": "array"}, "huecos_diferenciacion": {"type": "array"} } },
+    "competidores": { "type": "array", "items": { "anyOf": [ {"type": "string"}, {"type": "object"} ] } },
+    "paleta": { "type": "object", "description": "tokens libres; render.py resuelve primario/profundo/fondo/acento por preferencia" },
+    "paleta_sugerida": { "type": "object" },
+    "productos_estrella": { "type": "array", "items": { "anyOf": [ {"type": "string"}, {"type": "object", "properties": {"nombre": {"type": "string"}, "detalle": {"type": "string"}, "desde": {"type": "string"}, "img": {"type": "string"}}} ] } },
+    "gancho": { "type": "string" },
+    "gancho_personalizacion": { "type": "object" },
+    "tiers_mxn": { "type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3 },
+    "fortalezas": { "type": "array", "items": {"type": "string"}, "description": "para la sección 'lo que ya hacen bien' (estilo Zamna)" },
+    "pendientes": { "type": "array", "items": {"type": "string"} },
+    "deploy": { "type": "object" },
+    "estado_pipeline": { "type": "string" }
+  }
+}
