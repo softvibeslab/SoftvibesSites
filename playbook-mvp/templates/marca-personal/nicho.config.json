@@ -1,0 +1,43 @@
+{
+  "nicho": "marca-personal",
+  "descripcion": "Consultores, conferencistas, mentores y marcas personales B2B (ventas, liderazgo, negocios). Venden autoridad: el embudo convierte contenido y escenarios en contratos de empresa. Molde: José Fuentes Baldwin.",
+  "caso_molde": ["jose-fuentes-baldwin", "mario-villanueva"],
+  "fugas_tipicas": ["marca_partida", "linktree_rentado", "wa_sin_texto", "contenido_sin_sistema", "sin_precios", "sin_seguimiento", "sitio_lento_roto", "sin_contexto_ia"],
+  "fuentes_prioritarias": ["linkedin", "instagram", "facebook", "youtube", "sitio_web", "amazon"],
+  "benchmark_queries": ["conferencista {tema} México", "consultor {tema} {ciudad}", "curso {tema} empresas", "speaker {tema} LATAM"],
+  "secciones_landing": ["hero", "intent", "servicios", "trayectoria", "prueba_social", "faq", "contacto"],
+  "pilares_contenido": ["método propio (frameworks con nombre)", "casos y resultados de clientes", "opinión sobre la industria", "detrás del escenario / persona"],
+  "tiers_mxn": [2900, 5900, 9900],
+  "tiers_nombres": ["Presencia", "Autoridad", "Ecosistema"],
+  "contadores": [
+    { "key": "linkedin_seguidores", "label": "seguidores en LinkedIn" },
+    { "key": "ig_seguidores", "label": "seguidores en Instagram" },
+    { "key": "instagram_seguidores", "label": "seguidores en Instagram" },
+    { "key": "youtube_suscriptores", "label": "suscriptores en YouTube" },
+    { "key": "fb_seguidores", "label": "seguidores en Facebook" },
+    { "key": "facebook_seguidores", "label": "seguidores en Facebook" },
+    { "key": "conferencias_impartidas", "label": "conferencias impartidas" },
+    { "key": "ig_posts", "label": "publicaciones en Instagram" },
+    { "key": "instagram_publicaciones", "label": "publicaciones en Instagram" }
+  ],
+  "avatares": [
+    { "id": "director-comercial", "nombre": "Director comercial / RH que contrata conferencias", "dolor": "Necesita resultados medibles del evento, no un show motivacional que se olvida el lunes.", "detona": "Método con nombre, agenda del entrenamiento, testimonios de empresas, brief descargable." },
+    { "id": "profesionista-ambicioso", "nombre": "Vendedor o líder en crecimiento", "dolor": "Consume el contenido gratis pero no sabe cuál es el siguiente paso para trabajar con él.", "detona": "Escalera clara: libro → curso → mentoría, con precios visibles y un primer paso barato." },
+    { "id": "organizador-eventos", "nombre": "Organizador de eventos y congresos", "dolor": "Arma el cartel con meses de anticipación; necesita speaker kit, temas y logística en una página.", "detona": "Speaker kit descargable, videos en escenario, temas de conferencia con duración, contacto directo." }
+  ],
+  "kpis": ["leads_corporativos", "descargas_speaker_kit", "ventas_curso_libro", "menciones_metodo"],
+  "paleta_default": { "primario": "#C9A24B", "profundo": "#17171C", "fondo": "#0D0D0F", "acento": "#E8C876", "tinta": "#F5F0E6" },
+  "copy": {
+    "bilingue": false,
+    "hero_claim": "Los equipos que venden más no tienen suerte: <em>tienen método.</em>",
+    "hero_sub": "Conferencias, mentoría y consultoría con un método probado — para equipos que ya no quieren depender del talento individual.",
+    "cta_principal": "Hablemos de tu equipo",
+    "wa_text_default": "Hola {nombre}, me interesa llevar una conferencia o mentoría a mi equipo.",
+    "faq": [
+      { "q": "¿Qué formato tienen las conferencias?", "a": "Desde keynote de 60-90 minutos hasta entrenamiento de medio día; siempre con ejercicios aplicables al pipeline real del equipo." },
+      { "q": "¿Trabajas con equipos chicos o solo empresas grandes?", "a": "Ambos. El método se adapta: hay mentoría individual, grupal y programas in-company." },
+      { "q": "¿Qué resultados puedo esperar?", "a": "Se definen métricas antes de empezar (cierres, conversión, actividad) y se mide contra ellas. Sin promesas mágicas." },
+      { "q": "¿Cómo empiezo sin arriesgar presupuesto?", "a": "Por el escalón bajo de la escalera: el libro o una sesión diagnóstico. Si el método te hace clic, subimos." }
+    ]
+  }
+}

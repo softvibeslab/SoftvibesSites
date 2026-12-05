@@ -35,7 +35,7 @@ templates/
 │   ├── analisis.schema.json    ← contrato del análisis (extiende cliente.config.json)
 │   ├── nicho.schema.json       ← contrato de nicho.config.json
 │   └── mapeo-fugas-gaps.json   ← 17 fugas del playbook → gaps del catálogo AgenticOS
-└── <nicho>/                ← un directorio por nicho (hoy: inmobiliaria)
+└── <nicho>/                ← un directorio por nicho
     ├── nicho.config.json       ← ADN del nicho: fugas típicas, contadores, tiers, FAQ, avatares, paleta default
     ├── landing.template.html
     ├── analisis.template.html
@@ -43,6 +43,17 @@ templates/
     ├── avatares.md             ← avatares del nicho para elegir ángulo de copy
     └── outreach.template.md    ← cadencia de 14 días (borradores; los envía Roger, nunca el agente)
 ```
+
+## Nichos disponibles
+
+| Nicho | Caso molde | Tema visual | Probado con |
+|---|---|---|---|
+| `inmobiliaria` | Grupo Zamna / Vivemar | Claro (verde/dorado) | `grupo-zamna-realty` |
+| `salud` | Dra. Karla Duarte | Claro (petróleo/coral) | `karla-duarte-cirujana` |
+| `restaurante` | Cisne Negro Cervecería | Oscuro cálido (ámbar) | config de prueba con datos públicos verificados de Cisne Negro |
+| `marca-personal` | José Fuentes Baldwin | Oscuro premium (negro/dorado) | `jose-fuentes-baldwin` (config pre-revisión) |
+
+Notas de diseño: `salud` agrega sección de **credenciales verificables**; `restaurante` agrega **horario + dirección** (campos `horario`/`direccion` del config) y JSON-LD `Restaurant`; `marca-personal` funciona **sin WhatsApp** (si `contacto.whatsapp` falta o es `[PENDIENTE]`, los CTAs caen a LinkedIn/Instagram DM) y usa JSON-LD `Person`. Las paletas oscuras de clientes (claves `dorado`, `hueso`, `papel`, `superficie`) se resuelven solas.
 
 ## Contrato de entrada
 

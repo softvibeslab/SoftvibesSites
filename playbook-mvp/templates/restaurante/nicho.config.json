@@ -1,0 +1,41 @@
+{
+  "nicho": "restaurante",
+  "descripcion": "Restaurantes, bares, cervecerías y taprooms. Negocio local de visita recurrente: la batalla se gana en Google Maps, el menú visible y la reserva sin fricción. Molde: Cisne Negro Cervecería.",
+  "caso_molde": ["cisne-negro-cerveceria", "malandra", "caiman-tugurio"],
+  "fugas_tipicas": ["gbp_sin_responder", "catalogo_pdf", "wa_sin_texto", "nap_inconsistente", "contenido_sin_sistema", "linktree_rentado", "sitio_lento_roto", "marca_partida"],
+  "fuentes_prioritarias": ["google_maps", "instagram", "facebook", "tiktok", "sitio_web", "tripadvisor"],
+  "benchmark_queries": ["{giro} {ciudad}", "mejores restaurantes {ciudad}", "{giro} cerca de mí {ciudad}", "donde tomar algo en {ciudad}"],
+  "secciones_landing": ["hero", "intent", "menu_estrella", "experiencia", "prueba_social", "faq", "contacto_horario"],
+  "pilares_contenido": ["el producto (platos/cervezas con historia)", "la experiencia y el lugar", "eventos y comunidad", "detrás de la barra / cocina"],
+  "tiers_mxn": [1900, 3900, 6900],
+  "tiers_nombres": ["Barra", "Taproom", "Casa llena"],
+  "contadores": [
+    { "key": "maps_resenas", "label": "reseñas en Google" },
+    { "key": "instagram_seguidores", "label": "seguidores en Instagram" },
+    { "key": "facebook_seguidores", "label": "seguidores en Facebook" },
+    { "key": "tiktok_seguidores", "label": "seguidores en TikTok" },
+    { "key": "maps_fotos", "label": "fotos en Google Maps" },
+    { "key": "instagram_publicaciones", "label": "publicaciones en Instagram" },
+    { "key": "productos_carta", "label": "opciones en la carta" }
+  ],
+  "avatares": [
+    { "id": "local-recurrente", "nombre": "El local de cada semana", "dolor": "Quiere saber qué hay hoy (menú, evento, horario) sin llamar; si no lo encuentra, va a otro lado.", "detona": "Menú web actualizado, horario correcto en Google, historias con lo de hoy." },
+    { "id": "explorador-foodie", "nombre": "El explorador que descubre lugares", "dolor": "Decide por reseñas y fotos; una ficha de Google pobre o un Tripadvisor 'cerrado' lo espanta.", "detona": "4.5★ visibles, fotos apetitosas recientes, respuestas del dueño, la historia del lugar." },
+    { "id": "organizador-celebraciones", "nombre": "El que organiza la celebración del grupo", "dolor": "Necesita cotizar y apartar para 8-30 personas sin que lo truenen por teléfono.", "detona": "WhatsApp directo con mensaje listo, paquete de eventos claro, respuesta el mismo día." }
+  ],
+  "kpis": ["reservas_whatsapp", "direcciones_solicitadas_maps", "resenas_nuevas_mes", "respuestas_del_dueno"],
+  "paleta_default": { "primario": "#C98A3B", "profundo": "#0B0906", "fondo": "#14100C", "acento": "#E4B04A", "tinta": "#F3EADB" },
+  "copy": {
+    "bilingue": false,
+    "hero_claim": "Hecho en {ciudad}, <em>para la gente de {ciudad}.</em>",
+    "hero_sub": "Ven por lo que ya conoces, descubre lo que preparamos esta semana y aparta tu mesa sin llamadas.",
+    "cta_principal": "Reservar por WhatsApp",
+    "wa_text_default": "Hola {marca}, quiero reservar una mesa.",
+    "faq": [
+      { "q": "¿Necesito reservar?", "a": "Entre semana normalmente hay lugar; viernes y sábado conviene apartar por WhatsApp, sobre todo para grupos." },
+      { "q": "¿Puedo ir con niños o con mi perro?", "a": "Consulta nuestra política familiar y pet friendly; te la confirmamos por WhatsApp en un mensaje." },
+      { "q": "¿Hacen eventos privados o para grupos?", "a": "Sí: cumpleaños, despedidas y eventos de empresa. Escríbenos cuántos son y la fecha, y te cotizamos el mismo día." },
+      { "q": "¿Dónde me estaciono?", "a": "Te mandamos por WhatsApp las opciones de estacionamiento más cercanas y cómo llegar sin vueltas." }
+    ]
+  }
+}
