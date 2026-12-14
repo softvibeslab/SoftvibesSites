@@ -44,8 +44,658 @@
           "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2"
         }
       ]
+    },
+    {
+      "id": "rappi-1821294",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Taco de Huevo con Chorizo",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821294.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821294.webp",
+          "download_status": "downloaded",
+          "sha256": "28285e1bb1b936f44bfd90098783ce89ac2e4a96c9adf5c284abd1e42bfed4a6"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821326",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Tacos de Pollo",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821326.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821326.webp",
+          "download_status": "downloaded",
+          "sha256": "2a9807a46de0edeaa36c8ea045f6655e876f67d482b68ae1544fbee6712c5e1c"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821140",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Tacos de Arrachera",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821140.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821140.webp",
+          "download_status": "downloaded",
+          "sha256": "9804173a4304d4f006512235a292abaac9ff2e82453f505e14100f9e82fa7494"
+        }
+      ]
+    },
+    {
+      "id": "rappi-23666825",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "reference_image_excluded"
+      ],
+      "alt": "Burrito vegetariano",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "reference_image_excluded",
+      "assets": [
+        {
+          "id": "rappi-23666825.webp",
+          "kind": "image",
+          "local_path": "media/rappi-23666825.webp",
+          "download_status": "downloaded",
+          "sha256": "8573af5908d8cb8b9091a6148a7b763c146cac0d4c303ef1143191f9e5c9816a"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821342",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Avocado Toast",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821342.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821342.webp",
+          "download_status": "downloaded",
+          "sha256": "8b6702fffbcdc0541d1c16f95932398c40732c34f5c1efc7a4a6cf63ce4f2243"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821172",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "reference_image_excluded"
+      ],
+      "alt": "Enfrijoladas",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "reference_image_excluded",
+      "assets": [
+        {
+          "id": "rappi-1821172.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821172.webp",
+          "download_status": "downloaded",
+          "sha256": "2d0826b558622a001f8a85dc846abdfa3e166052f3744a00bf500892dfceacba"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821153",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Enchiladas Suizas",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821153.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821153.webp",
+          "download_status": "downloaded",
+          "sha256": "a1440879202d0bc465c444d76adb041c261e39191f8dee4fce398fba177bd44e"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821230",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Burrito de Huevo Revuelto con Salchicha",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821230.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821230.webp",
+          "download_status": "downloaded",
+          "sha256": "1d6e550e27515100a0f17c68fc139f54918348315df7c39e55c80f4626d21fc8"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821213",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Hotcakes con Tocino",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821213.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821213.webp",
+          "download_status": "downloaded",
+          "sha256": "53b77e0dcc6fb484e6e07260db74300d3fb7ec53928c3c27404d29b116325377"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821276",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Waffles con Tocino",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821276.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821276.webp",
+          "download_status": "downloaded",
+          "sha256": "4942f0b07a7abcad6afb8ae2f07f4e8b33c36c27ef2aee3175cb2db554701c8b"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821214",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Pan Francés con Tocino",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821214.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821214.webp",
+          "download_status": "downloaded",
+          "sha256": "312c31a5fb339ecdd39164a5ffbdec43621cac58f7ec3cdc6fff693371670639"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821356",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Huevos Rancheros Cazuela",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821356.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821356.webp",
+          "download_status": "downloaded",
+          "sha256": "9fbcdbed678c025b9b0020fa46d539c7fa25a0a2445578d41896a5fecd812042"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821216",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Huevos a la Mexicana con Espinacas",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821216.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821216.webp",
+          "download_status": "downloaded",
+          "sha256": "a7031b10809bbf8fc1eb706ad30c091fab6438e7e1ad0d03386b8cd11dde86c4"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821154",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Huevos a la Mexicana con Chorizo",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821154.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821154.webp",
+          "download_status": "downloaded",
+          "sha256": "328778fa80e74f8ff6b37fec2a466f82e18de0e5d8c0a905e576c55c4329e022"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821173",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "reference_image_excluded"
+      ],
+      "alt": "Tacos de Huevo Entomatado",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "reference_image_excluded",
+      "assets": [
+        {
+          "id": "rappi-1821173.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821173.webp",
+          "download_status": "downloaded",
+          "sha256": "b1454a7c6251c9ad679ceb169d7c82b94a8139d378f05c4bf9265352a3cfd875"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821151",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Sándwich Scuba",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821151.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821151.webp",
+          "download_status": "downloaded",
+          "sha256": "d47717c7bb42980b6c85455701f88c4d79d8e286c7df3b0567a001bfa38b1c56"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821235",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Sándwich Vegetariano",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821235.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821235.webp",
+          "download_status": "downloaded",
+          "sha256": "4d78515d9f1c2bed0ddd747024e3a36c4db96ab01402a16bcce64bb5f7408ee6"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821161",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Hamburguesa",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821161.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821161.webp",
+          "download_status": "downloaded",
+          "sha256": "189d86b87c78990aa145b003eedf87dd13ab8e2fb6cb9e7af29e0257294b7d0f"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821282",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Bowl Mango y Chía",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821282.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821282.webp",
+          "download_status": "downloaded",
+          "sha256": "577f0cbe850857612a94aaaf8221779083c1883c0a4ad22d14be3b6371bc37af"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821221",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Bowl Frutos Rojos y Plátano",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821221.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821221.webp",
+          "download_status": "downloaded",
+          "sha256": "fe313fc7fb2e4ee4b90d88c15225d2720e5b8911129a83139617980c336c02a1"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821340",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Pan de Plátano",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821340.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821340.webp",
+          "download_status": "downloaded",
+          "sha256": "2a52c1908688c61a0d927a8b735576fe16368e16e4f5d629c2b1374cddedd7f9"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821357",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "reference_image_excluded"
+      ],
+      "alt": "Jugo de Naranja",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "reference_image_excluded",
+      "assets": [
+        {
+          "id": "rappi-1821357.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821357.webp",
+          "download_status": "downloaded",
+          "sha256": "90d5b1cc0e3d32a028d5b0edf4d7805b92c7bdbe2f42e736fd171e90dc184d75"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821143",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "reference_image_excluded"
+      ],
+      "alt": "Jugo Verde",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "reference_image_excluded",
+      "assets": [
+        {
+          "id": "rappi-1821143.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821143.webp",
+          "download_status": "downloaded",
+          "sha256": "9452540dd2527b808b1528b70d0430a06018865b00f6ff47fd5675cd106f6a58"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821184",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Agua Fresca Horchata Espresso",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821184.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821184.webp",
+          "download_status": "downloaded",
+          "sha256": "03ee485c1d2f49196e0cff862a0837f4c4fb03aae92445eecd47296b7f68de29"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821178",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Cappuccino Caliente",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821178.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821178.webp",
+          "download_status": "downloaded",
+          "sha256": "7179d21793f459747e4f7c76019abe62da053f31db88ec99b9a7e9484266686a"
+        }
+      ]
+    },
+    {
+      "id": "rappi-1821334",
+      "post_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "menu",
+        "rappi",
+        "catalog_photo_reviewed"
+      ],
+      "alt": "Café Americano",
+      "rights_status": "pending_review",
+      "usage_scope": "brand demo requested by user; commercial rights pending owner validation",
+      "visual_review": "catalog_photo_reviewed",
+      "assets": [
+        {
+          "id": "rappi-1821334.webp",
+          "kind": "image",
+          "local_path": "media/rappi-1821334.webp",
+          "download_status": "downloaded",
+          "sha256": "7ee34ef80c45543b5bffdf6a1ec72a117ffa55a6a9ab13eedac15509f8790f06"
+        }
+      ]
     }
   ],
-  "coverage": "2 imágenes primarias, 4 PDF; intentos sociales fallidos documentados",
+  "coverage": "2 imágenes primarias + 26 imágenes del catálogo Rappi Playa revisadas; 5 referenciales excluidas del sitio; 4 PDF oficiales.",
   "rights_status": "pending_review"
 }

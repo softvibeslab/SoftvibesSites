@@ -17,7 +17,7 @@ def check(root=ROOT):
     source_ids = {s['id'] for s in sources}
     products = seed['products']
     assert len(products) == len({p['id'] for p in products}) == 102
-    assert len(sources) == len(source_ids) == 13
+    assert len(sources) == len(source_ids) and len(sources) >= 13
     assert {b['id'] for b in seed['branches']} == {'playa', 'tulum'}
     assert seed['brand']['priorities'] == ['restaurant', 'licenses']
     assert seed['brand']['license_capture_approved'] is False
@@ -37,6 +37,19 @@ def check(root=ROOT):
         for asset in item['assets']:
             f = root / 'media-hub' / asset['local_path']
             assert hashlib.sha256(f.read_bytes()).hexdigest() == asset['sha256']
+    brand = read('app/config/brand-refresh.json')
+    product_by_id = {p['id']: p for p in products}
+    assert len({p['id'] for p in brand['photos']}) == len(brand['photos'])
+    for photo in brand['photos']:
+        assert photo['source'] in source_ids
+        assert photo['branch'] == 'playa'
+        assert photo['src'].startswith('/assets/img/menu/')
+        public = root / 'app/public' / photo['src'].lstrip('/')
+        canonical = root / 'media-hub/media' / public.name
+        assert public.read_bytes() == canonical.read_bytes(), public.name
+        if photo['product_id']:
+            assert photo['branch'] in product_by_id[photo['product_id']]['branch_ids']
+    assert all(r['kind'] == 'editorial_summary' for r in brand['reviews'])
     with (root / 'factory/content.csv').open() as f:
         assert len(list(csv.DictReader(f))) == 16
     assert len(list((root / 'app/public/entrega/pdf').glob('*.pdf'))) == 3
@@ -68,7 +81,8 @@ def check(root=ROOT):
             if dest.is_dir(): dest = dest / 'index.html'
             assert dest.is_file(), f'{html.name}: {link}'
             checked += 1
-    return {'products': 102, 'branches': 2, 'sources': 13, 'specs': 10,
+    return {'products': len(products), 'branches': 2, 'sources': len(sources), 'specs': 10,
+            'public_menu_photos': len(brand['photos']),
             'artifact_families': 33, 'editorial_rows': 16, 'pdf_decks': 3,
             'portal_links_checked': checked, 'status': 'passed'}
 

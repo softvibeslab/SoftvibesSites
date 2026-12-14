@@ -2,19 +2,24 @@
 
 ## Dirección visual aplicada
 
-La marca pública usa blanco, negro y una yema amarilla/naranja. La propuesta conserva esos rasgos y añade crema cálida, verde suave y tipografía editorial. La fotografía de fachada sitúa al visitante en Playa; no se presenta una foto de Playa como evidencia de Tulum. El huevo vectorial es una ilustración original de interfaz, no una foto de producto.
+Se usa el logotipo original con sus bloques negros, letras blancas y yemas amarillas. La extensión tropical toma el verde de las palmas, la palapa y la retícula de azulejo del local. La tipografía de titulares es gruesa y condensada; se elimina la cursiva editorial como rasgo principal. No se atribuye esta propuesta a un manual corporativo recibido.
 
 | Token | Valor | Uso |
 |---|---|---|
-| Fondo | #F7F3E8 | Lectura y descanso |
-| Tinta | #242720 | Texto, navegación, acciones |
-| Yema | #FFB331 | Acentos y llamadas principales |
-| Terracota | #D95A26 | Énfasis editorial |
-| Verde | #DCE4C8 | Ubicaciones, estados suaves |
-| Blanco | #FFFDF8 | Tarjetas y formularios |
-| Tipografía | Arial/Helvetica + Georgia | Disponible localmente, sin descarga de fuentes |
+| Crema | #FAF6EA | Fondo y lectura |
+| Tinta | #171C18 | Texto, logo y contraste |
+| Yema | #FFBD38 | CTA y pedidos oficiales |
+| Palma | #234D39 | Ambiente, titulares y superficies |
+| Acento | #A5411B | Detalles y foco |
+| Verde claro | #DFE9CC | Estados y fondos suaves |
+| Blanco cálido | #FFFDF6 | Tarjetas |
+| Tipografía | Impact / Arial Black + Arial | Titulares contundentes y lectura sin descargas externas |
 
-Portada: promesa → menú → ubicación → licencias → canales. Menú: sede antes de producto, categorías horizontales, búsqueda, precio y personalización. Licencias: proceso antes de formulario, con una explicación clara de qué sucede al guardar.
+Portada: antojo y ubicación → reputación fechada → tres platos por sede → ambiente de Playa y platos dulces → reseñas atribuidas → pedidos oficiales → sedes → licencias → FAQ. Las fotos del catálogo de Rappi Playa se identifican como tales; cinco imágenes marcadas como referenciales se excluyen. 17 productos tienen fotografía vinculada por ID y sede, sin reemplazar el precio del PDF.
+
+Menú: sede antes de producto, categorías, búsqueda sin sensibilidad a acentos, filtro «con foto», imagen o alternativa neutral, precio y personalización. Tulum conserva su carta sin fotos prestadas de Playa. Carrito y solicitudes siguen en demostración; Rappi y WhatsApp son enlaces externos de compra real.
+
+Más detalle y trazabilidad: [Rediseño y reputación](11-rediseno-marca.md).
 
 ## Mapa de rutas
 

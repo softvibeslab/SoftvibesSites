@@ -1,0 +1,355 @@
+{
+  "source_url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+  "observed_at": "2026-12-14",
+  "capture": "Visible public menu, Chrome saved page; product image metadata only. No account data.",
+  "products": [
+    {
+      "id": 1821275,
+      "storeId": 1923210872,
+      "title": "Paquete Pareja",
+      "imageURL": "https://images.rappi.com.mx/products/59c73ae3-05d1-4903-a4ed-152ca1a6c0dc.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821294,
+      "storeId": 1923210872,
+      "title": "Taco de Huevo con Chorizo",
+      "imageURL": "https://images.rappi.com.mx/products/66984bc9-fcfb-4205-bd11-7c352f80defa.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821326,
+      "storeId": 1923210872,
+      "title": "Tacos de Pollo",
+      "imageURL": "https://images.rappi.com.mx/products/f56305fc-a299-4c4a-9764-61a61319bab2.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821140,
+      "storeId": 1923210872,
+      "title": "Tacos de Arrachera",
+      "imageURL": "https://images.rappi.com.mx/products/4fbbd9ed-4f4a-44a0-81dc-3bcb621bede7.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 23666825,
+      "storeId": 1923210872,
+      "title": "Burrito vegetariano",
+      "imageURL": "https://images.rappi.com.mx/products/c6ceece72ebc4b4793ddac82eaa6ca95.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821342,
+      "storeId": 1923210872,
+      "title": "Avocado Toast",
+      "imageURL": "https://images.rappi.com.mx/products/e4488cee-212d-4031-bf79-e28d059eaf51.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821209,
+      "storeId": 1923210872,
+      "title": "Combo Chilaquiles",
+      "imageURL": "https://images.rappi.com.mx/products/59c73ae3-05d1-4903-a4ed-152ca1a6c0dc.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821172,
+      "storeId": 1923210872,
+      "title": "Enfrijoladas",
+      "imageURL": "https://images.rappi.com.mx/products/5bbef38f-c43f-48f8-b0f8-f59f8dd07048.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821153,
+      "storeId": 1923210872,
+      "title": "Enchiladas Suizas",
+      "imageURL": "https://images.rappi.com.mx/products/39b438e8-d8f7-410e-afd1-113c861029ab.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821230,
+      "storeId": 1923210872,
+      "title": "Burrito de Huevo Revuelto con Salchicha",
+      "imageURL": "https://images.rappi.com.mx/products/19f79343-c460-4b0c-949c-1829a79e2b5d.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821213,
+      "storeId": 1923210872,
+      "title": "Hotcakes con Tocino",
+      "imageURL": "https://images.rappi.com.mx/products/05658fe4-d7e3-4ffd-b53c-2107060ca2bc.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821276,
+      "storeId": 1923210872,
+      "title": "Waffles con Tocino",
+      "imageURL": "https://images.rappi.com.mx/products/fbcdc24a-6a70-4f13-b42c-0172170d949e.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821214,
+      "storeId": 1923210872,
+      "title": "Pan Francés con Tocino",
+      "imageURL": "https://images.rappi.com.mx/products/d530a584-88e8-49e4-9c00-d26b9109b1b6.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821215,
+      "storeId": 1923210872,
+      "title": "Omelette Vegetariano",
+      "imageURL": "https://images.rappi.com.mx/products/f90f3c74-3d02-482c-86fa-cced682ec382.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821349,
+      "storeId": 1923210872,
+      "title": "Omelette de Queso con Jitomate",
+      "imageURL": "https://images.rappi.com.mx/products/e025917c-b35a-49a2-9dfe-d015a01d3472.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821281,
+      "storeId": 1923210872,
+      "title": "Omelette de Claras con Tomate",
+      "imageURL": "https://images.rappi.com.mx/products/24fea6c7-fe91-4be1-9bdf-41ea7b18c210.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821356,
+      "storeId": 1923210872,
+      "title": "Huevos Rancheros Cazuela",
+      "imageURL": "https://images.rappi.com.mx/products/1244f37e-ba53-4349-b653-0449bace1d20.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821216,
+      "storeId": 1923210872,
+      "title": "Huevos a la Mexicana con Espinacas",
+      "imageURL": "https://images.rappi.com.mx/products/54552608-e0bc-444f-9304-f6199ae9e3c2.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821210,
+      "storeId": 1923210872,
+      "title": "Huevos Revueltos con Jamón de Pavo",
+      "imageURL": "https://images.rappi.com.mx/products/fd93758e-64d9-4643-b7fc-d2eec23dcea9.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821234,
+      "storeId": 1923210872,
+      "title": "Huevos con Arrachera",
+      "imageURL": "https://images.rappi.com.mx/products/6799f0ad-3e7e-4669-ac31-3351da9b445b.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821154,
+      "storeId": 1923210872,
+      "title": "Huevos a la Mexicana con Chorizo",
+      "imageURL": "https://images.rappi.com.mx/products/85e5c7f0-f810-4fc3-80a2-188455f1b703.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821173,
+      "storeId": 1923210872,
+      "title": "Tacos de Huevo Entomatado",
+      "imageURL": "https://images.rappi.com.mx/products/a33a65d4-358a-4aa9-90f0-cbdecc59dffb.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821325,
+      "storeId": 1923210872,
+      "title": "Sándwich de Omelette",
+      "imageURL": "https://images.rappi.com.mx/products/384af710-8b69-46c3-9af9-aab048e44d2e.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821151,
+      "storeId": 1923210872,
+      "title": "Sándwich Scuba",
+      "imageURL": "https://images.rappi.com.mx/products/c76d26af-6fb0-485b-b904-8bd39cfda1da.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821235,
+      "storeId": 1923210872,
+      "title": "Sándwich Vegetariano",
+      "imageURL": "https://images.rappi.com.mx/products/259d1010-e1bc-409c-a462-2afa9e839434.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821189,
+      "storeId": 1923210872,
+      "title": "Bagel Alex",
+      "imageURL": "https://images.rappi.com.mx/products/fbcf75af-1a74-41ef-b2a2-6953998aee0b.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821161,
+      "storeId": 1923210872,
+      "title": "Hamburguesa",
+      "imageURL": "https://images.rappi.com.mx/products/7df41f9f-29cd-4ae9-b02d-a9bfd23f97b3.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821277,
+      "storeId": 1923210872,
+      "title": "Ensalada Mixta",
+      "imageURL": "https://images.rappi.com.mx/products/bb02506a-b9bf-4811-8d3b-e4fea87c6861.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821282,
+      "storeId": 1923210872,
+      "title": "Bowl Mango y Chía",
+      "imageURL": "https://images.rappi.com.mx/products/b295f9b9-753b-476d-9d51-8cf169fbc531.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821221,
+      "storeId": 1923210872,
+      "title": "Bowl Frutos Rojos y Plátano",
+      "imageURL": "https://images.rappi.com.mx/products/37896b1c-2a26-4f72-ad85-f2a9f8ff2dda.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821340,
+      "storeId": 1923210872,
+      "title": "Pan de Plátano",
+      "imageURL": "https://images.rappi.com.mx/products/73a73d73-f8d2-4a33-9b06-ed1610c7efec.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821247,
+      "storeId": 1923210872,
+      "title": "Papas Fritas",
+      "imageURL": "https://images.rappi.com.mx/products/62513e1e-ee23-423f-bf5d-913b859a4b9f.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821190,
+      "storeId": 1923210872,
+      "title": "Orden de Aguacate",
+      "imageURL": "https://images.rappi.com.mx/products/fe73b9a0-53ca-4644-a9dc-6c7510cbe267.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821341,
+      "storeId": 1923210872,
+      "title": "Orden de tocino",
+      "imageURL": "https://images.rappi.com.mx/products/7b186ca8-54a8-4556-9b26-05fcecbe3564.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821324,
+      "storeId": 1923210872,
+      "title": "Combo Chilaquiles",
+      "imageURL": "https://images.rappi.com.mx/products/6d2bbd08-23a1-40f8-8eda-16f785753c12.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821164,
+      "storeId": 1923210872,
+      "title": "Smoothie de Mango y Chia",
+      "imageURL": "https://images.rappi.com.mx/products/eb0873dd-14e6-4587-bbf2-ba6b0f3edfcc.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821245,
+      "storeId": 1923210872,
+      "title": "Smoothie de Frutos Rojos y Plátano",
+      "imageURL": "https://images.rappi.com.mx/products/517fd27d-0f35-455d-b233-4a2851cc208d.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821327,
+      "storeId": 1923210872,
+      "title": "Licuado de Fresa",
+      "imageURL": "https://images.rappi.com.mx/products/cdbcbed1-cd81-4e96-a5bf-e2ea0b4746d9.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821357,
+      "storeId": 1923210872,
+      "title": "Jugo de Naranja",
+      "imageURL": "https://images.rappi.com.mx/products/631db3da-8f72-4581-880f-7630d33b8139.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821143,
+      "storeId": 1923210872,
+      "title": "Jugo Verde",
+      "imageURL": "https://images.rappi.com.mx/products/f40634f3-c5c2-48ab-9eef-498fc82216c3.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821182,
+      "storeId": 1923210872,
+      "title": "Agua Fresca Guayaba Gengibre",
+      "imageURL": "https://images.rappi.com.mx/products/2629f4cb-00fb-4afc-87e7-a49d95bc08d5.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821183,
+      "storeId": 1923210872,
+      "title": "Agua Fresca de Melón",
+      "imageURL": "https://images.rappi.com.mx/products/124061d3-ba35-441c-800f-0dd7107219ff.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821211,
+      "storeId": 1923210872,
+      "title": "Agua Horchata Natural",
+      "imageURL": "https://images.rappi.com.mx/products/f44fc5d4-0aa0-413f-9f31-4c897654ae5d.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821246,
+      "storeId": 1923210872,
+      "title": "Agua Fresca de Sandía",
+      "imageURL": "https://images.rappi.com.mx/products/a01aa663-5c6d-434a-8d04-bca5de3cfcf2.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821152,
+      "storeId": 1923210872,
+      "title": "Agua fresca pepino menta limón",
+      "imageURL": "https://images.rappi.com.mx/products/07fcfbb8-d171-4f27-b0a1-25dabd85bf88.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821165,
+      "storeId": 1923210872,
+      "title": "Agua Fresca de Piña",
+      "imageURL": "https://images.rappi.com.mx/products/f4b3d178-46b6-40ee-9078-ce6bee47a838.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821144,
+      "storeId": 1923210872,
+      "title": "Jugo de Toronja",
+      "imageURL": "https://images.rappi.com.mx/products/5c3f990c-0fd2-4dd6-9fa4-890f8f2954be.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821358,
+      "storeId": 1923210872,
+      "title": "Jugo de Zanahoria",
+      "imageURL": "https://images.rappi.com.mx/products/a0b5e514-747b-4523-bf44-c30ee660f678.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821184,
+      "storeId": 1923210872,
+      "title": "Agua Fresca Horchata Espresso",
+      "imageURL": "https://images.rappi.com.mx/products/6e65b69c-3585-4beb-b1ba-9305c27de256.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821355,
+      "storeId": 1923210872,
+      "title": "Agua Mineral Perrier",
+      "imageURL": "https://images.rappi.com.mx/products/d66776b5-cd7b-4f59-8da9-4e175f469441.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821306,
+      "storeId": 1923210872,
+      "title": "Coca-Cola Original 355 ml",
+      "imageURL": "https://images.rappi.com.mx/products/9f5f3e98-9811-4cc1-91b1-a44389ea210b.jpg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821179,
+      "storeId": 1923210872,
+      "title": "Coca-Cola Light 355 ml",
+      "imageURL": "https://images.rappi.com.mx/products/c9f97e50-a548-4244-8795-9c4d64b95c8f.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821328,
+      "storeId": 1923210872,
+      "title": "Chocolate Frío",
+      "imageURL": "https://images.rappi.com.mx/products/07267d48-7503-464a-9047-c0a0dbccf7d3.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821329,
+      "storeId": 1923210872,
+      "title": "Leche Fría ",
+      "imageURL": "https://images.rappi.com.mx/products/2047edcf-cb7a-4e89-8f58-58c1018dd085.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821354,
+      "storeId": 1923210872,
+      "title": "Mokaccino",
+      "imageURL": "https://images.rappi.com.mx/products/ee2bf624-652b-45f1-a14a-8c4a122ab223.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821178,
+      "storeId": 1923210872,
+      "title": "Cappuccino Caliente",
+      "imageURL": "https://images.rappi.com.mx/products/7757212a-380e-49e4-8572-659f76ec3c42.png?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821334,
+      "storeId": 1923210872,
+      "title": "Café Americano",
+      "imageURL": "https://images.rappi.com.mx/products/d95335d7-aa9c-4877-9ccc-c77731d6fabc.jpeg?e=webp&d=200x200&q=50"
+    },
+    {
+      "id": 1821339,
+      "storeId": 1923210872,
+      "title": "Dirty Chai",
+      "imageURL": "https://images.rappi.com.mx/products/9da4af43-66ca-4a16-bf79-d3be4a54c687.png?e=webp&d=200x200&q=50"
+    }
+  ]
+}

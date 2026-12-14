@@ -8,7 +8,7 @@
       "kind": "primary",
       "coverage": "HTML, enlaces, oferta y formulario",
       "local": "raw/site.html",
-      "limitations": "No métricas ni validación operativa; revisión visual remota no disponible inicialmente",
+      "limitations": "HTML y revisión visual en Chrome; datos públicos, no métricas ni aprobación operativa.",
       "observed_at": "2026-12-14",
       "timezone": "America/Cancun"
     },
@@ -137,6 +137,76 @@
       "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2",
       "observed_at": "2026-12-14",
       "timezone": "America/Cancun"
+    },
+    {
+      "id": "google-maps-playa",
+      "url": "https://www.google.com/maps/place/que+huevos+playa+del+carmen/data=!4m2!3m1!1s0x8f4e432a92d636c7:0xf20ce7d973712874",
+      "kind": "primary-platform",
+      "coverage": "Chrome: ficha pública y muestra de diez reseñas relevantes. 4.5/5 y 1,785 opiniones.",
+      "limitations": "Muestra ordenada por relevancia; fechas relativas conservadas; no exportación exhaustiva ni métrica propia.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "tripadvisor-playa",
+      "url": "https://www.tripadvisor.com.mx/Restaurant_Review-g150812-d12148340-Reviews-Que_Huevos-Playa_del_Carmen_Yucatan_Peninsula.html",
+      "kind": "primary-platform",
+      "coverage": "Ficha 4.2/5, 136 opiniones; textos indexados y página pública.",
+      "limitations": "Diferencias entre copias indexadas y ficha; contiene al menos una reseña de Tulum excluida de la selección de Playa. Horario y teléfono difieren de la web oficial.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "rappi-playa",
+      "url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "kind": "merchant-platform",
+      "coverage": "58 registros de productos con imagen extraídos de la página visible; 26 imágenes revisadas; 21 elegidas.",
+      "limitations": "Precios de reparto no sustituyen al PDF. Cinco imágenes rotuladas de referencia excluidas del sitio. Disponibilidad depende de dirección y momento. Derechos comerciales pendientes.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "wanderlog-playa",
+      "url": "https://wanderlog.com/place/details/1128224/que-huevos",
+      "kind": "secondary-aggregator",
+      "coverage": "Contexto de palapa, café y opiniones positivas y críticas.",
+      "limitations": "Conteos desactualizados y contradictorios frente a Google directo; no se trasladan sus cifras a la web.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "restaurantguru-playa",
+      "url": "https://restaurantguru.com/Que-huevos-Playa-del-Carmen",
+      "kind": "secondary-aggregator",
+      "coverage": "Contraste de oferta de desayuno y reputación, ficha indexada.",
+      "limitations": "Teléfono antiguo y mezcla de fuentes; no empleado para precios, contactos ni rating publicado.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "uber-eats-search",
+      "url": "https://www.google.com/search?q=site%3Aubereats.com%2Fmx+%22Que+Huevos%22+%22Playa%22",
+      "kind": "search",
+      "coverage": "Búsquedas por marca, ciudad y dominio Uber Eats.",
+      "limitations": "No se verificó una ficha atribuible a Qué Huevos Playa. No encontrarla no prueba inexistencia. Resultados de otros restaurantes descartados.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
+    },
+    {
+      "id": "reddit-playa",
+      "url": "https://www.reddit.com/r/playadelcarmen/comments/1p4aebm/9_days_in_playa_del_carmen_summary/",
+      "kind": "community-secondary",
+      "coverage": "Fragmento público de experiencia de viajero: ambiente acogedor y jugos.",
+      "limitations": "Lectura parcial de índice; sin reutilizar como testimonio ni descargar imágenes.",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun",
+      "local": "refresh-evidence.json"
     }
   ],
   "coverage_statement": "Fuentes públicas, no corpus exhaustivo, no métricas privadas, ningún mensaje enviado"

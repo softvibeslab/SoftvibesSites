@@ -114,6 +114,48 @@
         "no-private-data"
       ],
       "status": "unknown"
+    },
+    {
+      "id": "google-rating-20261214",
+      "value": {
+        "rating": 4.5,
+        "reviews": 1785,
+        "branch": "playa",
+        "observed_at": "2026-12-14"
+      },
+      "source_ids": [
+        "google-maps-playa"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "tripadvisor-rating-20261214",
+      "value": {
+        "rating": 4.2,
+        "reviews": 136,
+        "listing": "playa",
+        "observed_at": "2026-12-14"
+      },
+      "source_ids": [
+        "tripadvisor-playa"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "rappi-photo-selection",
+      "value": "26 imágenes revisadas; 21 públicas y 5 referenciales excluidas. 17 productos de Playa tienen correspondencia fotográfica.",
+      "source_ids": [
+        "rappi-playa"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "uber-eats-listing",
+      "value": "No se verificó una ficha de Qué Huevos Playa en la búsqueda; no equivale a inexistencia.",
+      "source_ids": [
+        "uber-eats-search"
+      ],
+      "status": "pending"
     }
   ],
   "unapproved": [

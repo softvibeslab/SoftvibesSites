@@ -23,7 +23,7 @@ Respaldo diario habilitado, a las 23:35 de Cancún aproximadamente (04:35 UTC de
 ## Evidencia
 
 - 42 pruebas automatizadas aprobadas para la versión desplegada.
-- 109 enlaces del centro de entrega comprobados.
+- 113 enlaces del centro de entrega comprobados.
 - Paquetes transferidos al VPS y SHA-256 coincidente.
 - API remota: 45 productos de Playa y 57 de Tulum, sin mezcla de sede.
 - Cotización ficticia de Tulum: avocado toast $187 + empaque $20 = $207 MXN.
@@ -44,3 +44,7 @@ La versión anterior en GitHub permanece como referencia de entrega; los cambios
 ## Comprobaciones HTTPS
 
 Sitio, informe, menú, licencias y acceso del equipo respondieron HTTP 200 usando el dominio y validación TLS completa contra el VPS. Entregables y ZIP sin sesión: 401; código y credenciales por HTTP: 404. La verificación privada comprueba login, cookie Secure y descargas con hash coincidente sin extraer credenciales del servidor. La comprobación final sin fijar IP y la revisión en Chrome quedaron registradas; el resolver del sistema local conservó temporalmente la respuesta negativa anterior.
+
+## Actualización de marca y reputación
+
+Release visual `20261214-05`, con 37 comprobaciones HTTPS aprobadas. El release `20261214-06` incorpora esa evidencia a la entrega y conserva los mismos recursos del sitio. Datos de usuarios, pedidos y solicitudes preservados; catálogo 102 productos, dos sedes y 28 registros de medios. Veintiuna fotografías del catálogo de Playa son públicas; las cinco rotuladas como referenciales están solo en la biblioteca privada. No se cambiaron DNS, certificado ni configuración de otros proyectos. La revisión visual del nuevo diseño sigue pendiente por el fallo del servicio de navegador.

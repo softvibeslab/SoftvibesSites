@@ -29,7 +29,7 @@ Otro puerto: `QH_PORT=8110 sh scripts/start.sh`. Los cuatro QR se regeneraron pa
 
 ## Revisar la entrega
 
-1. [Diagnóstico y evidencia](docs/01-diagnostico.md): 13 fuentes, cobertura parcial de redes y contradicciones.
+1. [Diagnóstico y evidencia](docs/01-diagnostico.md): 20 fuentes, cobertura parcial de redes y contradicciones.
 2. [Diseño](docs/02-diseno.md): identidad propuesta y recorridos de restaurante y licencias.
 3. [Plan de seis semanas](docs/03-plan.md): hitos, responsables, dependencias y aceptación.
 4. [Diez SPECS](docs/specs/README.md): contratos y pruebas por capacidad.
@@ -37,6 +37,10 @@ Otro puerto: `QH_PORT=8110 sh scripts/start.sh`. Los cuatro QR se regeneraron pa
 6. [Manual](docs/06-manual.md) y [QA](docs/qa.md): operación, verificaciones y límites.
 
 El centro de entrega reúne informes HTML, tres presentaciones PDF, calendario XLSX/CSV de 16 piezas, simulador de hipótesis y constructor de briefs por reglas. El corpus de marca y el contrato del asistente están documentados; no hay un agente externo desplegado.
+
+## Actualización visual y de contenido
+
+Logo original y estilo tropical, 21 fotos de catálogo de Playa (17 vinculadas a productos), filtro visual, búsqueda sin acentos, reseñas atribuidas de Google y Tripadvisor y acceso a Rappi/WhatsApp. Cinco imágenes referenciales se excluyen del sitio. [Criterios, fuentes y límites](docs/11-rediseno-marca.md). Regenerar datos públicos con `python3 scripts/build_brand.py`.
 
 ## Qué funciona en local
 
@@ -48,6 +52,7 @@ El motor técnico se adaptó de Chez Waffle, seleccionado por el inventario de d
 
 ```sh
 python3 -m unittest discover -s app/tests -v
+node app/tests/test_brand.mjs
 python3 scripts/check_project.py
 python3 scripts/package.py
 ```

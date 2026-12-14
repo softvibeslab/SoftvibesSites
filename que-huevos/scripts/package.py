@@ -62,7 +62,8 @@ from service import Application
 app=Application(Path(sys.argv[1])/'data', demo=True, project_dir=Path.cwd(), env={})
 with contextlib.closing(app.storage.connect()) as db:
  counts={t:db.execute('SELECT COUNT(*) FROM '+t).fetchone()[0] for t in ['branches','products','orders','license_leads','media']}
- assert counts=={'branches':2,'products':102,'orders':0,'license_leads':0,'media':2},counts
+ expected_media=sum(len(item['assets']) for item in json.loads(Path('media-hub/data/manifest.json').read_text())['items'])
+ assert counts=={'branches':2,'products':102,'orders':0,'license_leads':0,'media':expected_media},counts
  for row in db.execute('SELECT path FROM media'):assert Path(row[0]).is_file() and Path(row[0]).is_relative_to(Path.cwd())
  assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
 print(json.dumps(counts))

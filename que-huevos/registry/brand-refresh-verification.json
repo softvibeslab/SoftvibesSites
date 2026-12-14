@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "release_target": "20261214-06",
+  "python_tests": {
+    "count": 42,
+    "status": "passed",
+    "seconds": 16.107
+  },
+  "frontend_checks": {
+    "status": "passed",
+    "coverage": [
+      "branch photo isolation",
+      "17 product mappings",
+      "five reference images excluded",
+      "accent insensitive bilingual search",
+      "prices preserved",
+      "CMS escaping",
+      "ES/EN HTML balanced"
+    ]
+  },
+  "content": {
+    "sources": 20,
+    "public_menu_photos": 21,
+    "mapped_products": 17,
+    "media_items": 28,
+    "portal_links_checked": 113
+  },
+  "visual_review": {
+    "source_images": "26 inspected",
+    "source_websites": "Google, Rappi and official website observed in Chrome",
+    "new_site_render": "blocked by CUA host/continuation failure",
+    "responsive_rules": "320/360/560/800/1100; implementation only, not visually verified"
+  },
+  "deployment": {
+    "verified_release": "20261214-05",
+    "status": "active",
+    "https_checks": 37,
+    "normal_dns_and_tls": true,
+    "runtime_records_preserved": true,
+    "subsequent_release": "20261214-06 packages this verification; same site assets"
+  }
+}

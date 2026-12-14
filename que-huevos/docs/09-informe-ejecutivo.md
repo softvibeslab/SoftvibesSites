@@ -8,7 +8,17 @@
 
 Se construyó una experiencia digital para dos objetivos confirmados: ayudar a los clientes a explorar el restaurante y organizar el interés por licencias de uso de marca. El piloto une sitio, menú por sede, pedidos simulados, administración, contenidos y seguimiento de solicitudes en una misma aplicación.
 
-El alcance reúne **102 productos curados**, **dos sedes documentales**, **13 fuentes**, **diez SPECS** y una matriz de **33 familias de entregables**. La carta digital es una selección: no sustituye la confirmación de precios, inventario, alérgenos ni el menú completo del negocio.
+El alcance reúne **102 productos curados**, **dos sedes documentales**, **20 fuentes**, **diez SPECS** y una matriz de **33 familias de entregables**. La carta digital es una selección: no sustituye la confirmación de precios, inventario, alérgenos ni el menú completo del negocio.
+
+## Rediseño de marca y reputación
+
+La actualización del 14 de diciembre recupera el logo original, el negro y blanco de la marca y el amarillo yema, con verde palma y detalles inspirados en el local. La portada muestra avocado toast, fachada y café; el menú incorpora fotografía, filtro visual y búsqueda tolerante a acentos.
+
+Se revisaron 26 imágenes de la ficha de [Rappi Playa](https://www.rappi.com.mx/restaurantes/1923210872-que-huevos): **21 se incorporan al sitio**, 17 vinculadas a productos de Playa. Cinco imágenes señaladas por la plataforma como referenciales se excluyeron. Las fotos conservan su procedencia; los precios siguen siendo los del PDF oficial, sujetos a confirmación. No se mezclan fotos de Playa con la carta de Tulum.
+
+La ficha de [Google](https://www.google.com/maps/place/que+huevos+playa+del+carmen/data=!4m2!3m1!1s0x8f4e432a92d636c7:0xf20ce7d973712874) mostró **4.5/5 y 1,785 opiniones**. [Tripadvisor](https://www.tripadvisor.com.mx/Restaurant_Review-g150812-d12148340-Reviews-Que_Huevos-Playa_del_Carmen_Yucatan_Peninsula.html) mostró **4.2/5 y 136 opiniones**. Son capturas del 14-dic-2026, no un contador en tiempo real. La web presenta tres resúmenes atribuidos, incluyendo un comentario sobre precios; las plataformas conservan las opiniones completas.
+
+Se añadieron secciones del ambiente, platos dulces, pedidos oficiales, reseñas y preguntas frecuentes. La búsqueda no permitió verificar una ficha propia en Uber Eats; se enlazan Rappi y WhatsApp, los canales confirmados por la web del restaurante.
 
 ## Qué se encontró
 
@@ -50,7 +60,11 @@ Los documentos completos, las presentaciones, el calendario y las descargas se c
 
 ## Verificación y límites
 
-La versión desplegada superó **42 pruebas automatizadas**, una revisión de **109 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
+La versión desplegada superó **42 pruebas automatizadas**, una revisión de **113 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
+
+La actualización visual añadió comprobaciones de fotos por sede, filtro y búsqueda ES/EN. La inspección del diseño renderizado quedó pendiente por un fallo del servicio de navegador; las observaciones visuales del piloto anteriores no se atribuyen al nuevo diseño.
+
+La publicación del rediseño pasó 37 comprobaciones HTTPS, incluidos los recursos fotográficos, el informe, ambos catálogos y el bloqueo de documentos privados sin sesión.
 
 Las verificaciones de publicación se registran por separado en el informe técnico de despliegue. No se presentan las pruebas del piloto como una auditoría completa de seguridad, accesibilidad o capacidad comercial.
 
