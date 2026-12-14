@@ -50,6 +50,19 @@ def check(root=ROOT):
         if photo['product_id']:
             assert photo['branch'] in product_by_id[photo['product_id']]['branch_ids']
     assert all(r['kind'] == 'editorial_summary' for r in brand['reviews'])
+    places = read('app/config/place-content.json')
+    assert len(places['photos']) == 9
+    assert len({p['id'] for p in places['photos']}) == 9
+    for photo in places['photos']:
+        public = root / 'app/public' / photo['src'].lstrip('/')
+        canonical = root / 'media-hub/media' / public.name
+        assert photo['branch'] in {'playa', 'tulum'}
+        assert public.read_bytes() == canonical.read_bytes()
+        assert photo['source'] in source_ids or (root / 'research/digital-footprint/sources' / (photo['source'] + '.md')).exists()
+        assert photo['url'].startswith('https://')
+        if photo['archive']:
+            assert photo['branch'] == 'playa' and '2018' in photo['date_es']
+    assert places['branches']['tulum']['whatsapp'] is None
     with (root / 'factory/content.csv').open() as f:
         assert len(list(csv.DictReader(f))) == 16
     assert len(list((root / 'app/public/entrega/pdf').glob('*.pdf'))) == 3
@@ -83,6 +96,7 @@ def check(root=ROOT):
             checked += 1
     return {'products': len(products), 'branches': 2, 'sources': len(sources), 'specs': 10,
             'public_menu_photos': len(brand['photos']),
+            'venue_gallery_photos': len(places['photos']),
             'artifact_families': 33, 'editorial_rows': 16, 'pdf_decks': 3,
             'portal_links_checked': checked, 'status': 'passed'}
 

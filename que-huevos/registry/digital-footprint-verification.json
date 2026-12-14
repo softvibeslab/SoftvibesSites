@@ -1,0 +1,62 @@
+{
+  "observed_at": "2026-12-14",
+  "scope": "digital footprint research and venue improvements",
+  "python_tests": {
+    "count": 42,
+    "seconds": 16.363,
+    "status": "passed",
+    "note": "Existing unittest HTTPError ResourceWarnings; no test failures"
+  },
+  "javascript_checks": {
+    "brand": "passed",
+    "venue": "passed",
+    "syntax": [
+      "app.js",
+      "brand-sections.js",
+      "place-sections.js"
+    ],
+    "cases": [
+      "gallery branch isolation",
+      "9 venue photographs",
+      "archive captions",
+      "ES/EN pages",
+      "null product photo exclusion",
+      "branch URL parameters and fragment preservation",
+      "failed and overlapping branch loads"
+    ]
+  },
+  "content": {
+    "products": 102,
+    "branches": 2,
+    "sources": 28,
+    "specs": 10,
+    "public_menu_photos": 21,
+    "venue_gallery_photos": 9,
+    "artifact_families": 33,
+    "editorial_rows": 16,
+    "pdf_decks": 3,
+    "portal_links_checked": 195,
+    "status": "passed"
+  },
+  "photography": {
+    "new_images": 8,
+    "gallery_views": 9,
+    "new_bytes": 1111557,
+    "media_hub_items": 36,
+    "visual_inspection": "All eight selected originals inspected; no image editing",
+    "archive_views": 3,
+    "rights": "pending_review"
+  },
+  "research": {
+    "evidence_files": 22,
+    "distinct_urls": 18,
+    "source_records_total": 28,
+    "adversarial_review": "research/digital-footprint/findings/adversarial.md",
+    "refresh_protocol": "research/digital-footprint/refresh_targets.md"
+  },
+  "browser_visual_review": {
+    "status": "pending",
+    "reason": "Previously observed CUA host timeout prevented rendered website review; automatic checks do not replace it"
+  },
+  "publication": "HTTPS result stored separately after deployment"
+}

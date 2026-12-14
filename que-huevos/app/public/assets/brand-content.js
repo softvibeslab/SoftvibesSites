@@ -3,6 +3,7 @@ export { brandData };
 
 // Keep catalog photography bound to the restaurant and product actually reviewed.
 export function photoFor(productId, branch) {
+  if (!productId) return null;
   return brandData.photos.find(photo => photo.product_id === productId && photo.branch === branch) || null;
 }
 

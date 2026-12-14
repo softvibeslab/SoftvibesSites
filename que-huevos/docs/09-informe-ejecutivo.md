@@ -8,7 +8,7 @@
 
 Se construyó una experiencia digital para dos objetivos confirmados: ayudar a los clientes a explorar el restaurante y organizar el interés por licencias de uso de marca. El piloto une sitio, menú por sede, pedidos simulados, administración, contenidos y seguimiento de solicitudes en una misma aplicación.
 
-El alcance reúne **102 productos curados**, **dos sedes documentales**, **20 fuentes**, **diez SPECS** y una matriz de **33 familias de entregables**. La carta digital es una selección: no sustituye la confirmación de precios, inventario, alérgenos ni el menú completo del negocio.
+El alcance reúne **102 productos curados**, **dos sedes documentales**, **28 referencias de fuentes**, **diez SPECS** y una matriz de **33 familias de entregables**. La carta digital es una selección: no sustituye la confirmación de precios, inventario, alérgenos ni el menú completo del negocio.
 
 ## Rediseño de marca y reputación
 
@@ -19,6 +19,14 @@ Se revisaron 26 imágenes de la ficha de [Rappi Playa](https://www.rappi.com.mx/
 La ficha de [Google](https://www.google.com/maps/place/que+huevos+playa+del+carmen/data=!4m2!3m1!1s0x8f4e432a92d636c7:0xf20ce7d973712874) mostró **4.5/5 y 1,785 opiniones**. [Tripadvisor](https://www.tripadvisor.com.mx/Restaurant_Review-g150812-d12148340-Reviews-Que_Huevos-Playa_del_Carmen_Yucatan_Peninsula.html) mostró **4.2/5 y 136 opiniones**. Son capturas del 14-dic-2026, no un contador en tiempo real. La web presenta tres resúmenes atribuidos, incluyendo un comentario sobre precios; las plataformas conservan las opiniones completas.
 
 Se añadieron secciones del ambiente, platos dulces, pedidos oficiales, reseñas y preguntas frecuentes. La búsqueda no permitió verificar una ficha propia en Uber Eats; se enlazan Rappi y WhatsApp, los canales confirmados por la web del restaurante.
+
+## Investigación de huella digital y espacios
+
+[Consultar la investigación completa](https://quehuevos.softvibes.art/informe/huella-digital/) y [explorar la nueva galería](https://quehuevos.softvibes.art/experiencia/).
+
+El expediente nuevo reúne 22 fichas sobre 18 URLs distintas. La investigación añade historia editorial, arquitectura, contradicciones de contacto y canales específicos de Tulum. Se integraron ocho fotos nuevas del establecimiento: cuatro de Instagram Playa, una del sitio Tulum y tres del archivo arquitectónico 2018. Con la fachada existente, la galería presenta nueve vistas con sede y procedencia.
+
+Se mejoraron portada, experiencia, sucursales, menú, licencias y canales. Tulum tiene Rappi e Instagram propios. El selector del menú conserva la sede en la URL y no borra el carrito si la carga falla. El expediente separa hechos declarados, observaciones históricas e hipótesis comerciales.
 
 ## Qué se encontró
 
@@ -60,13 +68,13 @@ Los documentos completos, las presentaciones, el calendario y las descargas se c
 
 ## Verificación y límites
 
-La versión desplegada superó **42 pruebas automatizadas**, una revisión de **113 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
+La base del piloto superó **42 pruebas automatizadas**, una revisión previa de **113 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
 
 La actualización visual añadió comprobaciones de fotos por sede, filtro y búsqueda ES/EN. La inspección del diseño renderizado quedó pendiente por un fallo del servicio de navegador; las observaciones visuales del piloto anteriores no se atribuyen al nuevo diseño.
 
-La publicación del rediseño pasó 37 comprobaciones HTTPS, incluidos los recursos fotográficos, el informe, ambos catálogos y el bloqueo de documentos privados sin sesión.
+La publicación anterior del rediseño pasó 37 comprobaciones HTTPS, incluidos los recursos fotográficos, el informe, ambos catálogos y el bloqueo de documentos privados sin sesión.
 
-Las verificaciones de publicación se registran por separado en el informe técnico de despliegue. No se presentan las pruebas del piloto como una auditoría completa de seguridad, accesibilidad o capacidad comercial.
+La ampliación de huella digital superó de nuevo las 42 pruebas Python, las dos suites JavaScript y la validación de 195 enlaces del centro privado. Añade pruebas de galería, aislamiento de canales, textos ES/EN y fallos del selector. Los resultados actuales y de publicación se registran por separado en el informe técnico de despliegue. No se presentan las pruebas del piloto como una auditoría completa de seguridad, accesibilidad o capacidad comercial.
 
 ## Plan recomendado
 

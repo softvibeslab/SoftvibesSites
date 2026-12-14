@@ -70,3 +70,10 @@ python3 scripts/backup.py --data-dir app/.local --output /tmp/que-huevos-respald
 Confirmar menú completo, precios, empaque, teléfonos, horarios, operador, derechos de activos y condiciones de licencias. Validar privacidad, pagos, hosting, restauración, accesibilidad y recorridos con el equipo. Las fuentes públicas no sustituyen aprobación operativa. Delivery propio, pagos reales, mensajería y POS no están activados. La autorización de publicar la demo no activa esos servicios. El plan detalla estos pendientes.
 
 Nunca servir la raíz como directorio estático: contiene investigación y documentación privada. Utilizar el servidor incluido, que protege `/entrega/`, `/analisis/` y `/media-hub/` por rol.
+
+
+## Huella digital y galería del establecimiento
+
+Investigación ampliada: docs/12-huella-digital.md. Implementación y aceptación: docs/13-implementacion-huella-digital.md. Expediente: research/digital-footprint/, 22 fichas y protocolo de actualización. Reporte público: /informe/huella-digital/; galería: /experiencia/.
+
+Ocho fotografías nuevas, nueve vistas en galería, 36 activos en Media Hub. Fuentes y archivos históricos identificados; derechos comerciales pendientes. Reproducir la selección con `python3 scripts/build_places.py`. Verificar con `node --no-warnings app/tests/test_places.mjs` además de la suite existente.

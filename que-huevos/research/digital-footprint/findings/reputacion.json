@@ -1,0 +1,162 @@
+{
+  "schema_version": "qh-reputation-research-1",
+  "observed_at": "2026-12-14",
+  "timezone": "America/Cancun",
+  "scope": "Playa y Tulum separadas; 7 fuentes cualitativas; sin extracción exhaustiva",
+  "sources": [
+    {
+      "id": "rp-google-playa",
+      "title": "Google Maps · Playa del Carmen",
+      "url": "https://www.google.com/maps/place/que+huevos+playa+del+carmen/data=!4m2!3m1!1s0x8f4e432a92d636c7:0xf20ce7d973712874",
+      "branch": "playa",
+      "type": "plataforma primaria de opiniones",
+      "path": "../sources/rp-google-playa.md",
+      "credibility": 4,
+      "recency": 4,
+      "bias_risk": 3
+    },
+    {
+      "id": "rp-tripadvisor-playa",
+      "title": "Tripadvisor · ficha de Playa y opiniones",
+      "url": "https://www.tripadvisor.com.mx/Restaurant_Review-g150812-d12148340-Reviews-Que_Huevos-Playa_del_Carmen_Yucatan_Peninsula.html",
+      "branch": "playa",
+      "type": "plataforma primaria de opiniones",
+      "path": "../sources/rp-tripadvisor-playa.md",
+      "credibility": 4,
+      "recency": 3,
+      "bias_risk": 3
+    },
+    {
+      "id": "rp-everything-playa",
+      "title": "Everything Playa del Carmen · reseña local",
+      "url": "https://everythingplayadelcarmen.com/que-huevos/",
+      "branch": "playa",
+      "type": "guía editorial local",
+      "path": "../sources/rp-everything-playa.md",
+      "credibility": 4,
+      "recency": 1,
+      "bias_risk": 3
+    },
+    {
+      "id": "rp-bric-guide",
+      "title": "Bric Vacation Rentals · guía de cafeterías",
+      "url": "https://www.bricrental.com/discover-playa-del-carmens-best-coffee-at-these-top-10-cafes-and-bakeries.htm",
+      "branch": "playa",
+      "type": "guía comercial de hospitalidad",
+      "path": "../sources/rp-bric-guide.md",
+      "credibility": 3,
+      "recency": 1,
+      "bias_risk": 4
+    },
+    {
+      "id": "rp-mayaluxe-alamillo",
+      "title": "Maya Luxe · entrevista a Carlos Alamillo",
+      "url": "https://www.magazinemayaluxe.com/articles/a-maya-luxe-spotlight-on-carlos-alamillo-architect-restaurant-owner",
+      "branch": "playa",
+      "type": "entrevista primaria en medio de hospitalidad",
+      "path": "../sources/rp-mayaluxe-alamillo.md",
+      "credibility": 4,
+      "recency": 1,
+      "bias_risk": 4
+    },
+    {
+      "id": "rp-reddit-travelogue",
+      "title": "Reddit · relato de nueve días en Playa",
+      "url": "https://www.reddit.com/r/playadelcarmen/comments/1p4aebm/9_days_in_playa_del_carmen_summary/",
+      "branch": "playa",
+      "type": "discusión comunitaria de viaje",
+      "path": "../sources/rp-reddit-travelogue.md",
+      "credibility": 2,
+      "recency": 2,
+      "bias_risk": 3
+    },
+    {
+      "id": "rp-restaurantguru-tulum",
+      "title": "RestaurantGuru · opiniones de Google replicadas para Tulum",
+      "url": "https://restaurantguru.com/Que-Huevos-Tulum-Tulum",
+      "branch": "tulum",
+      "type": "agregador secundario de opiniones Google",
+      "path": "../sources/rp-restaurantguru-tulum.md",
+      "credibility": 2,
+      "recency": 2,
+      "bias_risk": 3
+    }
+  ],
+  "findings": [
+    {
+      "id": "space-identity",
+      "claim": "Dar protagonismo al espacio y la esquina de Playa.",
+      "evidence_ids": [
+        "rp-mayaluxe-alamillo",
+        "rp-everything-playa",
+        "rp-reddit-travelogue",
+        "rp-bric-guide"
+      ],
+      "status": "supported_with_historical_limits",
+      "limit": "Configuración física actual requiere imágenes y validación propias."
+    },
+    {
+      "id": "breakfast-coffee",
+      "claim": "Organizar la experiencia alrededor del desayuno y café, con productos verificados.",
+      "evidence_ids": [
+        "rp-google-playa",
+        "rp-everything-playa",
+        "rp-reddit-travelogue"
+      ],
+      "status": "supported_qualitative",
+      "limit": "Sin ranking de ventas, preferencia mayoritaria ni promesas universales."
+    },
+    {
+      "id": "clarity",
+      "claim": "Mejorar claridad de sede, canal, cantidades, extras y disponibilidad.",
+      "evidence_ids": [
+        "rp-google-playa",
+        "rp-tripadvisor-playa",
+        "rp-bric-guide",
+        "rp-reddit-travelogue"
+      ],
+      "status": "information_design_recommendation",
+      "limit": "Evidencia insuficiente para prevalencia o causa operativa de fricciones."
+    },
+    {
+      "id": "community-history",
+      "claim": "Usar la entrevista del arquitecto con atribución histórica.",
+      "evidence_ids": [
+        "rp-mayaluxe-alamillo"
+      ],
+      "status": "insufficient_for_current_environmental_claim",
+      "limit": "Una declaración no prueba certificación, propiedad o iniciativas vigentes."
+    }
+  ],
+  "public_copy": {
+    "es": {
+      "space_heading": "Una esquina para empezar el día.",
+      "space_body": "Desayuno, café y una pausa en Quinta Avenida con calle 48, en Playa del Carmen. Conoce el espacio y elige qué se te antoja.",
+      "mentions_heading": "Otras miradas a Qué Huevos.",
+      "mentions_body": "Guías de viaje y relatos de visitantes que han pasado por nuestra esquina. Cada publicación refleja su momento y su propia experiencia."
+    },
+    "en": {
+      "space_heading": "A corner to start your day.",
+      "space_body": "Breakfast, coffee and a moment to slow down on Fifth Avenue and 48th Street in Playa del Carmen. Take a look around and find your breakfast.",
+      "mentions_heading": "Other views of Qué Huevos.",
+      "mentions_body": "Travel guides and personal accounts from visitors to our corner. Each story reflects its own moment and perspective."
+    }
+  },
+  "publication_rules": [
+    "No reutilizar métricas de Playa en Tulum.",
+    "No sumar copias de Google como fuentes independientes.",
+    "No copiar precios ni horarios históricos.",
+    "No inferir fecha de fundación desde la primera mención hallada.",
+    "No presentar listas editoriales como premios.",
+    "No publicar rating de Tulum sin acceso directo y fecha.",
+    "No inferir derechos de fotos por estar publicadas."
+  ],
+  "not_performed": [
+    "Descarga de fotografías",
+    "Muestreo exhaustivo",
+    "Consultas de pago",
+    "Contacto a terceros",
+    "CUA/browser en este frente",
+    "Cambios a aplicación o despliegue"
+  ]
+}

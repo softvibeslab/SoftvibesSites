@@ -1,25 +1,22 @@
 {
-  "release": "20261214-06",
-  "previous": "20261214-05",
-  "zip_sha256": "e3cc4d6ee80bb486d51d3f45d70c9592554f6c7afbe08070a6c31e0889c48d00",
-  "manifest_files": 220,
+  "release": "20261214-07",
+  "previous": "20261214-06",
+  "zip_sha256": "d1a92ef49b82fedd0227334c4b694fc26686f8561ba1b0fe3870bc0c710798fb",
+  "manifest_files": 348,
   "runtime_records_preserved": true,
   "integrity": "ok",
   "counts": {
     "branches": 2,
     "products": 102,
-    "media": 28
+    "media": 36
   },
   "service": "active",
-  "status": "active",
+  "status": "passed",
   "origin": "https://quehuevos.softvibes.art",
-  "https": {
-    "/": 200,
-    "/informe/": 200,
-    "/assets/brand-data.js": 200
-  },
-  "normal_dns_tls": "verified",
-  "source_and_served_bytes": "identical",
-  "previous_visual_release_checks": "37 passed on 20261214-05; site assets unchanged",
-  "new_design_browser_review": "pending: CUA service unavailable"
+  "https": true,
+  "normal_dns_tls": true,
+  "source_and_served_bytes": "Matched for application, venue assets and reports",
+  "https_checks": 32,
+  "receipt": "digital-footprint-https.json",
+  "new_design_browser_review": "Pending CUA availability; no rendered visual pass claimed"
 }

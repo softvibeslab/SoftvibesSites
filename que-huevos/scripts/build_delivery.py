@@ -78,7 +78,7 @@ def pdf_deck(source,target):
  xref=len(data);data+=f'xref\n0 {len(objs)+1}\n0000000000 65535 f \n'.encode()+b''.join(f'{o:010d} 00000 n \n'.encode() for o in offsets[1:]);data+=f'trailer\n<< /Size {len(objs)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n'.encode();target.write_bytes(data)
 
 def build():
- docs=sorted((R/'docs').glob('[0-9][0-9]-*.md'))+sorted((R/'docs/specs').glob('SPEC-*.md'))+sorted((R/'entregables').glob('*.md'))
+ docs=sorted((R/'docs').glob('[0-9][0-9]-*.md'))+sorted((R/'docs/specs').glob('SPEC-*.md'))+sorted((R/'entregables').glob('*.md'))+sorted((R/'research/digital-footprint/sources').glob('*.md'))+sorted((R/'research/digital-footprint/findings').glob('*.md'))
  if (R/'docs/qa.md').exists():docs.append(R/'docs/qa.md')
  for source in docs:
   text=source.read_text();title=text.splitlines()[0].lstrip('# ');body=markdown(text)
@@ -100,7 +100,7 @@ def build():
  (P/'assets/tools.js').write_text('''const sim=document.querySelector('#simulator');function calculate(){const f=new FormData(sim);const n=k=>Number(f.get(k));const orders=n('visits')*n('conversion')/100,leads=n('b2bVisits')*n('b2bRate')/100;document.querySelector('#sim-result').innerHTML='<p>Pedidos hipotéticos</p><strong>'+orders.toFixed(1)+'</strong><p>Importe bruto hipotético</p><strong>'+new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'}).format(orders*n('ticket'))+'</strong><p>Solicitudes B2B hipotéticas</p><strong>'+leads.toFixed(1)+'</strong><p>No son ventas ni oportunidades reales.</p>';}if(sim){sim.addEventListener('submit',e=>{e.preventDefault();calculate();});calculate();}const form=document.querySelector('#brief-builder');if(form)form.addEventListener('submit',e=>{e.preventDefault();const f=Object.fromEntries(new FormData(form));document.querySelector('#brief-output').value=['BRIEF · QUÉ HUEVOS · BORRADOR','Sede: '+f.branch,'Objetivo: '+f.goal,'Canal / formato: '+f.channel+' / '+f.format,'Estructura: situación de la audiencia → dato verificado de la sede → una acción clara.','Fuente: '+(f.goal==='Explorar licencia'?'web oficial de licencias; no prometer ROI ni territorios':'menú y ubicación oficiales de '+f.branch),'Activo: fotografía propia autorizada; no usar imágenes de otra sede.','CTA: '+f.goal+'.','Métrica: clic o solicitud verificable; no atribuir ventas externas.','Aprobación: responsable de marca. Publicación: pendiente.'].join('\\n');});''')
  (R/'analisis').mkdir(exist_ok=True);(R/'analisis/index.html').write_text(page('Diagnóstico',markdown((R/'docs/01-diagnostico.md').read_text())))
  manifest=json.loads((R/'media-hub/data/manifest.json').read_text())
- media='<h1>Medios y menús.<br>Con origen y límites.</h1><p>Consulta: 14-dic-2026. 28 imágenes revisadas y cuatro PDF. 21 fotos de catálogo se usan en la web; cinco imágenes referenciales se conservan solo como evidencia privada. Derechos de explotación comercial pendientes de revisión.</p><div class="cards">'
+ media='<h1>Medios y menús.<br>Con origen y límites.</h1><p>Consulta: 14-dic-2026. 36 imágenes en el Media Hub y cuatro PDF. La galería reúne nueve vistas del lugar, ocho añadidas en la investigación de huella digital. 21 fotos de catálogo se usan en la web; cinco imágenes referenciales se conservan solo como evidencia privada. Derechos de explotación comercial pendientes de revisión.</p><div class="cards">'
  for item in manifest['items']:
   for asset in item['assets']:
    status='Referencial: excluida del sitio' if item.get('visual_review')=='reference_image_excluded' else 'Fuente pública · revisión comercial pendiente'

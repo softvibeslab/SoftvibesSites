@@ -1,0 +1,169 @@
+{
+  "observed_at": "2026-12-14",
+  "base_url": "https://quehuevos.softvibes.art",
+  "release": "20261214-07",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/experiencia/",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/sucursales/",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/menu/?branch=playa",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/menu/?branch=tulum",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/licencias/",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/links/",
+      "status": 200,
+      "sha256": "4578e308e07514c03da9d393da319af23b0730574a7523609cc296823f69c501"
+    },
+    {
+      "path": "/assets/app.js",
+      "status": 200,
+      "sha256": "d03b156b547257c75aacc024cc618ba932338ebbc534dbcb1a594a7745ed794b"
+    },
+    {
+      "path": "/assets/brand-sections.js",
+      "status": 200,
+      "sha256": "15fcf24a7b3ddacfc26fc09b930403a543091b7b67ddb57c4159863daec096cd"
+    },
+    {
+      "path": "/assets/brand-content.js",
+      "status": 200,
+      "sha256": "2e62f08e6ad00022211cc85d965f9e8e685a2e94f7190199e994ab071c7d7f53"
+    },
+    {
+      "path": "/assets/place-sections.js",
+      "status": 200,
+      "sha256": "fe3e2d15160db9a672dc42e52e7c048cc74b4fe3a5d6a2c3863d0dafc98c4836"
+    },
+    {
+      "path": "/assets/place-data.js",
+      "status": 200,
+      "sha256": "537bdfa36fcf0341f0b46fc52cefb78562162c2a29cd26b685021f42bcb09600"
+    },
+    {
+      "path": "/assets/places.css",
+      "status": 200,
+      "sha256": "caf6b5fa812c9f305bd3420052fc6e822032d8b076abaa7c07f5d781a2c82d34"
+    },
+    {
+      "path": "/informe/index.html",
+      "status": 200,
+      "sha256": "95882cf3a3d94e84ccf80a617234535acc51dfb17b0843ce0db5e945d93f58dc"
+    },
+    {
+      "path": "/informe/huella-digital/index.html",
+      "status": 200,
+      "sha256": "cb125bb9763fc44f8e16fa21f7e5e9e741d9244af9b1a1127fa51ee6213e63a6"
+    },
+    {
+      "path": "/assets/img/lugar/playa-fachada-instagram.jpg",
+      "status": 200,
+      "sha256": "02e810f62f139fe3f6b38ddc99689248bdd2d1fd33230bc8306eedb7cbb25ad8"
+    },
+    {
+      "path": "/assets/img/lugar/playa-detalle-instagram.jpg",
+      "status": 200,
+      "sha256": "07deca7fb6a593de8a3bed741d3fc55f81204dc6e28feeb5e90a67264f64635c"
+    },
+    {
+      "path": "/assets/img/lugar/playa-terraza-instagram.jpg",
+      "status": 200,
+      "sha256": "d9454d6e504c06256dc69f477acd472efe2850bdd9a2476009aa9db3219315dd"
+    },
+    {
+      "path": "/assets/img/lugar/playa-cafe-instagram.jpg",
+      "status": 200,
+      "sha256": "2591d9c40547d13f48b810be055089ab05c9f125518018e924bf230770721ea6"
+    },
+    {
+      "path": "/assets/img/lugar/tulum-interior-oficial.jpg",
+      "status": 200,
+      "sha256": "b414314213cc04fcd4e96464961e7ff83733afcfe6d5df67a541b66536248826"
+    },
+    {
+      "path": "/assets/img/lugar/playa-interior-archivo.jpg",
+      "status": 200,
+      "sha256": "1b514cc918a26d9b8186d61e785aacb2fee48f7f0a9dec99cda63b425adad47c"
+    },
+    {
+      "path": "/assets/img/lugar/playa-barra-archivo.jpg",
+      "status": 200,
+      "sha256": "7a1a67e4d4117002d61a4e0b6760ce874c7e9d867af65d1979c1cc6eaad6874c"
+    },
+    {
+      "path": "/assets/img/lugar/playa-arbol-archivo.jpg",
+      "status": 200,
+      "sha256": "0a374746671a5117d575f9dedf45c0ce615d2b672384fd6428a918136395a2fc"
+    },
+    {
+      "path": "/assets/img/playa-ambiente.jpg",
+      "status": 200,
+      "sha256": "73ad71733b6053ee9a983eb6b7b4f584af1ff3c201f9ad99c461a98e486c9364"
+    },
+    {
+      "path": "/api/v1/bootstrap?branch_id=playa",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/bootstrap?branch_id=tulum",
+      "status": 200
+    },
+    {
+      "path": "/entrega/",
+      "status": 401
+    },
+    {
+      "path": "/media-hub/",
+      "status": 401
+    },
+    {
+      "path": "/entrega/paquetes/que-huevos-piloto-2026-12-14.zip",
+      "status": 401
+    },
+    {
+      "path": "/research/digital-footprint/source-index.json",
+      "status": 404
+    },
+    {
+      "path": "/app/.local/credentials.json",
+      "status": 404
+    },
+    {
+      "path": "/app/backend/server.py",
+      "status": 404
+    }
+  ],
+  "total": 32,
+  "tls_verified": true,
+  "asset_hashes": "matched",
+  "branch_catalogs": {
+    "playa": 45,
+    "tulum": 57
+  },
+  "private_access": "blocked without session",
+  "visual_render_review": "pending CUA availability",
+  "status": "passed"
+}

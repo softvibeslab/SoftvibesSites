@@ -1,0 +1,302 @@
+{
+  "observed_at": "2026-12-14",
+  "timezone": "America/Cancun",
+  "scope": "Canales oficiales y delivery; lectura pública sin transacciones ni contacto.",
+  "source_count": 10,
+  "sources": [
+    {
+      "id": "of-01-playa",
+      "title": "Sitio oficial Playa",
+      "url": "https://quehuevos.com.mx/",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-01-playa.md",
+      "quote": "La casa del avocado toast",
+      "limitations": "El formulario pregunta presupuesto en rangos, no publica una tarifa contractual ni rentabilidad. No se verificó atención ni pedido. El extractor web omite contacto; ese dato se comprobó en HTML local."
+    },
+    {
+      "id": "of-02-tulum",
+      "title": "Sitio oficial Tulum",
+      "url": "https://quehuevostulum.com.mx/",
+      "branch": "Tulum",
+      "file": "sources/of-02-tulum.md",
+      "quote": "Avenida Cobá en la plaza comercal Nea",
+      "limitations": "No apareció teléfono propio en la evidencia consultada. No se verificaron operación, propiedad legal, pedidos ni condiciones de licencia. El perfil IG se identificó por enlace oficial, no se inspeccionó su feed."
+    },
+    {
+      "id": "of-03-instagram",
+      "title": "Instagram Playa",
+      "url": "https://www.instagram.com/quehuevos_/",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-03-instagram.md",
+      "quote": "breakfast • lunch • cafe",
+      "limitations": "Sin Insights, identidad legal, alcance real ni rendimiento. Fechas y metadatos provienen del extractor; no se revisaron visualmente esos posts. Seguidores aproximados no deben convertirse en prueba comercial."
+    },
+    {
+      "id": "of-04-facebook",
+      "title": "Facebook Playa",
+      "url": "https://www.facebook.com/quehuevos5th/",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-04-facebook.md",
+      "quote": "Mexican Canadian fusion",
+      "limitations": "El teléfono contradice sitio e Instagram actuales. No se probó si sigue activo; no etiquetarlo como desconectado. No sumar recomendaciones Facebook a calificaciones Google/Tripadvisor."
+    },
+    {
+      "id": "of-05-tiktok",
+      "title": "TikTok Playa",
+      "url": "https://www.tiktok.com/@quehuevos_",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-05-tiktok.md",
+      "quote": "Restaurante de desayunos en Playa Del Carmen",
+      "limitations": "No se accedió a analytics ni se revisaron videos individuales; cifras de seguidores/likes del extractor no prueban ventas o alcance actual."
+    },
+    {
+      "id": "of-06-whatsapp",
+      "title": "Catálogo WhatsApp Playa",
+      "url": "https://www.whatsapp.com/catalog/5219841696983/?app_absent=0&utm_source=ig",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-06-whatsapp.md",
+      "quote": "Open app",
+      "limitations": "No hubo productos ni precios legibles en el catálogo. No se inició conversación, no se probó atención ni confirmación de pedido. No usar esta evidencia para atribuir servicio a Tulum."
+    },
+    {
+      "id": "of-07-youtube",
+      "title": "Colaboración musical enlazada por la web",
+      "url": "https://www.youtube.com/watch?v=1b_4ngqj4c0",
+      "branch": "Marca / Playa del Carmen",
+      "file": "sources/of-07-youtube.md",
+      "quote": "Sponsor - QUE HUEVOS",
+      "limitations": "No demuestra que la marca tenga canal YouTube propio ni permiso para reutilizar música/frames fuera del embed. No hubo análisis visual o sonoro del video."
+    },
+    {
+      "id": "of-08-rappi-playa",
+      "title": "Rappi Playa",
+      "url": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "branch": "Playa del Carmen",
+      "file": "sources/of-08-rappi-playa.md",
+      "quote": "Que Huevos",
+      "limitations": "La respuesta pública parcial no permite concluir ausencia o cierre. Precios, cobertura, promociones y disponibilidad dependen de sesión; no fijarlos como garantía del restaurante."
+    },
+    {
+      "id": "of-09-rappi-tulum",
+      "title": "Rappi Tulum",
+      "url": "https://www.rappi.com.mx/restaurantes/1930419602-que-huevos",
+      "branch": "Tulum",
+      "file": "sources/of-09-rappi-tulum.md",
+      "quote": "Que Huevos - Fraccionamiento Aldea Zama",
+      "limitations": "No se hizo checkout ni prueba de cobertura. No interpretar tiempos, promociones ni disponibilidad indexados como vigentes para cada visitante. Una ficha no prueba identidad societaria."
+    },
+    {
+      "id": "of-10-tomato",
+      "title": "Ficha Tomato de nombre coincidente",
+      "url": "https://tomato.mx/en/que-huevos",
+      "branch": "Tulum declarado por plataforma; sede exacta sin verificar",
+      "file": "sources/of-10-tomato.md",
+      "quote": "This menu is empty",
+      "limitations": "No hay dirección visible que permita asegurar relación con NEA. Contradicción interna: las FAQs no demuestran una operación disponible."
+    }
+  ],
+  "branches": [
+    {
+      "id": "playa",
+      "official_site": "https://quehuevos.com.mx/",
+      "address": "5a Avenida esquina Calle 48 Norte, Playa del Carmen",
+      "hours_declared": "07:00–15:00 todos los días",
+      "phone": "9841696983",
+      "whatsapp": "https://wa.me/529841696983",
+      "instagram": "https://www.instagram.com/quehuevos_/",
+      "facebook": "https://www.facebook.com/quehuevos5th/",
+      "tiktok": "https://www.tiktok.com/@quehuevos_",
+      "rappi": "https://www.rappi.com.mx/restaurantes/1923210872-que-huevos",
+      "source_ids": [
+        "of-01-playa",
+        "of-03-instagram",
+        "of-05-tiktok",
+        "of-08-rappi-playa"
+      ]
+    },
+    {
+      "id": "tulum",
+      "official_site": "https://quehuevostulum.com.mx/",
+      "address": "Plaza NEA, Avenida Cobá, Aldea Zama SM2 MZ1 LT12, Tulum",
+      "directions_declared": "Frente al hotel Moxy y Patito",
+      "hours_declared": "07:00–15:00 todos los días",
+      "phone": null,
+      "whatsapp": null,
+      "instagram": "https://www.instagram.com/quehuevos_tulum/",
+      "instagram_basis": "Enlace desde HTML oficial; feed no inspeccionado",
+      "rappi": "https://www.rappi.com.mx/restaurantes/1930419602-que-huevos",
+      "source_ids": [
+        "of-02-tulum",
+        "of-09-rappi-tulum"
+      ]
+    }
+  ],
+  "licensing": {
+    "status": "Oferta pública declarada; condiciones no verificadas",
+    "official_term": "licencias de uso de marca",
+    "source_ids": [
+      "of-01-playa",
+      "of-02-tulum"
+    ],
+    "do_not_claim": [
+      "cuota contractual",
+      "retorno de inversión",
+      "rentabilidad",
+      "franquicia certificada",
+      "paquete incluido",
+      "inversión mínima garantizada"
+    ],
+    "form_budget_ranges_mxn": [
+      "2.5–3.5 millones",
+      "3.6–4.6 millones",
+      "más de 5 millones"
+    ],
+    "budget_range_meaning": "Opciones de calificación del formulario; no oferta económica documentada"
+  },
+  "conflicts": [
+    {
+      "field": "Teléfono Playa",
+      "primary": "9841696983",
+      "other": "9841423910",
+      "other_source": "of-04-facebook",
+      "decision": "Priorizar web oficial/Instagram, no afirmar número anterior inactivo."
+    }
+  ],
+  "excluded_channels": [
+    {
+      "name": "Tomato",
+      "url": "https://tomato.mx/en/que-huevos",
+      "reason": "Menú vacío e identidad de sede sin confirmar",
+      "source_id": "of-10-tomato"
+    },
+    {
+      "name": "Uber Eats",
+      "url": null,
+      "reason": "Búsqueda dirigida no encontró ficha inequívoca; ausencia no demostrada."
+    },
+    {
+      "name": "Rappi nombre coincidente CDMX",
+      "url": "https://www.rappi.com.mx/restaurantes/1930064596-que-huevos",
+      "reason": "Consulta devolvió error de acceso; sin evidencia nueva de sede/relación. No importar contenido."
+    }
+  ],
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=1b_4ngqj4c0",
+    "classification": "Colaboración musical patrocinada, según créditos",
+    "publisher": "Sistemático Oficial",
+    "date": "2022-11-23",
+    "source_id": "of-07-youtube"
+  },
+  "recommendations": [
+    {
+      "priority": "P0",
+      "action": "Vincular ubicación, menú, Instagram y Rappi al selector de sede.",
+      "basis": "Datos declarados por sede; reducción de errores es hipótesis UX, no impacto demostrado."
+    },
+    {
+      "priority": "P0",
+      "action": "No aplicar WhatsApp Playa automáticamente a Tulum.",
+      "basis": "Falta contacto Tulum verificado."
+    },
+    {
+      "priority": "P0",
+      "action": "Separar ruta de licencias y visita/pedido sin publicar términos económicos no documentados.",
+      "basis": "Oferta declarada; sin documentos económicos."
+    },
+    {
+      "priority": "P1",
+      "action": "Mostrar ambiente, café y comunidad con fotos revisadas del local y sede correcta.",
+      "basis": "Temas oficiales IG; hipótesis visual a contrastar con revisión fotográfica y reputación."
+    },
+    {
+      "priority": "P1",
+      "action": "Corregir uniformidad de teléfono/bios en canales oficiales cuando el administrador lo autorice.",
+      "basis": "Conflicto observado Facebook frente a web/IG."
+    }
+  ],
+  "theses": [
+    {
+      "id": "of-h1",
+      "claim": "La huella requiere información específica por sede.",
+      "status": "Hechos declarados respaldados; beneficio en conversiones insuficiente evidencia",
+      "independence_note": "Sitios y perfiles pertenecen a la misma marca; no son tres fuentes independientes."
+    },
+    {
+      "id": "of-h2",
+      "claim": "La oferta de licencias justifica una ruta de captación propia.",
+      "status": "Oferta pública confirmada como declaración; desempeño o rentabilidad insuficiente evidencia",
+      "independence_note": "Dos sitios de una misma marca cuentan como una voz."
+    }
+  ],
+  "verified_copy": [
+    {
+      "es": "Playa del Carmen · 5a Avenida y Calle 48 Norte",
+      "source_ids": [
+        "of-01-playa",
+        "of-05-tiktok"
+      ]
+    },
+    {
+      "es": "Tulum · Plaza NEA, Avenida Cobá",
+      "source_ids": [
+        "of-02-tulum",
+        "of-09-rappi-tulum"
+      ]
+    },
+    {
+      "es": "Menú en español e inglés para cada sede",
+      "source_ids": [
+        "of-01-playa",
+        "of-02-tulum"
+      ]
+    },
+    {
+      "es": "Conoce las licencias de uso de marca",
+      "source_ids": [
+        "of-01-playa",
+        "of-02-tulum"
+      ]
+    }
+  ],
+  "media_candidates": [
+    {
+      "page_url": "https://www.instagram.com/quehuevos_/reel/DfbPMIisWuQ/",
+      "asset_url": "https://scontent.cdninstagram.com/v/t51.82787-15/887929305_18436253644147635_1984333031709682483_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bNjqFeq2DesQ7kNvwGnzjD4&_nc_oc=AdpNIRGL28xJ8Zw0wpiYfkHKVs2eeKoRwXsN9BQMo4nCowSuN682yKKu9ErsVvFon_M&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=6Lsx6cc91tULWc8ElSWPQQ&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVF_teJhMIu3eUZHJ6TpUKU_vqp2TgWfo3qnfF161LOIA&oe=6B2585A4",
+      "source_id": "of-03-instagram",
+      "branch": "Playa",
+      "description": "Posible café/preparación",
+      "basis": "Metadatos alt del extractor; no inspección visual",
+      "downloaded": false,
+      "rights": "No verificados; origen público no equivale a licencia de reutilización"
+    },
+    {
+      "page_url": "https://www.instagram.com/quehuevos_/reel/DfOoQ5KMxh1/",
+      "asset_url": "https://scontent.cdninstagram.com/v/t51.82787-15/885294845_18435428773147635_8506948542676240888_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=x46Oowhz1AgQ7kNvwFk4WDn&_nc_oc=AdokJDEYRaoZobzn-qeyRY5-pLy4yHk1zKPm5njHQBaKmQcdLdJhJ-zw66qNXs5vKio&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=6Lsx6cc91tULWc8ElSWPQQ&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUDnZdHSSnkjz6pX_UeGO_dQVqwQNmTIJwSQqMulDonsQ&oe=6B258A25",
+      "source_id": "of-03-instagram",
+      "branch": "Playa",
+      "description": "Posible convivencia/mesas",
+      "basis": "Metadatos alt del extractor; no inspección visual",
+      "downloaded": false,
+      "rights": "No verificados; origen público no equivale a licencia de reutilización"
+    },
+    {
+      "page_url": "https://www.instagram.com/quehuevos_tulum/",
+      "asset_url": null,
+      "source_id": "of-02-tulum",
+      "branch": "Tulum",
+      "description": "Perfil propio enlazado por sitio oficial; candidato para buscar fotos de sede",
+      "basis": "Enlace HTML; no inspección visual",
+      "downloaded": false,
+      "rights": "No verificados"
+    }
+  ],
+  "refresh_targets": [
+    "Teléfonos y bios por sede",
+    "Horario en fechas especiales",
+    "PDFs y fecha del menú",
+    "Disponibilidad real Rappi por sede",
+    "Identidad/menú Tomato",
+    "Documentos de licencia",
+    "Anuncios próximos de Coffee Party y otros eventos"
+  ]
+}

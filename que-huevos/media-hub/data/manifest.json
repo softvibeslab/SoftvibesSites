@@ -694,6 +694,238 @@
           "sha256": "7ee34ef80c45543b5bffdf6a1ec72a117ffa55a6a9ab13eedac15509f8790f06"
         }
       ]
+    },
+    {
+      "id": "playa-fachada-instagram",
+      "post_url": "https://www.instagram.com/quehuevos_/p/Dfw4HuMlaME/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "canal_oficial"
+      ],
+      "alt": "La esquina de Qué Huevos",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-official-instagram",
+      "credit": "Qué Huevos · Instagram",
+      "publication_date": "2026-11-15",
+      "capture_date": null,
+      "archive_year": null,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-fachada-instagram.jpg",
+          "kind": "image",
+          "local_path": "media/playa-fachada-instagram.jpg",
+          "download_status": "downloaded",
+          "sha256": "02e810f62f139fe3f6b38ddc99689248bdd2d1fd33230bc8306eedb7cbb25ad8"
+        }
+      ]
+    },
+    {
+      "id": "playa-detalle-instagram",
+      "post_url": "https://www.instagram.com/quehuevos_/p/DgcYbkkFW78/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "canal_oficial"
+      ],
+      "alt": "Nuestro rincón de Playa",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-official-instagram",
+      "credit": "Qué Huevos · Instagram",
+      "publication_date": "2026-12-02",
+      "capture_date": null,
+      "archive_year": null,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-detalle-instagram.jpg",
+          "kind": "image",
+          "local_path": "media/playa-detalle-instagram.jpg",
+          "download_status": "downloaded",
+          "sha256": "07deca7fb6a593de8a3bed741d3fc55f81204dc6e28feeb5e90a67264f64635c"
+        }
+      ]
+    },
+    {
+      "id": "playa-terraza-instagram",
+      "post_url": "https://www.instagram.com/quehuevos_/reel/DfOoQ5KMxh1/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "canal_oficial"
+      ],
+      "alt": "Mañanas en la terraza",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-official-instagram",
+      "credit": "Qué Huevos · Instagram",
+      "publication_date": "2026-11-01",
+      "capture_date": null,
+      "archive_year": null,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-terraza-instagram.jpg",
+          "kind": "image",
+          "local_path": "media/playa-terraza-instagram.jpg",
+          "download_status": "downloaded",
+          "sha256": "d9454d6e504c06256dc69f477acd472efe2850bdd9a2476009aa9db3219315dd"
+        }
+      ]
+    },
+    {
+      "id": "playa-cafe-instagram",
+      "post_url": "https://www.instagram.com/quehuevos_/p/DgASk-PmyS1/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "canal_oficial"
+      ],
+      "alt": "Un café frente a la Quinta",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-official-instagram",
+      "credit": "Qué Huevos · Instagram",
+      "publication_date": "2026-11-21",
+      "capture_date": null,
+      "archive_year": null,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-cafe-instagram.jpg",
+          "kind": "image",
+          "local_path": "media/playa-cafe-instagram.jpg",
+          "download_status": "downloaded",
+          "sha256": "2591d9c40547d13f48b810be055089ab05c9f125518018e924bf230770721ea6"
+        }
+      ]
+    },
+    {
+      "id": "tulum-interior-oficial",
+      "post_url": "https://quehuevostulum.com.mx/",
+      "branch_ids": [
+        "tulum"
+      ],
+      "tags": [
+        "establecimiento",
+        "canal_oficial"
+      ],
+      "alt": "La barra de Tulum",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-official-tulum",
+      "credit": "Qué Huevos Tulum · sitio oficial",
+      "publication_date": null,
+      "capture_date": null,
+      "archive_year": null,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "tulum-interior-oficial.jpg",
+          "kind": "image",
+          "local_path": "media/tulum-interior-oficial.jpg",
+          "download_status": "downloaded",
+          "sha256": "b414314213cc04fcd4e96464961e7ff83733afcfe6d5df67a541b66536248826"
+        }
+      ]
+    },
+    {
+      "id": "playa-interior-archivo",
+      "post_url": "https://arqa.com/comunidad/obras/que-huevos/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "archivo"
+      ],
+      "alt": "Por dentro: azulejo y café",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-arqa-architecture",
+      "credit": "Alamillo Design Studio · ARQA · archivo 2018",
+      "publication_date": null,
+      "capture_date": null,
+      "archive_year": 2018,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-interior-archivo.jpg",
+          "kind": "image",
+          "local_path": "media/playa-interior-archivo.jpg",
+          "download_status": "downloaded",
+          "sha256": "1b514cc918a26d9b8186d61e785aacb2fee48f7f0a9dec99cda63b425adad47c"
+        }
+      ]
+    },
+    {
+      "id": "playa-barra-archivo",
+      "post_url": "https://arqa.com/comunidad/obras/que-huevos/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "archivo"
+      ],
+      "alt": "La barra de madera",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-arqa-architecture",
+      "credit": "Alamillo Design Studio · ARQA · archivo 2018",
+      "publication_date": null,
+      "capture_date": null,
+      "archive_year": 2018,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-barra-archivo.jpg",
+          "kind": "image",
+          "local_path": "media/playa-barra-archivo.jpg",
+          "download_status": "downloaded",
+          "sha256": "7a1a67e4d4117002d61a4e0b6760ce874c7e9d867af65d1979c1cc6eaad6874c"
+        }
+      ]
+    },
+    {
+      "id": "playa-arbol-archivo",
+      "post_url": "https://arqa.com/comunidad/obras/que-huevos/",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "establecimiento",
+        "archivo"
+      ],
+      "alt": "Un árbol entre mesas",
+      "rights_status": "pending_review",
+      "usage_scope": "User-requested brand demonstration; no commercial license inferred",
+      "source_id": "ph-arqa-architecture",
+      "credit": "Alamillo Design Studio · ARQA · archivo 2018",
+      "publication_date": null,
+      "capture_date": null,
+      "archive_year": 2018,
+      "visual_review": "venue_photo_reviewed",
+      "assets": [
+        {
+          "id": "playa-arbol-archivo.jpg",
+          "kind": "image",
+          "local_path": "media/playa-arbol-archivo.jpg",
+          "download_status": "downloaded",
+          "sha256": "0a374746671a5117d575f9dedf45c0ce615d2b672384fd6428a918136395a2fc"
+        }
+      ]
     }
   ],
   "coverage": "2 imágenes primarias + 26 imágenes del catálogo Rappi Playa revisadas; 5 referenciales excluidas del sitio; 4 PDF oficiales.",

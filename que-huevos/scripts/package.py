@@ -20,6 +20,8 @@ DENY = {'.local', '__pycache__', '.git', '.venv', 'node_modules', 'backups',
 
 def allowed(path):
     parts = path.parts
+    if parts[:3] == ('research', 'digital-footprint', 'photography') and (path.suffix == '.html' or path.name.endswith('-text.txt')):
+        return False
     return (parts[0] in TOP and not any(p in DENY or p.startswith('.env') for p in parts)
             and path.suffix not in {'.pyc', '.db', '.log', '.zip'}
             and '.sqlite' not in path.name and not path.name.endswith('.pem'))
