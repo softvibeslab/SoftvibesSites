@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "project_id": "casa-demo",
+  "brand": {
+    "name": "Casa Demo",
+    "tagline": "Una mesa de ejemplo",
+    "description": "Restaurante ficticio para probar el starter de gastronomía. No es un negocio real.",
+    "accent": "#8a4b2f"
+  },
+  "niche": "gastronomy",
+  "locale": "es-MX",
+  "timezone": "America/Cancun",
+  "currency": "MXN",
+  "domain": "https://example.com",
+  "demo": true,
+  "contact": {
+    "email": "hola@example.com",
+    "whatsapp": "529840000000"
+  },
+  "conversion": {
+    "label": "Ver el menú de ejemplo",
+    "goal": "consultation"
+  },
+  "offers": [
+    {
+      "id": "menu-ejemplo",
+      "title": "Menú de demostración",
+      "description": "Selección ficticia. Los precios no están verificados para venta.",
+      "price": null
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Este restaurante existe?",
+      "answer": "No. Es un ejemplo para generar el expediente, la marca y las plantillas de intake."
+    }
+  ],
+  "findings": [
+    {
+      "id": "hallazgo-1",
+      "title": "Hace falta el menú del cliente",
+      "detail": "El ejemplo no trae precios reales. El importador los deja sin verificar hasta una aprobación humana.",
+      "status": "demo",
+      "source_ids": ["src-demo"]
+    }
+  ],
+  "starter": "gastronomy",
+  "modules": []
+}

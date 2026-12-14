@@ -30,10 +30,11 @@ python3 scripts/framework.py audit projects/mi-estudio
 ```sh
 python3 scripts/framework.py init --config examples/studio/project.json --starter node-editorial --output projects/editorial
 python3 scripts/framework.py init --config examples/studio/project.json --starter python-cms --output projects/catalogo
+python3 scripts/framework.py init --config examples/restaurant/project.json --starter gastronomy --output projects/restaurante
 python3 scripts/framework.py init --config examples/real-estate/project.json --starter astro-php --output projects/inmobiliaria
 ```
 
-Después leer el README de `site/` en el proyecto creado. Cada CMS tiene runtime, almacenamiento, instalación y pruebas propios. La CLI no inicia servidores, instala dependencias ni configura credenciales al crear el proyecto. Astro aplica su configurador con Node; los starters editoriales importan la configuración inicial según su README.
+`gastronomy` no es un CMS: deja la marca, el expediente de onboarding y las plantillas de menú. Después leer el README de `site/` en el proyecto creado. Cada CMS tiene runtime, almacenamiento, instalación y pruebas propios. La CLI no inicia servidores, instala dependencias ni configura credenciales al crear el proyecto. Astro aplica su configurador con Node; los starters editoriales importan la configuración inicial según su README.
 
 ## Contratos y alcance
 

@@ -1,0 +1,2 @@
+id,nombre,ciudad,direccion,zona_horaria,horario,whatsapp,telefono,operador,impuesto_bps,empaque_mxn,capacidad,mapas,sitio,fuente
+centro,Centro,Ciudad Demo,Calle Ejemplo 1,America/Cancun,todos=07:00-15:00,529840000000,,operator-pending-centro,0,20,12,https://example.com/mapa,https://example.com,menu-demo

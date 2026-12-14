@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Negocio del intake",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "slug", "currency", "timezone"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 120},
+    "slug": {"type": "string", "pattern": "^[a-z0-9-]{1,60}$"},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "timezone": {"type": "string", "minLength": 1, "maxLength": 80},
+    "priorities": {"type": "array", "items": {"type": "string", "maxLength": 40}},
+    "menu_scope": {"type": "string", "maxLength": 400},
+    "website": {"type": "string", "maxLength": 300},
+    "email": {"type": "string", "maxLength": 200},
+    "whatsapp": {"type": ["string", "null"], "maxLength": 20}
+  }
+}

@@ -2,6 +2,7 @@
 import contextlib
 import json
 import os
+import re
 import sqlite3
 from pathlib import Path
 
@@ -24,6 +25,8 @@ CREATE TABLE IF NOT EXISTS webhook_events(id TEXT PRIMARY KEY,event_type TEXT NO
 CREATE TABLE IF NOT EXISTS ledger(id TEXT PRIMARY KEY,user_id TEXT REFERENCES users(id),branch_id TEXT REFERENCES branches(id),order_id TEXT REFERENCES orders(id),points INTEGER NOT NULL,kind TEXT NOT NULL,event_key TEXT UNIQUE NOT NULL,created_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS surveys(id TEXT PRIMARY KEY,order_id TEXT UNIQUE REFERENCES orders(id),branch_id TEXT NOT NULL,nps INTEGER NOT NULL,csat INTEGER NOT NULL,comment TEXT NOT NULL,created_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY AUTOINCREMENT,actor_id TEXT,branch_id TEXT,action TEXT NOT NULL,entity_id TEXT,details TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS authorizations(id TEXT PRIMARY KEY,action TEXT NOT NULL,destination TEXT NOT NULL,granted_by TEXT NOT NULL,actor_id TEXT,note TEXT NOT NULL DEFAULT '',created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS authorization_uses(id INTEGER PRIMARY KEY AUTOINCREMENT,authorization_id TEXT NOT NULL,action TEXT NOT NULL,destination TEXT NOT NULL,actor_id TEXT,result TEXT NOT NULL,created_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS events(id TEXT PRIMARY KEY,name TEXT NOT NULL,branch_id TEXT,order_id TEXT,modality TEXT,channel TEXT,campaign TEXT,properties TEXT NOT NULL,created_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS cms(scope TEXT NOT NULL,lang TEXT NOT NULL,draft_id TEXT,version INTEGER NOT NULL DEFAULT 0,published_id TEXT,PRIMARY KEY(scope,lang));
 CREATE TABLE IF NOT EXISTS content_versions(id TEXT PRIMARY KEY,scope TEXT NOT NULL,lang TEXT NOT NULL,version INTEGER NOT NULL,data TEXT NOT NULL,status TEXT NOT NULL,created_by TEXT,created_at TEXT NOT NULL);
@@ -39,11 +42,13 @@ def loads(value):
     return json.loads(value) if value else None
 
 class Database:
-    def __init__(self, directory):
+    def __init__(self, directory, filename='restaurant.sqlite3'):
         self.directory = Path(directory).resolve()
         self.directory.mkdir(parents=True, exist_ok=True, mode=0o700)
         os.chmod(self.directory, 0o700)
-        self.path = self.directory / 'que-huevos.sqlite3'
+        if not isinstance(filename, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,79}', filename) or '..' in filename:
+            raise ValueError('Nombre de base inválido.')
+        self.path = self.directory / filename
         with contextlib.closing(self.connect()) as db:
             db.executescript(SCHEMA)
         os.chmod(self.path, 0o600)

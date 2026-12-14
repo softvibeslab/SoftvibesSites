@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Expediente de onboarding de un cliente",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "client_slug", "phase", "phases", "gates", "open_questions", "authorizations", "artifacts"],
+  "properties": {
+    "schema_version": {"const": "onboarding-1"},
+    "client_slug": {"type": "string", "pattern": "^[a-z0-9-]{1,60}$", "minLength": 1, "maxLength": 60},
+    "phase": {"enum": ["F0", "F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8"]},
+    "phases": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "status"],
+        "properties": {
+          "id": {"enum": ["F0", "F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8"]},
+          "name": {"type": "string", "minLength": 1, "maxLength": 120},
+          "status": {"enum": ["pending", "in_progress", "done", "blocked"]}
+        }
+      }
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["G1", "G2", "G3", "G4", "G5", "G6"],
+      "properties": {
+        "G1": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}},
+        "G2": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}},
+        "G3": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}},
+        "G4": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}},
+        "G5": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}},
+        "G6": {"type": "object", "additionalProperties": false, "required": ["status", "approver", "label"], "properties": {"status": {"enum": ["pending", "approved", "rejected", "waived"]}, "approver": {"type": "string", "minLength": 1, "maxLength": 80}, "label": {"type": "string", "minLength": 1, "maxLength": 160}}}
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "field", "status"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1, "maxLength": 80},
+          "phase": {"type": "string", "maxLength": 8},
+          "branch": {"type": "string", "maxLength": 60},
+          "field": {"type": "string", "minLength": 1, "maxLength": 80},
+          "asked_via": {"type": "string", "maxLength": 40},
+          "status": {"enum": ["waiting", "answered", "cancelled"]}
+        }
+      }
+    },
+    "authorizations": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["action", "destination", "status"],
+        "properties": {
+          "action": {"enum": ["publish", "import_production", "price_change", "send_message", "point_domain"]},
+          "destination": {"type": "string", "minLength": 1, "maxLength": 200},
+          "status": {"enum": ["pending", "approved", "used"]},
+          "granted_by": {"type": "string", "maxLength": 120}
+        }
+      }
+    },
+    "artifacts": {"type": "array", "maxItems": 200, "items": {"type": "string", "minLength": 1, "maxLength": 200}}
+  }
+}

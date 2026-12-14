@@ -46,14 +46,14 @@ class Stripe:
         except (urllib.error.URLError, TimeoutError, ValueError):
             fail(502, 'payment_provider', 'La pasarela no confirmó la operación. Consulta su estado antes de reintentar.')
 
-    def checkout(self, order):
+    def checkout(self, order, product_name='Pedido'):
         return self.call('checkout/sessions', {
             'mode': 'payment', 'payment_method_types[0]': 'card',
             'client_reference_id': order['id'], 'metadata[order_id]': order['id'],
             'payment_intent_data[metadata][order_id]': order['id'],
             'line_items[0][price_data][currency]': 'mxn',
             'line_items[0][price_data][unit_amount]': order['total_cents'],
-            'line_items[0][price_data][product_data][name]': 'Qué Huevos · ' + order['number'],
+            'line_items[0][price_data][product_data][name]': str(product_name or 'Pedido') + ' · ' + order['number'],
             'line_items[0][quantity]': 1,
             'success_url': self.base_url + '/pedido/?token=' + order['token'] + '&checkout=return',
             'cancel_url': self.base_url + '/pedido/?token=' + order['token'] + '&checkout=cancel',
