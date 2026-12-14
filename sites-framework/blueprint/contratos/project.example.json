@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.0-proposed",
+  "record_type": "project",
+  "project_id": "project-demo",
+  "agency_id": "agency-demo",
+  "organization_id": "org-demo",
+  "niche": "gastronomy",
+  "preset": {
+    "id": "restaurant-branches",
+    "version": "0.1.0-proposed"
+  },
+  "brand": {
+    "name": "Cocina Demo",
+    "domain": "https://cocina.example.com"
+  },
+  "locale": "es-MX",
+  "currency": "MXN",
+  "timezone": "America/Cancun",
+  "mode": "demo",
+  "modules": [
+    {
+      "id": "site",
+      "version": "0.1.0-proposed"
+    },
+    {
+      "id": "catalog",
+      "version": "0.1.0-proposed"
+    },
+    {
+      "id": "branches",
+      "version": "0.1.0-proposed"
+    },
+    {
+      "id": "cms",
+      "version": "0.1.0-proposed"
+    },
+    {
+      "id": "media",
+      "version": "0.1.0-proposed"
+    },
+    {
+      "id": "table-summary",
+      "version": "0.1.0-proposed"
+    }
+  ],
+  "artifact_families": [
+    "F01",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F12",
+    "F13",
+    "F21",
+    "F24",
+    "F25",
+    "F28",
+    "F31"
+  ],
+  "source_ids": [],
+  "unknowns": [
+    "Menú y precios por validar",
+    "Datos operativos por confirmar"
+  ],
+  "external_authorization_refs": []
+}

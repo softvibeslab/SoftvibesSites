@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empaquetar white label"
+  short_description: "Crear una distribución limpia y reproducible"
+  default_prompt: "Usa $empaquetar-whitelabel para trabajar en mi proyecto con evidencia y verificación."

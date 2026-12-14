@@ -1,0 +1,129 @@
+{
+  "facts": [
+    {
+      "id": "brand",
+      "value": "Restaurante de desayunos, lunch y café",
+      "source_ids": [
+        "site",
+        "instagram",
+        "facebook"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "priorities",
+      "value": "Restaurante y expansión por licencias",
+      "source_ids": [
+        "user-instruction"
+      ],
+      "status": "confirmed-by-user"
+    },
+    {
+      "id": "playa-location",
+      "value": "Quinta Avenida esquina calle 48, Playa del Carmen",
+      "source_ids": [
+        "facebook",
+        "tiktok"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "tulum-location",
+      "value": "Plaza NEA, Aldea Zama SM2 MZ1 LT12, Tulum",
+      "source_ids": [
+        "tulum-site"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "hours",
+      "value": "07:00–15:00 diario; confirmar excepciones",
+      "source_ids": [
+        "instagram",
+        "tiktok",
+        "menu-playa-es",
+        "tulum-site"
+      ],
+      "status": "documentary-not-operational"
+    },
+    {
+      "id": "order-phone",
+      "value": "9841696983; enlace web wa.me/529841696983",
+      "source_ids": [
+        "site",
+        "instagram",
+        "whatsapp"
+      ],
+      "status": "observed-preferred-order-channel"
+    },
+    {
+      "id": "phone-conflict",
+      "value": "Facebook muestra 9841423910, distinto del canal de pedidos",
+      "source_ids": [
+        "facebook",
+        "site"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "menu-difference",
+      "value": "Avocado toast 190 MXN Playa y 187 MXN Tulum",
+      "source_ids": [
+        "menu-playa-es",
+        "menu-tulum-es"
+      ],
+      "status": "documentary-not-operational"
+    },
+    {
+      "id": "packaging-playa",
+      "value": "20 MXN por platillo para llevar, según PDF",
+      "source_ids": [
+        "menu-playa-es"
+      ],
+      "status": "pending-operational-approval"
+    },
+    {
+      "id": "packaging-tulum",
+      "value": "20 MXN para pedidos para llevar/domicilio; lectura por pedido pendiente de confirmar",
+      "source_ids": [
+        "menu-tulum-es"
+      ],
+      "status": "pending-operational-approval"
+    },
+    {
+      "id": "license-ranges",
+      "value": "Rangos preguntados de capital; no cuotas de licencia ni promesa de inversión",
+      "source_ids": [
+        "site",
+        "tulum-site"
+      ],
+      "status": "observed"
+    },
+    {
+      "id": "video",
+      "value": "Videoclip de Sistemático de 2022; descripción acredita patrocinio de Qué Huevos",
+      "source_ids": [
+        "youtube"
+      ],
+      "status": "metadata-only"
+    },
+    {
+      "id": "business-metrics",
+      "value": "Ventas, margen, CAC, ROAS, conversión y satisfacción: ND",
+      "source_ids": [
+        "no-private-data"
+      ],
+      "status": "unknown"
+    }
+  ],
+  "unapproved": [
+    "operador legal por sede",
+    "territorios de licencia",
+    "inversión y regalías",
+    "stock y alérgenos",
+    "reglas Club",
+    "cobertura y tarifas de reparto",
+    "derechos de medios",
+    "privacidad comercial"
+  ]
+}

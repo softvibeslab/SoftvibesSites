@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-008 · Roles, datos y límites de instancia · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-008 · Roles, datos y límites de instancia</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Implementado: roles y aislamiento por sede. No multitenancy Agency/SaaS.</p>
+<h2>Objetivo</h2>
+<p>Evitar acceso indebido y mezcla de datos al reutilizar código y operar sedes.</p>
+<h2>Entradas y contrato</h2>
+<p>Owner, manager, editor, kitchen, driver y customer; users.branch_ids. Sesión HttpOnly, SameSite, CSRF y Origin. Base privada con permisos del sistema.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-008-R1: Solo copia técnica saneada; ningún dato, medio, cuenta o contacto del cliente fuente.</li>
+<li>QH-008-R2: Los IDs de sede provienen de configuración validada, no constantes de otro negocio.</li>
+<li>QH-008-R3: Roles server-side; no confiar en botones ocultos. Leads B2B globales exclusivos de owner.</li>
+<li>QH-008-R4: No servir raíz, .local, docs fuente, seed o raw con http.server. /entrega y archivos documentales requieren equipo.</li>
+<li>QH-008-R5: No publicar secretos en ZIP. Modo demo y producción requieren directorios distintos.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-008-A1: Otra sede configurable funciona con seed sin cambiar código.</li>
+<li>QH-008-A2: Anónimo no obtiene entrega/media-hub/analisis; traversal devuelve error.</li>
+<li>QH-008-A3: Cocina/reparto no pueden elevarse ni acceder al alcance ajeno.</li>
+<li>QH-008-A4: Escaneo de release no encuentra credenciales, bases, .env reales, rutas absolutas o archivos de otros clientes.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>test_backend.py (HTTP/roles/origin); test_brand_branches_are_configured_not_hardcoded; scripts/package.py. Responsable: backend/QA.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

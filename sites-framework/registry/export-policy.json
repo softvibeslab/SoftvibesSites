@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "forbidden_literals": [],
+  "notes": "Añadir aquí nombres, dominios o contactos de la base que no deban aparecer en nuevos proyectos. El empaquetador excluye runtime y datos privados por lista de rutas permitidas."
+}

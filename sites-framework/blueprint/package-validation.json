@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "ok": true,
+  "markdown_files": 19,
+  "specifications": 10,
+  "local_links_checked": 34,
+  "artifact_families": 33,
+  "contract_examples": 5,
+  "workflow_dag_valid": true,
+  "private_analysis_excluded_from_distribution": true,
+  "source_manifest_files": 38,
+  "implementation_tests_passed": 89,
+  "issues": [],
+  "limits": [
+    "Examples validated as JSON and selected relationships, not against future JSON Schemas.",
+    "No future implementation, production or provider validation implied."
+  ]
+}

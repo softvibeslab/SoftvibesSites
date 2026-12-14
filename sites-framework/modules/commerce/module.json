@@ -1,0 +1,9 @@
+{
+  "id": "commerce",
+  "name": "Comercio y pedido conversacional",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Un catálogo con consultas, órdenes, reservas y pagos separados.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

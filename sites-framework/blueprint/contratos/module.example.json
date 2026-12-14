@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0-proposed",
+  "record_type": "module",
+  "id": "commerce",
+  "version": "0.1.0-proposed",
+  "maturity": "planned",
+  "requires": [
+    "catalog",
+    "branches",
+    "identity"
+  ],
+  "optional_dependencies": [
+    "payments",
+    "loyalty",
+    "delivery"
+  ],
+  "incompatible_with": [],
+  "runtime": "python",
+  "configuration_schema": "commerce-config-v1",
+  "migrations": [],
+  "acceptance_spec": "SPEC-004",
+  "provider_requirements": [],
+  "capabilities": [
+    "quote",
+    "order",
+    "reservation"
+  ],
+  "commercial_activation_required": true
+}

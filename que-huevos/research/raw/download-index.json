@@ -1,0 +1,66 @@
+{
+  "site": {
+    "url": "https://quehuevos.com.mx/",
+    "bytes": 145140,
+    "status": 200,
+    "assets": [
+      "//img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "//img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/menu%20ingl%20QHP.2026-11-15.pdf",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=h:200,cg:true,m/qt=q:95",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:114,h:114,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:120,h:120,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:144,h:144,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:152,h:152,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:180,h:180,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:200,h:200,cg:true,m/cr=w:200,h:200/qt=q:95,",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:95",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:57,h:57,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:60,h:60,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:600,h:600,cg:true,m/cr=w:600,h:600/qt=q:95",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:72,h:72,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:100%25",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1023,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1279,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1350,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1534,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1535,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1920,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:2046,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:2301,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:2558,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:3069,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:3070,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:3837,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:3840,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:450,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:4605,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:5760,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:767,m",
+      "//img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:900,m",
+      "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg"
+    ]
+  },
+  "tulum": {
+    "url": "https://quehuevostulum.com.mx/",
+    "bytes": 133759,
+    "status": 200,
+    "assets": [
+      "//img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ENG%20-%202026-2.pdf",
+      "//img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=h:130,cg:true,m/qt=q:100/ll",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:114,h:114,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:120,h:120,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:144,h:144,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:152,h:152,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:180,h:180,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:57,h:57,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:60,h:60,m",
+      "//img1.wsimg.com/isteam/ip/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/logo%20QH.png/:/rs=w:72,h:72,m"
+    ]
+  },
+  "youtube-oembed": {
+    "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1b_4ngqj4c0&format=json",
+    "bytes": 836,
+    "status": 200
+  }
+}

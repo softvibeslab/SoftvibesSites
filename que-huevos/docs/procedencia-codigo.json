@@ -1,0 +1,38 @@
+[
+  {
+    "source": "chez-waffle/app/backend/db.py",
+    "destination": "app/backend/db.py",
+    "source_sha256": "8c5132c96fc5995ec0d9548fb7210ead5fe38f9a53f55ec7bd9c8b7410b1fbc8",
+    "use": "technical code only; adapted brand, branches, tests"
+  },
+  {
+    "source": "chez-waffle/app/backend/security.py",
+    "destination": "app/backend/security.py",
+    "source_sha256": "e176158240421fb9ebbe28c2f33bf0c5c48b7fe4e93a1f03bdc7d97dfbf5448e",
+    "use": "technical code only; adapted brand, branches, tests"
+  },
+  {
+    "source": "chez-waffle/app/backend/payments.py",
+    "destination": "app/backend/payments.py",
+    "source_sha256": "961f4a69e2dd3d98f0f4ebf73e125dd499da42b81480eb88dee5fa44eeece1f3",
+    "use": "technical code only; adapted brand, branches, tests"
+  },
+  {
+    "source": "chez-waffle/app/backend/service.py",
+    "destination": "app/backend/service.py",
+    "source_sha256": "9048fa2bf9916d7b8473b1cab6c5dd569d53f0b604b07757ef62b5bf0e622e2d",
+    "use": "technical code only; adapted brand, branches, tests"
+  },
+  {
+    "source": "chez-waffle/app/backend/server.py",
+    "destination": "app/backend/server.py",
+    "source_sha256": "d31c49460f829774863f2f88fee2a6de221dced81df8eb07578f6e69b74c3c9e",
+    "use": "technical code only; adapted brand, branches, tests"
+  },
+  {
+    "source": "chez-waffle/app/tests/test_backend.py",
+    "destination": "app/tests/test_backend.py",
+    "source_sha256": "d4c366d9bca8fcbc31ccc830df2e0a64633a9a064af47cfa9947d58f7e5a909f",
+    "use": "technical code only; adapted brand, branches, tests"
+  }
+]

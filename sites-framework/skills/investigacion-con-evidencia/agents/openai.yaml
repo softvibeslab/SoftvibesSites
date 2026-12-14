@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigar con evidencia"
+  short_description: "Convertir fuentes en hechos y límites explícitos"
+  default_prompt: "Usa $investigacion-con-evidencia para trabajar en mi proyecto con evidencia y verificación."

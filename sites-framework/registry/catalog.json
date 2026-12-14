@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "starters": [
+    {
+      "id": "static",
+      "status": "implemented",
+      "runtime": "Python 3.11+ para generar; HTML/CSS/JS para servir",
+      "niches": [
+        "professional-services",
+        "real-estate",
+        "artisan-food",
+        "creator",
+        "education",
+        "wellness",
+        "beauty",
+        "industrial"
+      ],
+      "path": "starters/static",
+      "checks": [
+        "tests/test_framework.py"
+      ]
+    },
+    {
+      "id": "astro-php",
+      "status": "implemented",
+      "runtime": "Node compatible con package.json y PHP 8.1+",
+      "niches": [
+        "real-estate",
+        "catalog"
+      ],
+      "path": "starters/astro-php",
+      "checks": [
+        "README.md del starter"
+      ]
+    },
+    {
+      "id": "node-editorial",
+      "status": "implemented",
+      "runtime": "Node; versión y comando en README del starter",
+      "niches": [
+        "creator",
+        "editorial",
+        "services"
+      ],
+      "path": "starters/node-editorial",
+      "checks": [
+        "README.md del starter"
+      ]
+    },
+    {
+      "id": "python-cms",
+      "status": "implemented",
+      "runtime": "Python; versión y comando en README del starter",
+      "niches": [
+        "catalog",
+        "editorial",
+        "services"
+      ],
+      "path": "starters/python-cms",
+      "checks": [
+        "README.md del starter"
+      ]
+    }
+  ],
+  "module_status": "Los módulos en modules/ son recetas con criterios de aceptación; no incluyen servicios externos conectados.",
+  "selection_policy": "Priorizar base del mismo nicho y conversión; adaptar estructura de nicho relacionado solo con justificación; investigar referencias actuales para nicho nuevo."
+}

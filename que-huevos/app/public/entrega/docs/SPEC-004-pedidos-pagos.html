@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-004 · Cotización, pedido, pago y cumplimiento · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-004 · Cotización, pedido, pago y cumplimiento</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Implementado: recogida y pagos simulados; adaptador Stripe y delivery por API heredados, sin activar.</p>
+<h2>Objetivo</h2>
+<p>Garantizar que el servidor controla precio, stock, cupo y estado de pedido.</p>
+<h2>Entradas y contrato</h2>
+<p>GET /slots; POST /quotes; POST /orders; GET /orders/{token}; POST /demo-payments/{token}; endpoints admin de status/payment/refund/assign. Importes MXN enteros.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-004-R1: No aceptar precios del cliente; validar modificadores requeridos y límites de cantidad.</li>
+<li>QH-004-R2: Cotización 10 minutos, snapshots de versiones, reserva de stock/cupo en transacción y clave idempotente.</li>
+<li>QH-004-R3: Pago, reembolso y cumplimiento son estados distintos. Un retorno de checkout no prueba pago.</li>
+<li>QH-004-R4: Demo solo loopback y sin Stripe live; pagos simulados pertenecen a la sesión creadora.</li>
+<li>QH-004-R5: No activar delivery sin CP, tarifas, mínimos y operador. No hay pedidos de mesa, POS ni CFDI.</li>
+<li>QH-004-R6: Ventas reales exigen verificación operativa/fiscal y autorización posterior; un operador Stripe por instancia.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-004-A1: Alterar precio en request devuelve 400; alterar una oferta invalida cotización previa.</li>
+<li>QH-004-A2: Dos compras simultáneas de la última unidad: solo una se crea.</li>
+<li>QH-004-A3: Webhook falso/duplicado o importe incorrecto no duplica dinero.</li>
+<li>QH-004-A4: Pago tardío de pedido vencido queda en revisión; no activa preparación automática.</li>
+<li>QH-004-A5: Cocina no puede cobrar ni acceder a contactos innecesarios.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>app/tests/test_backend.py: precios, concurrencia, pagos, roles y reembolsos; prueba Chrome de pedido Tulum. Responsable: backend/operaciones. Dependencia QH-02/08/09.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

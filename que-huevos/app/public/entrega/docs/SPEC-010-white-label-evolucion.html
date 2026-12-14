@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-010 · White label, agencia y expansión · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-010 · White label, agencia y expansión</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Aplicado: instancia de marca y proceso repetible. Propuesto: agencia/tenants, billing y cloud.</p>
+<h2>Objetivo</h2>
+<p>Convertir aprendizajes del piloto en componentes reutilizables sin transferir datos entre clientes.</p>
+<h2>Entradas y contrato</h2>
+<p>project.json v1 del framework, registry de artefactos, workflow-run.json, procedencia de código y SPECS. Contratos v2 del blueprint siguen propuestos.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-010-R1: Separar marca/configuración, catálogo de sede, datos privados, ejecución y artefactos.</li>
+<li>QH-010-R2: Extraer solo cambios genéricos después de pruebas con marcas ficticias; no copiar el expediente comercial como starter público.</li>
+<li>QH-010-R3: Licencias de marca de Qué Huevos son un flujo de negocio distinto de licenciar el software white label a agencias.</li>
+<li>QH-010-R4: No asumir que dos sedes comparten merchant, privacidad o permisos de una futura red de licenciatarios.</li>
+<li>QH-010-R5: Agency/SaaS requieren tenant_id, permisos, billing, cuotas, backups, migraciones y pruebas de aislamiento; no se implementaron en esta entrega.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-010-A1: Nuevo proyecto obtiene identidad/configuración propias y no revela datos del anterior.</li>
+<li>QH-010-A2: Matriz de 33 familias declara madurez real por artefacto; recetas no aparecen como funciones activas.</li>
+<li>QH-010-A3: Las tres vías comerciales se mantienen: entrega Softvibes, paquete para agencias y SaaS posterior.</li>
+<li>QH-010-A4: Decisión de avanzar a Cloud exige pilotos validados y alcance independiente.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>docs/04-arquitectura.md; docs/05-workflows.md; registry/artifacts.json. Responsable: producto/arquitectura. Dependencia: resultados del piloto y blueprint general.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

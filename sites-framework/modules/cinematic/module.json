@@ -1,0 +1,9 @@
+{
+  "id": "cinematic",
+  "name": "Experiencia visual y recorridos",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Añadir movimiento y narración sin bloquear contenido o conversión.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

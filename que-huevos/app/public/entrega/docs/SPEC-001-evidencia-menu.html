@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-001 · Fuentes, sedes y menú · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-001 · Fuentes, sedes y menú</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Implementado: fuentes y catálogo documental. Pendiente: aprobación operativa y menú completo.</p>
+<h2>Objetivo</h2>
+<p>Evitar que un precio, teléfono o descripción de una sede se propague a otra.</p>
+<h2>Entradas y contrato</h2>
+<p>sources.json, knowledge.json, cuatro PDF oficiales y seed.json. Cada hecho tiene ID, estado, source_ids y fecha; cada producto tiene branch_ids, source_id, source_page y precios en centavos.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-001-R1: Una fuente observada no se convierte automáticamente en approved; conservar contradicciones.</li>
+<li>QH-001-R2: El catálogo público filtra branch_ids y oferta disponible. La API rechaza productos de otra sede incluso si se manipula el navegador.</li>
+<li>QH-001-R3: Playa usa empaque por platillo en la selección; Tulum usa una regla por pedido interpretada del PDF y pendiente de confirmación.</li>
+<li>QH-001-R4: No trasladar Rappi, visitas, seguidores o reseñas a métricas propias de venta.</li>
+<li>QH-001-R5: Los 102 productos son una selección curada, no el menú exhaustivo ni una garantía de stock.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-001-A1: Dado avocado toast, al seleccionar Playa se muestra 19000 centavos; Tulum 18700.</li>
+<li>QH-001-A2: Dos unidades en Playa cotizan 4000 de empaque; dos en Tulum 2000, en demo.</li>
+<li>QH-001-A3: Producto Tulum cotizado en Playa devuelve 409.</li>
+<li>QH-001-A4: Cada source_id del menú existe en el registro; cada PDF tiene hash y ruta.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>app/tests/test_que_huevos.py: test_branch_catalog_and_packaging_do_not_mix; scripts/check_project.py. Responsable: contenido + operaciones. Dependencia de activación: QH-01/02.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

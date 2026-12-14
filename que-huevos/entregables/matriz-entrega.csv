@@ -1,0 +1,34 @@
+family_id,family,status,path,business_value,limit,approval
+F01,Base de conocimiento,documentado,research/knowledge.json,Reduce respuestas inconsistentes,"Hechos públicos, aprobación operativa pendiente",local-review-only
+F02,Investigación y extracción,documentado,research/sources.json,Conserva contexto y cobertura,"13 fuentes, no corpus social completo",local-review-only
+F03,Presencia digital,documentado,docs/01-diagnostico.md,Prioriza fricciones de conversión,Sin ventas/Insights privados,local-review-only
+F04,Marca y diseño,implementado-demo,docs/02-diseno.md,Diferencia agencia y negocio,Revisión visual parcial; alcance y pendientes en docs/qa.md,local-review-only
+F05,Plan y aceptación,documentado,docs/03-plan.md,Aclara alcance y responsabilidades,"Estimaciones, no cotización",local-review-only
+F06,Landing y sucursales,implementado-demo,app/public/index.html,Convierte visita en siguiente acción,"Local, no publicado",local-review-only
+F07,Menú QR,implementado-demo,app/config/seed.json,Carta vigente y navegable,102 productos curados; PDF completo enlazado,local-review-only
+F08,Carrito y pedidos,implementado-demo,app/backend/service.py,Conserva contexto y registra operación,Recogida demo; no mesas/POS,local-review-only
+F09,WhatsApp,enlaces-oficiales,docs/01-diagnostico.md,Facilita consulta contextual,No mensajes ni inventario WhatsApp extraído,local-review-only
+F10,Checkout y pagos,simulacion-y-adaptador,app/backend/payments.py,Cobro y conciliación trazables,No claves ni cobros externos,local-review-only
+F11,Delivery,desactivado-especificado,docs/specs/SPEC-004-pedidos-pagos.md,Ordena cobertura y capacidad,Sin CP/tarifas verificadas; usar canales oficiales,local-review-only
+F12,CMS editorial,implementado-demo,app/public/assets/team.js,Autonomía sin editar código,Publicación solo en esta instalación,local-review-only
+F13,Media Hub,archivo-parcial,media-hub/data/manifest.json,Reutiliza activos con procedencia,"2 imágenes y 4 PDF, no archivo completo de redes",local-review-only
+F14,Administración,implementado-demo,app/public/assets/team.js,Visibilidad y control,"Datos del piloto, sin ventas históricas",local-review-only
+F15,Operación y equipo,implementado-demo,docs/06-manual.md,Coordina servicio y responsables,UI de pickup; reparto/asignación avanzada por API,local-review-only
+F16,Club y fidelización,propuesta-funcional-demo,app/backend/service.py,Incentiva retorno medible,Beneficios sin aprobación comercial; canje por API,local-review-only
+F17,NPS y CSAT,implementado-demo,app/backend/service.py,Detecta fricción posterior al servicio,Solo pedidos demo completados,local-review-only
+F18,Experiencia interactiva,simulador-hipotesis,app/public/entrega/simulador.html,Ayuda a elegir oferta,No pronóstico ni ROI,local-review-only
+F19,Content Hub,borradores-editables,factory/content.csv,Sostiene ejecución editorial,"16piezas, sin programación externa",local-review-only
+F20,Asistente editorial,constructor-local-reglas,app/public/entrega/brief-builder.html,Reduce trabajo con control humano,No LLM ni publicación social,local-review-only
+F21,Propuesta comercial,alcance-sin-precio,docs/07-propuesta-alcance.md,Hace revisable la oferta,Precio y soporte por cotizar,local-review-only
+F22,Antes/después y simulador,documentado,docs/08-antes-despues.md,Explica cambio e hipótesis,"Comparación de fuentes públicas, no auditoría interna",local-review-only
+F23,Encuesta de mejora,cuestionario-editable,entregables/cuestionario-validacion.md,Recoge necesidades de dueños y usuarios,Respuestas pendientes del negocio,local-review-only
+F24,Manual y capacitación,manual-y-presentacion,docs/06-manual.md,Facilita adopción por rol,"Capacitación documental, no sesión con terceros",local-review-only
+F25,QR y piezas,QR-locales,app/public/assets/qr/destinos.json,Conecta mesa y canales,No imprimir QR localhost para uso público,local-review-only
+F26,Hero y multimedia,vista-previa-derechos-pendientes,app/public/assets/img/playa-ambiente.jpg,Comunica experiencia de marca,Permiso comercial de medios pendiente,local-review-only
+F27,Corpus de conocimiento,corpus-sin-agente,entregables/asistente-marca.md,Permite consulta y agentes contextualizados,No chatbot conectado,local-review-only
+F28,Ecosistema portable,paquete-verificado,scripts/package.py,Repite el proceso fuera del autor,"Sin BD, secretos ni dependencias externas",local-review-only
+F29,Licencia y plan comercial,propuesto,docs/specs/SPEC-010-white-label-evolucion.md,"Define uso, módulos y servicio",Agency/SaaS y condiciones legales pendientes,local-review-only
+F30,Infraestructura y respaldo,herramienta-local,scripts/backup.py,Continuidad y recuperación,"Hosting, monitoreo y retención no activados",local-review-only
+F31,QA y aceptación,tests-y-revision-limitada,docs/qa.md,Reduce fallos y disputa de alcance,No carga/pentest ni remoto comercial,local-review-only
+F32,Mantenimiento de activos,procedimiento-documentado,docs/06-manual.md,Actualiza sin perder trabajo,Sin automatización/cron externo,local-review-only
+F33,Variantes y antecedentes,procedencia-tecnica,docs/procedencia-codigo.json,Evita editar o desplegar la copia incorrecta,Inventario técnico privado; fuentes intactas,local-review-only

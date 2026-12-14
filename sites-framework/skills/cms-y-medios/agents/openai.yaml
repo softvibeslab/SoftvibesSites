@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preparar CMS y medios"
+  short_description: "Separar edición, publicación y archivos privados"
+  default_prompt: "Usa $cms-y-medios para trabajar en mi proyecto con evidencia y verificación."

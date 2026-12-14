@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "src-demo",
+      "title": "Fuente ficticia para probar relaciones",
+      "url": "https://example.com",
+      "consulted_at": "2026-12-02",
+      "status": "demo",
+      "notes": "No constituye investigación del negocio ni evidencia comercial."
+    }
+  ]
+}

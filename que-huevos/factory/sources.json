@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "site",
+      "title": "site",
+      "url": "https://quehuevos.com.mx/",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "HTML, enlaces, oferta y formulario; No métricas ni validación operativa; revisión visual remota no disponible inicialmente"
+    },
+    {
+      "id": "tulum-site",
+      "title": "tulum-site",
+      "url": "https://quehuevostulum.com.mx/",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "HTML, ubicación, horario, menús y licencias; Relación de marca pública; entidad legal y operador sin verificar"
+    },
+    {
+      "id": "instagram",
+      "title": "instagram",
+      "url": "https://www.instagram.com/quehuevos_/",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Perfil y muestra pública; no archivo completo; Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights"
+    },
+    {
+      "id": "tiktok",
+      "title": "tiktok",
+      "url": "https://www.tiktok.com/@quehuevos_",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Perfil público; no análisis audiovisual completo; Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights"
+    },
+    {
+      "id": "facebook",
+      "title": "facebook",
+      "url": "https://www.facebook.com/quehuevos5th/",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Perfil y fragmentos públicos; no reseñas completas; Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights"
+    },
+    {
+      "id": "whatsapp",
+      "title": "whatsapp",
+      "url": "https://www.whatsapp.com/catalog/5219841696983/?app_absent=0&utm_source=ig",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Intersticial de catálogo; no productos accesibles; Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights"
+    },
+    {
+      "id": "youtube",
+      "title": "youtube",
+      "url": "https://www.youtube.com/watch?v=1b_4ngqj4c0",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "oEmbed y descripción; sin transcripción ni revisión audiovisual; Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights"
+    },
+    {
+      "id": "menu-playa-es",
+      "title": "menu-playa-es",
+      "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "2 páginas, ES/EN; selección curada sin copiar descripciones completas; Publicación no acredita vigencia operativa o derechos de redistribución"
+    },
+    {
+      "id": "menu-playa-en",
+      "title": "menu-playa-en",
+      "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/menu%20ingl%20QHP.2026-11-15.pdf",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "2 páginas, ES/EN; selección curada sin copiar descripciones completas; Publicación no acredita vigencia operativa o derechos de redistribución"
+    },
+    {
+      "id": "menu-tulum-en",
+      "title": "menu-tulum-en",
+      "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ENG%20-%202026-2.pdf",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "2 páginas, ES/EN; selección curada sin copiar descripciones completas; Publicación no acredita vigencia operativa o derechos de redistribución"
+    },
+    {
+      "id": "menu-tulum-es",
+      "title": "menu-tulum-es",
+      "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "2 páginas, ES/EN; selección curada sin copiar descripciones completas; Publicación no acredita vigencia operativa o derechos de redistribución"
+    },
+    {
+      "id": "asset-playa-ambiente",
+      "title": "asset-playa-ambiente",
+      "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/rs=w:1600,m",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Imagen pública para revisión local; Publicación no acredita vigencia operativa o derechos de redistribución"
+    },
+    {
+      "id": "asset-logo",
+      "title": "asset-logo",
+      "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:600,h:600,m",
+      "consulted_at": "2026-12-14",
+      "status": "observed",
+      "notes": "Imagen pública para revisión local; Publicación no acredita vigencia operativa o derechos de redistribución"
+    }
+  ]
+}

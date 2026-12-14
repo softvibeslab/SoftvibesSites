@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "project": "que-huevos",
+  "external_writes": [],
+  "steps": [
+    {
+      "stage": "inventory",
+      "status": "complete",
+      "evidence": "docs/inventario-previo.md"
+    },
+    {
+      "stage": "research",
+      "status": "partial-public-coverage",
+      "evidence": "research/sources.json"
+    },
+    {
+      "stage": "normalize",
+      "status": "curated-complete",
+      "evidence": "research/menu-curado.json"
+    },
+    {
+      "stage": "design",
+      "status": "local-implemented",
+      "evidence": "docs/02-diseno.md"
+    },
+    {
+      "stage": "specify",
+      "status": "complete",
+      "evidence": "docs/specs/README.md"
+    },
+    {
+      "stage": "build",
+      "status": "demo-implemented",
+      "evidence": "app/backend/service.py"
+    },
+    {
+      "stage": "content",
+      "status": "draft",
+      "evidence": "factory/content.csv"
+    },
+    {
+      "stage": "qa",
+      "status": "local-verified-with-limits",
+      "evidence": "docs/qa.md"
+    },
+    {
+      "stage": "package",
+      "status": "verified-clean-extraction",
+      "evidence": "scripts/package.py"
+    },
+    {
+      "stage": "activate",
+      "status": "not-authorized",
+      "evidence": "docs/03-plan.md"
+    }
+  ]
+}

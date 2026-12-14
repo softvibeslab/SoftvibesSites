@@ -1,0 +1,35 @@
+{
+  "name": "sites-starter-astro-php",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate:content && astro build",
+    "preview": "astro preview",
+    "validate:content": "astro check",
+    "import:cms": "node scripts/import-cms-content.mjs",
+    "lint:php": "node scripts/lint-php.mjs",
+    "smoke": "node scripts/smoke-build.mjs",
+    "audit": "node scripts/audit-template.mjs",
+    "test": "npm run test:unit && npm run lint:php && npm run audit && npm run build && npm run smoke && npm run test:php",
+    "configure": "node scripts/configure.mjs",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:php": "python3 tests/php_http_test.py",
+    "lint:php:real": "node scripts/lint-php-real.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.3",
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/playfair-display": "5.3.0",
+    "astro": "7.1.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.10",
+    "php-parser": "3.7.0",
+    "typescript": "5.9.3"
+  }
+}

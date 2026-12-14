@@ -1,0 +1,28 @@
+{
+  "schema_version": "2.0-proposed",
+  "record_type": "artifact",
+  "id": "artifact-demo-plan",
+  "project_id": "project-demo",
+  "family_id": "F05",
+  "title": "Plan de la demostración",
+  "status": "draft",
+  "visibility": "client-authenticated",
+  "source_ids": [],
+  "depends_on": [],
+  "editable_source": "docs/plan.md",
+  "representations": [],
+  "template_version": "0.1.0-proposed",
+  "input_digest": null,
+  "checks": [
+    {
+      "id": "source-traceability",
+      "status": "pending"
+    },
+    {
+      "id": "cross-format-consistency",
+      "status": "pending"
+    }
+  ],
+  "accepted_by": null,
+  "accepted_at": null
+}

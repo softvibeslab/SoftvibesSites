@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0-proposed",
+  "record_type": "agency",
+  "agency_id": "agency-demo",
+  "brand": {
+    "name": "Agencia Ejemplo",
+    "primary": "#235C54",
+    "logo_asset_id": null
+  },
+  "locales": [
+    "es-MX",
+    "en"
+  ],
+  "timezone": "America/Cancun",
+  "distribution_model": [
+    "managed-service",
+    "agency-edition",
+    "cloud"
+  ],
+  "secret_refs": {},
+  "demo": true
+}

@@ -1,0 +1,195 @@
+{
+  "snapshot_date": "2026-12-14",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "302914ee41ecd4b9059fb05affe5570a769eebc3b98773f11fff552b57ab3fa5",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "PROMPT-TELEGRAM.md",
+      "sha256": "60b141b5fff974a18da56c62b984f59808b62c557a9e1a6bb8cdfd1038f8c2ce",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "index.html",
+      "sha256": "637a87e9a8c491ad80024f55d3e8e0292f73ae4e41a99c9f3afc3c92358529a7",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/README.md",
+      "sha256": "59ccd838000a1010c0d8a98d1bbe50ff68a6abd4570892337976481fc8ced932",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/AGENTS.md",
+      "sha256": "8116caf180c18a1a8389e4f0d4a746085c677c3334394458b965effabfb404ad",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/scripts/framework.py",
+      "sha256": "26264e70b52bfcf157a4a36707c8b0c996349c37993a8d46fcabd58a25361191",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/scripts/check_docs.py",
+      "sha256": "b636c056bda36be456a3872a1f30222c87b9224581440cca8b872b0f345f9e9a",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/docs/ARCHITECTURE.md",
+      "sha256": "8f3003eb7137a3ac82da21d396ee7535fad478ac860d6064a9af281c8e9e3e61",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/registry/catalog.json",
+      "sha256": "f65b62c507b6f5a31a34109f69f29d2ecdc056b65735290387f795cea9f73474",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/registry/extraction-summary.json",
+      "sha256": "e59fede0fac821736151130017584da1262409a5bfdb2b67760b13cd25b451bc",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/LICENSE",
+      "sha256": "45931ee15ddb043b60b3e602487d3b5f4a556d8290ed92076997c03d334bac98",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "sites-framework/THIRD_PARTY_NOTICES.md",
+      "sha256": "50ca2b651092563f3ff6efec6db52a03c52914381c55186aab73f0074a24406d",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/README.md",
+      "sha256": "b5e4b8c53638bfa6189bd5661ece98ceda64d5503e895ca648f2c04fc8b6e310",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/hosting-independiente/README.md",
+      "sha256": "c7fe4581648ee8c516be90a2f4ae78f8309282f3879b1132150d4209de6340d6",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/hosting-independiente/backend/cms_server.py",
+      "sha256": "53e311b1a73dc2474498426ee1e7f555147488d6ed8682ed3815a57a1ff53af6",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/hosting-independiente/backend/cms_media.py",
+      "sha256": "154e03812c3b3bc85522fe0f655186598108a4359e7fa0f93267a2a005bb9860",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/hosting-independiente/backend/club_server.py",
+      "sha256": "fb914a47210e841b68bf79b4a50fe6a96fd1d24bd1a8c4f099776f92a6849d10",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/hosting-independiente/backend/agent_runtime.py",
+      "sha256": "a4b10d1f23e47a3b5dea99ed15373414ec54033165769675824b67933d0e8439",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/ecosistema/README.md",
+      "sha256": "4ab47255799817ec1725f9ef6de0ebe81f10a19dc0b4580b79cb626730fee349",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/ecosistema/herramientas.md",
+      "sha256": "7eb4e08be03841ab2f7abadfb307369345b5a089764a8cad8d8c396feca48a4e",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "cisne-negro-cerveceria/ecosistema/procedencia.md",
+      "sha256": "b492415ee81ce9df275bf34177e2efe47b5f78b5ce72f3b081c120e0e86dcc3e",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/README.md",
+      "sha256": "08f0515aa25b7e5d1fb1f9824b5dca0e223d64be65950525d3b61f8c3f8c0fbf",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/backend/README.md",
+      "sha256": "9b017028c8864a99173bf3f337da1b33bb323e8923a024b0dc8088e792d71a31",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/backend/db.py",
+      "sha256": "8c5132c96fc5995ec0d9548fb7210ead5fe38f9a53f55ec7bd9c8b7410b1fbc8",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/backend/service.py",
+      "sha256": "9048fa2bf9916d7b8473b1cab6c5dd569d53f0b604b07757ef62b5bf0e622e2d",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/backend/payments.py",
+      "sha256": "961f4a69e2dd3d98f0f4ebf73e125dd499da42b81480eb88dee5fa44eeece1f3",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/backend/server.py",
+      "sha256": "d31c49460f829774863f2f88fee2a6de221dced81df8eb07578f6e69b74c3c9e",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/docs/arquitectura.md",
+      "sha256": "55d7a0d3a9561f3278e8fc1cfb785893d2a25a27dd0737e4643b0886d7cbd423",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/docs/contrato-api.md",
+      "sha256": "13ba2c029442bcc67b3a5737c72bf0201e1d11fb920dea68ec4e39a018ef9c94",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/docs/matriz-entrega.md",
+      "sha256": "603553626ae8aae95662e585e8b4f870879fb3d731cd3578496865378bc13f34",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "chez-waffle/app/public/assets/dining.js",
+      "sha256": "48e72bc03b8172617dde744b0f1630d9277592fce35033e6f961797a94e702f0",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "MenuVibes/README.md",
+      "sha256": "3257cf968fe93c8e1ec72dd90a76d3f722328bff7c36e71091031c11ce465c8d",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "MenuVibes/whitelabel/README.md",
+      "sha256": "e1ef9c77d90af9cd9df242cac614a9e88e3516bba0e43a613fd9b4fb5b7241e7",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "MenuVibes/whitelabel/schema.sql",
+      "sha256": "828aa9cad9550f4c74e7272a806cd541e9ce329897985a6b554b83e1ca3bb2c1",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "hermes-softvibes-specialist/README.md",
+      "sha256": "00a1f732b9140ece84871a8821afe7aae3825e5c3016fa514c5df51a5a50c57d",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "producto-kit-chamba/README.md",
+      "sha256": "e4a447c2f88cd6666c58f58825408616ffe37656345ec2c332255b8e68d37589",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "producto-paquete-completo/README.md",
+      "sha256": "d786afa88758ea9dc489d0d3699420f1e272b7a94cfcce562b46a09fc5d2498a",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    },
+    {
+      "path": "skills-dashboard/README.md",
+      "sha256": "1558c10e56795cc9dc19e47aa0a1004b0c7efe5e0a411b78a1ff81dada8fca45",
+      "note": "Hash identifies inspected local file, not proof of rights or production readiness."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: sites-framework
+version: 1.0.0
+description: "Framework portable para investigación, contenido, sitios y entregas verificables."
+env_requires: []
+distribution_owned:
+  - SOUL.md
+  - distribution.yaml
+  - README.md
+  - AGENTS.md
+  - VERSION
+  - LICENSE
+  - THIRD_PARTY_NOTICES.md
+  - CHANGELOG.md
+  - index.html
+  - .gitignore
+  - framework.config.example.json
+  - scripts
+  - schemas
+  - templates
+  - workflows
+  - knowledge
+  - registry
+  - starters
+  - modules
+  - examples
+  - skills
+  - docs
+  - adapters
+  - tests

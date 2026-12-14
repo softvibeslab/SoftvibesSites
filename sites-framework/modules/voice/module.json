@@ -1,0 +1,9 @@
+{
+  "id": "voice",
+  "name": "Asistente de voz",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Preparar conversaciones sustentadas y transferencia humana.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

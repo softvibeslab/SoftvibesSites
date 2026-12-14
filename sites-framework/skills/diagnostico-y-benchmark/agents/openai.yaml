@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnosticar y comparar"
+  short_description: "Priorizar problemas con evidencia y alternativas"
+  default_prompt: "Usa $diagnostico-y-benchmark para trabajar en mi proyecto con evidencia y verificación."

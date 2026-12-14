@@ -1,0 +1,9 @@
+{
+  "id": "crm",
+  "name": "CRM y seguimiento",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Registrar oportunidades y próximas acciones con estados verificables.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

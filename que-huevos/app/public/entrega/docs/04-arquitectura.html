@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Arquitectura aplicada al piloto · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>Arquitectura aplicada al piloto</h1>
+<p>Una instancia de negocio, dos sedes documentales y dos recorridos comerciales. <strong>Sucursal no equivale a tenant</strong>: el piloto no certifica aislamiento entre agencias o entidades jurídicas independientes. El código puede configurarse por marca, pero todavía no constituye un producto SaaS.</p>
+<h2>Capas</h2>
+<pre><code>Fuentes públicas → facts / menú documental / decisiones
+                              ↓
+Marca y seed → HTML/CSS/JS → API Python → SQLite privada
+                  ↓             ↓             ↓
+           Restaurante     Leads licencias    CMS / bitácora
+                  ↓             ↓             ↓
+                Evidencia QA + centro de entrega + ZIP</code></pre>
+<p>Sin dependencias de runtime externas: Python estándar, SQLite y navegador. <code>scripts/generate_qr.py</code> utiliza qrcode ya disponible en el entorno de construcción; los SVG generados viajan en el ZIP y no son requisito para iniciar la app.</p>
+<h2>Reutilización técnica</h2>
+<p>Adaptación selectiva de cinco módulos backend y su suite de Chez Waffle. Se neutralizaron nombres, cookies, variables, archivos de BD, folios, dominios de prueba y referencias a sucursales. Los IDs permitidos se cargan del seed; una prueba demuestra que otra sede arbitraria funciona. La estructura de entrega y contratos procede del blueprint general; no se copiaron ventas, usuarios, medios ni textos de clientes.</p>
+<p>La interfaz pública y el espacio de equipo son nuevos para Qué Huevos. El módulo B2B de licencias, sus estados, consentimiento y métricas locales se implementaron específicamente. Los cambios de código tienen procedencia técnica en <a href="#fuentes-locales">procedencia-codigo.json</a>.</p>
+<h2>Persistencia y reglas</h2>
+<ul>
+<li><code>branches</code>, <code>products</code>, <code>offers</code>: catálogo y versiones por sede, precios enteros en centavos. 102 fichas curadas; catálogo completo sigue en los PDF.</li>
+<li><code>quotes</code>, <code>orders</code>, <code>payments</code>, <code>refunds</code>, <code>timeline</code>: cotización del servidor, reserva transaccional e idempotencia. Fulfillment separado de pago.</li>
+<li><code>users</code>, <code>sessions</code>, <code>attempts</code>: roles, alcance por sede, hashes de contraseña, tokens de sesión hasheados, límites de acceso.</li>
+<li><code>cms</code>, <code>content_versions</code>, <code>media</code>, <code>briefs</code>: borrador/revisión/publicación, conflicto de versión y evidencia de derechos.</li>
+<li><code>ledger</code>, <code>surveys</code>: puntos y encuesta por pedido; reglas propuestas, no campaña comercial activa.</li>
+<li><code>license_leads</code>: contactos B2B privados con consentimiento y versión; solo owner puede consultar y actualizar.</li>
+<li><code>events</code>, <code>audit</code>: eventos de interacción sin PII y bitácora del equipo. Son conteos de prueba, no atribución externa.</li>
+</ul>
+<p>La base inicial está vacía de ventas/leads. Las cuentas demo se generan localmente con contraseñas aleatorias en un archivo privado 0600. No se usan credenciales predeterminadas publicadas. Seed y documentación están fuera de app/public. La raíz no debe servirse con un servidor de archivos genérico.</p>
+<h2>Interfaces</h2>
+<p><code>GET /api/v1/session</code> establece sesión y CSRF. <code>GET /bootstrap</code> devuelve catálogo/contenido de la sede. Las mutaciones llevan JSON y <code>X-CSRF-Token</code>; la aplicación valida Origin cuando se envía. Cotizaciones no admiten importes del cliente. El backend calcula empaque y modificadores. La misma clave de pedido no crea otra orden; un cuerpo diferente devuelve conflicto.</p>
+<p><code>POST /license-leads</code> requiere consentimiento, clave idempotente y perfil de proyecto. Guarda localmente; no envía nada. <code>GET/PATCH /admin/license-leads</code> exige owner; <code>expected_version</code> evita pisar un seguimiento paralelo. <code>POST /events</code> solo admite nombre/sede/canal de una lista cerrada. <code>GET /admin/funnels</code> expone agregados a owner.</p>
+<p>El adaptador Stripe heredado conserva pruebas de firma, moneda, importe, cuenta, duplicados y reembolsos; no se configuraron claves ni webhooks externos. Una sola cuenta operadora por instancia no sirve para liquidar franquicias o licenciatarios independientes. La activación multioperador requeriría un proyecto separado.</p>
+<h2>Límites y evolución</h2>
+<p>SQLite/HTTP stdlib permiten revisión y piloto de una instancia. Antes de carga pública: proxy HTTPS, límites de conexión, backups probados, alertas, retención, recuperación de acceso y evaluación de concurrencia. No se realizó prueba de carga ni pentest. Para SaaS: control de tenants/agencias, PostgreSQL/RLS o aislamiento equivalente, almacenamiento de objetos, colas y pruebas de separación explícitas. Los requisitos Agency/Cloud del blueprint siguen propuestos, no activos.</p>
+<p>No hay POS, impresora, facturación, reservas de mesa, cobro dividido, mapa real de reparto, mensajería ni publicación social automática. La API ofrece más operaciones que las pantallas simplificadas del piloto; la matriz de entrega distingue ambos niveles.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

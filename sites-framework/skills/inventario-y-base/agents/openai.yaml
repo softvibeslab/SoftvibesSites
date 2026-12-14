@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elegir base por inventario"
+  short_description: "Comparar nichos, variantes y bases reutilizables"
+  default_prompt: "Usa $inventario-y-base para trabajar en mi proyecto con evidencia y verificación."

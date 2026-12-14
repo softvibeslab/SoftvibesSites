@@ -1,0 +1,9 @@
+{
+  "id": "mediahub",
+  "name": "Mediahub y conocimiento",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Vincular inventario audiovisual, fichas y contenido derivado.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

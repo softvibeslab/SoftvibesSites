@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medir la conversión"
+  short_description: "Definir eventos sin confundir intención y resultado"
+  default_prompt: "Usa $conversion-y-medicion para trabajar en mi proyecto con evidencia y verificación."

@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0-proposed",
+  "record_type": "workflow",
+  "id": "delivery-factory",
+  "version": "0.1.0-proposed",
+  "inputs": [
+    "project",
+    "sources",
+    "brand"
+  ],
+  "steps": [
+    {
+      "id": "validate",
+      "type": "deterministic",
+      "depends_on": [],
+      "capability": "project.validate",
+      "outputs": [
+        "validation-report"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "render",
+      "type": "deterministic",
+      "depends_on": [
+        "validate"
+      ],
+      "capability": "artifacts.render",
+      "outputs": [
+        "artifact-manifest"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "review",
+      "type": "human-review",
+      "depends_on": [
+        "render"
+      ],
+      "capability": "artifact.review",
+      "outputs": [
+        "review-receipt"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "package",
+      "type": "deterministic",
+      "depends_on": [
+        "review"
+      ],
+      "capability": "release.package",
+      "outputs": [
+        "release-manifest"
+      ],
+      "external_effect": false
+    }
+  ],
+  "budget": {
+    "external_spend_authorized": false,
+    "max_external_amount_minor": 0,
+    "currency": "MXN"
+  },
+  "on_uncertain_external_result": "reconcile-before-retry",
+  "publish_included": false
+}

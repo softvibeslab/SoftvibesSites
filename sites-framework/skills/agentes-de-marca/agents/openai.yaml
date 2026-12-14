@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preparar agentes de marca"
+  short_description: "Crear roles y respuestas sustentadas por fuentes"
+  default_prompt: "Usa $agentes-de-marca para trabajar en mi proyecto con evidencia y verificación."

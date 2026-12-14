@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Content row (CSV export contract)",
+  "type": "object",
+  "required": [
+    "id",
+    "pillar",
+    "audience",
+    "topic",
+    "format",
+    "channel",
+    "cta",
+    "status",
+    "source_ids",
+    "asset",
+    "owner",
+    "publish_date",
+    "metric"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "pillar": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "audience": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "topic": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "format": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "channel": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "cta": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "idea",
+        "draft",
+        "review",
+        "approved",
+        "published",
+        "archived"
+      ]
+    },
+    "source_ids": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "asset": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "owner": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "publish_date": {
+      "type": "string",
+      "maxLength": 8000
+    },
+    "metric": {
+      "type": "string",
+      "maxLength": 8000
+    }
+  }
+}

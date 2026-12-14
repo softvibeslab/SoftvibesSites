@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-006 · Club, encuestas y experiencia · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-006 · Club, encuestas y experiencia</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Implementado como propuesta demo: cuenta, puntos e historial, encuesta NPS/CSAT; canje disponible por API.</p>
+<h2>Objetivo</h2>
+<p>Explorar recurrencia y satisfacción sin inventar una promoción vigente.</p>
+<h2>Entradas y contrato</h2>
+<p>POST /auth/register/login/logout; GET /club; POST /club/consents; canje vía /quotes; POST /surveys por order_token.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-006-R1: Regla demo: 1 punto/$10 en producto pagado y completado; punto=$1, descuento máximo20%. No oferta comercial aprobada.</li>
+<li>QH-006-R2: Puntos se emiten una sola vez cuando pago y entrega coinciden, en cualquier orden.</li>
+<li>QH-006-R3: Cancelación/reembolso restituye canje y revierte emisión según reglas transaccionales.</li>
+<li>QH-006-R4: Encuesta solo tras entrega y una por pedido. No filtrar a personas descontentas hacia un canal privado ni condicionar reseñas públicas.</li>
+<li>QH-006-R5: Marketing es consentimiento separado. No importar seguidores ni contactos de redes como miembros.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-006-A1: Repetir pago/entrega no duplica puntos. Reembolsos parciales repetidos no duplican reversos.</li>
+<li>QH-006-A2: Pedido no completado no permite encuesta; segunda respuesta se rechaza.</li>
+<li>QH-006-A3: Sin respuestas los KPI muestran ND, no una satisfacción fabricada.</li>
+<li>QH-006-A4: Pantallas indican que Club y beneficios requieren aprobación.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>app/tests/test_backend.py: ledger, refund, survey; Club/encuesta en app.js. Responsable: operación/marketing. Dependencia QH-10.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

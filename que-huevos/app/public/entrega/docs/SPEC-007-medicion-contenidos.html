@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>SPEC-007 · Medición y sistema editorial · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>SPEC-007 · Medición y sistema editorial</h1>
+<p>Versión 1 · 2026-12-14 · Qué Huevos</p>
+<h2>Estado</h2>
+<p>Implementado: eventos locales, conteos y briefs; calendario editable. Conectores y campañas no activados.</p>
+<h2>Objetivo</h2>
+<p>Medir los recorridos por separado y producir contenido con sede, fuente y objetivo.</p>
+<h2>Entradas y contrato</h2>
+<p>POST /events admite name, branch_id, channel. GET /admin/funnels solo owner. content.csv incluye pilar/audiencia/formato/canal/CTA/fuente/owner/métrica.</p>
+<h2>Requisitos</h2>
+<ul>
+<li>QH-007-R1: Lista cerrada de eventos: menu_view, branch_selected, official_order_click, directions_click, license_view/start y social_click. license_submitted nace en servidor.</li>
+<li>QH-007-R2: Eventos no aceptan nombre, correo, teléfono, dirección ni objetos arbitrarios.</li>
+<li>QH-007-R3: Conteos no equivalen a personas únicas ni a ventas de Rappi/WhatsApp.</li>
+<li>QH-007-R4: Calendario propuesto de cuatro semanas; ninguna fecha equivale a programación externa.</li>
+<li>QH-007-R5: Un brief no se publica automáticamente. Aprobación de texto, activo y derechos antes de enviar a una plataforma.</li>
+</ul>
+<h2>Criterios de aceptación</h2>
+<ul>
+<li>QH-007-A1: Payload de evento con email devuelve400. Funnel anónimo devuelve401.</li>
+<li>QH-007-A2: Dashboard vacío empieza en cero/ND; no se cargan ventas sintéticas para aparentar resultados.</li>
+<li>QH-007-A3: Cada pieza editorial tiene CTA, dueño y métrica; hechos citados tienen source_ids válidos.</li>
+<li>QH-007-A4: Calendario exporta CSV/XLSX/HTML con framework v1 validado.</li>
+</ul>
+<h2>Evidencia y dependencias</h2>
+<p>test_event_whitelist_and_private_funnels; factory/content.csv y exports. Responsable: marketing/analítica. Dependencia: QH-11/12.</p>
+<p>La aceptación comercial corresponde al negocio. Una prueba local no aprueba publicación, integración externa o cobro.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

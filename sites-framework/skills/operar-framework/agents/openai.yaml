@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operar el framework"
+  short_description: "Coordinar proyectos con evidencia y entregables"
+  default_prompt: "Usa $operar-framework para trabajar en mi proyecto con evidencia y verificación."

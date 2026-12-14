@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construir sistema de contenido"
+  short_description: "Crear inventario, pilares y matriz editorial"
+  default_prompt: "Usa $sistema-de-contenido para trabajar en mi proyecto con evidencia y verificación."

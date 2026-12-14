@@ -1,0 +1,4 @@
+interface:
+  display_name: "Definir dirección visual"
+  short_description: "Diseñar una identidad aplicable y accesible"
+  default_prompt: "Usa $direccion-visual para trabajar en mi proyecto con evidencia y verificación."

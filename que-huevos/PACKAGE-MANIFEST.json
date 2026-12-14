@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-14",
+  "root": "que-huevos",
+  "mode": "local-demo",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 113,
+      "sha256": "9a5458db455c3fda3634bc0b60ff93980c5c47f68a0d59bc348ef8056cb892dd"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 1049,
+      "sha256": "f7caedf5a29ec7bbf0f58e75038d400dd065a080a449077cd1fdcd76634904d0"
+    },
+    {
+      "path": "README.md",
+      "size": 4239,
+      "sha256": "c999174c4806ddf6ded5f6d117b3559738497a706091297f59bc709d0b98dc52"
+    },
+    {
+      "path": "START.command",
+      "size": 121,
+      "sha256": "fee2e474a02a4c70fe2a5debb4d185db0252985b17b0dda54a549339852037d7"
+    },
+    {
+      "path": "analisis/index.html",
+      "size": 7556,
+      "sha256": "630e9645f955a77f756c8f2b762ecca97f519d83c65d509129e028afbda053cf"
+    },
+    {
+      "path": "app/backend/db.py",
+      "size": 7110,
+      "sha256": "5108e9bb63598c8198b64fd857667363b26d8fce52daaa292c1f75899500bafc"
+    },
+    {
+      "path": "app/backend/payments.py",
+      "size": 3462,
+      "sha256": "de0d3a64bb4db8b9893a304601a2f5a2f21219bd070d4877bec4384416b1c8ff"
+    },
+    {
+      "path": "app/backend/security.py",
+      "size": 3584,
+      "sha256": "e176158240421fb9ebbe28c2f33bf0c5c48b7fe4e93a1f03bdc7d97dfbf5448e"
+    },
+    {
+      "path": "app/backend/server.py",
+      "size": 15494,
+      "sha256": "bc6e8ce8cf8e2f786fd8e9363690d4ed5c73b8102208aa0ecdde2a02d0810d95"
+    },
+    {
+      "path": "app/backend/service.py",
+      "size": 130235,
+      "sha256": "6d3f998db5e3b0ed13c8dc83139a086a5417cc593b37d1a7cab56f6267ab7082"
+    },
+    {
+      "path": "app/config/seed.json",
+      "size": 90611,
+      "sha256": "b6bdeb0382cd9937fb46f2a09452dceea9912b3712ee23fcba797d9281e34fec"
+    },
+    {
+      "path": "app/public/assets/app.js",
+      "size": 40456,
+      "sha256": "a71d0736c685f69fbf83530351c5236dfe27231fcec88cead437781a8c24b9c6"
+    },
+    {
+      "path": "app/public/assets/egg.svg",
+      "size": 369,
+      "sha256": "be66ae44d1da5b931f57ac99c2784577a3a4bd5b092e49e84298213b02a268e5"
+    },
+    {
+      "path": "app/public/assets/img/logo.jpg",
+      "size": 21102,
+      "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2"
+    },
+    {
+      "path": "app/public/assets/img/playa-ambiente.jpg",
+      "size": 384274,
+      "sha256": "73ad71733b6053ee9a983eb6b7b4f584af1ff3c201f9ad99c461a98e486c9364"
+    },
+    {
+      "path": "app/public/assets/layout.css",
+      "size": 3356,
+      "sha256": "ee32de46d9e71edabc4c685c5668be05585231fc631dd4e7e21c72f517a795b5"
+    },
+    {
+      "path": "app/public/assets/qr/destinos.json",
+      "size": 301,
+      "sha256": "cd84870602c319df814bf584fff466abce0ba2da9a9535c733d86954e59c65a9"
+    },
+    {
+      "path": "app/public/assets/qr/licencias.svg",
+      "size": 9862,
+      "sha256": "6a1559fb2c539b1a3dbb010a40f817505df398e368cdaf8f11a0b41b1e760f52"
+    },
+    {
+      "path": "app/public/assets/qr/links.svg",
+      "size": 10009,
+      "sha256": "56ce4c7dcc06539d78f5f88196464e175d8f6719cf71c14102f052073b6be011"
+    },
+    {
+      "path": "app/public/assets/qr/playa.svg",
+      "size": 10173,
+      "sha256": "aeeb814641858451d99a889cf94cd0274002e5bd308f8aac817a344fbea2caa3"
+    },
+    {
+      "path": "app/public/assets/qr/tulum.svg",
+      "size": 10081,
+      "sha256": "8c055be9a9c69c3ce4612987912a9ac7bf8d42b9ec9f596ccd61b36fddcea149"
+    },
+    {
+      "path": "app/public/assets/site.css",
+      "size": 16286,
+      "sha256": "5cea92d28828b6000854501b3e4175e27a1dceb86232422b759b417a65336da2"
+    },
+    {
+      "path": "app/public/assets/team.js",
+      "size": 16981,
+      "sha256": "afac742b04ea73ef2a7cc7f5fc0836969ee75d6765bc58a28a8337c1116cc2de"
+    },
+    {
+      "path": "app/public/entrega/assets/docs.css",
+      "size": 2339,
+      "sha256": "9fbff518c381dfad28b5750dbf8ab83555cd0cb01e3ca3bedfd82cee2fc6cbc4"
+    },
+    {
+      "path": "app/public/entrega/assets/tools.js",
+      "size": 1478,
+      "sha256": "bf638d6b5422db2459a56abc956adba5efa4280860f9b26173c913b2c473bb0f"
+    },
+    {
+      "path": "app/public/entrega/brief-builder.html",
+      "size": 1709,
+      "sha256": "69847baae37f24ed1949e7ad703fd5a172055e0075975cc9475969a8831cc87d"
+    },
+    {
+      "path": "app/public/entrega/data/content.csv",
+      "size": 3139,
+      "sha256": "2efe11f65af252118a2b3e7eaf93a06a14f12da94d27dd749b880bc1110af065"
+    },
+    {
+      "path": "app/public/entrega/data/content.xlsx",
+      "size": 3532,
+      "sha256": "2e033eab36c86eebc2cb53b8bbe02209f78ad5aeaebf5595317e75d04de4f70d"
+    },
+    {
+      "path": "app/public/entrega/data/knowledge.json",
+      "size": 3110,
+      "sha256": "5b8d870861f25aed70f044c8b1595f3dacf3fb1845f34663e3a4211a18abd412"
+    },
+    {
+      "path": "app/public/entrega/data/matriz-entrega.csv",
+      "size": 5272,
+      "sha256": "46091897bb0278c18c8c072757d74e9c971df1c01944790de29833632bcf943d"
+    },
+    {
+      "path": "app/public/entrega/data/sources.json",
+      "size": 6899,
+      "sha256": "40edddb3dc0f14efd6d316e7c2e74d50da09403118a4f8c0a12d84682594ccc3"
+    },
+    {
+      "path": "app/public/entrega/docs/01-diagnostico.html",
+      "size": 7583,
+      "sha256": "db88df553d14841de1742973a6c846587d0650dccfbd6f7dc9cf02fc90544954"
+    },
+    {
+      "path": "app/public/entrega/docs/02-diseno.html",
+      "size": 5853,
+      "sha256": "d243ed973b4ad059b49f354a35dded7f47967ac394afe0483f0ee756ce114ce9"
+    },
+    {
+      "path": "app/public/entrega/docs/03-plan.html",
+      "size": 7211,
+      "sha256": "b70dfb8ccf61616e0ba681cf83b43550f67d9fcf742ef9dbf614ed7c51ba26d6"
+    },
+    {
+      "path": "app/public/entrega/docs/04-arquitectura.html",
+      "size": 5963,
+      "sha256": "a95fe69423df43c14d32937503fde243438714b5793281ad56d35c23f5f0845d"
+    },
+    {
+      "path": "app/public/entrega/docs/05-workflows.html",
+      "size": 5400,
+      "sha256": "5297271ccd4fad1d19a8c006c2ef2fdd4014fd115071ee0fab7f05fd84265db2"
+    },
+    {
+      "path": "app/public/entrega/docs/06-manual.html",
+      "size": 6105,
+      "sha256": "1a4f945b89fadf7ea1ad5eedd8e314912087c1b8ab67a216c4442bd28ec82bfe"
+    },
+    {
+      "path": "app/public/entrega/docs/07-propuesta-alcance.html",
+      "size": 3747,
+      "sha256": "2c7e120657090baff3f67a23f5113472b820e451bd0bdbf637092014564acaa8"
+    },
+    {
+      "path": "app/public/entrega/docs/08-antes-despues.html",
+      "size": 2985,
+      "sha256": "a96a17a2c95d1f649c846b7bec065765f17fe8bca0e2072970b1801cbaea46a6"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-001-evidencia-menu.html",
+      "size": 2648,
+      "sha256": "30a9516517547bfc8a2896e3459b3e0b112243bf50e2ee04c69f1c8649469660"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-002-marca-experiencia.html",
+      "size": 2488,
+      "sha256": "8110b21dd41b60fc8a82b8a5cb5fc40aab2fb15ec9a977dfd610e8805fbb81ed"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-003-licencias.html",
+      "size": 2796,
+      "sha256": "b2985ba551169fb411ad73b8eb6070a9451b0cf21255a8cc62ca0ad6862b05d5"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-004-pedidos-pagos.html",
+      "size": 2818,
+      "sha256": "2ba748b8b31eba495352aaebfc3197f361cebd3cb8cbae6ed576dd4865e808a5"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-005-cms-medios.html",
+      "size": 2646,
+      "sha256": "f2ef1e8a5f2cec8ba70df81f41a7e2c50225a484cf54935e7ddde6cef6875bb2"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-006-club-experiencia.html",
+      "size": 2553,
+      "sha256": "40b8eabb5090c0652ad7c21b55f9e8af2e5ff6432613c8bcf35946de07e23578"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-007-medicion-contenidos.html",
+      "size": 2617,
+      "sha256": "3ed2ba349313c02fe0fde89b2f83987b4babbff0d05c3497e985a5f8c5bddbbf"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-008-roles-datos.html",
+      "size": 2528,
+      "sha256": "42416a7f1a55a90dfa59b218f4d6389d122717e1ed4ee8d303c7f5dfa4d63503"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-009-release-operacion.html",
+      "size": 2603,
+      "sha256": "95ad515deb63d189a13b187c98932f920b77fd31494423cea96eb4d4656d0162"
+    },
+    {
+      "path": "app/public/entrega/docs/SPEC-010-white-label-evolucion.html",
+      "size": 2772,
+      "sha256": "11796e24a23f0426fe51de651b0661c187b628ceaf5d7bbb70cc7f258a7f1c1a"
+    },
+    {
+      "path": "app/public/entrega/docs/asistente-marca.html",
+      "size": 2856,
+      "sha256": "17e0e72a3cc1e3c90ea9a8941a1e26a2827eea9035199dd65e97c03a8b18614c"
+    },
+    {
+      "path": "app/public/entrega/docs/content-kit.html",
+      "size": 4212,
+      "sha256": "872181a098df1b11a49a2a0daff5d119809e5f1b82f18874086b9db722379afa"
+    },
+    {
+      "path": "app/public/entrega/docs/cuestionario-validacion.html",
+      "size": 2549,
+      "sha256": "f0b3ddd4b6c828e747047063c471e178a86514fe9594fffc238ded4d32ad410a"
+    },
+    {
+      "path": "app/public/entrega/docs/presentacion-ejecutiva.html",
+      "size": 2435,
+      "sha256": "9e5794e5c36f7b8790d3e633025463457060838aed7af2277208ed3d59e5ec5d"
+    },
+    {
+      "path": "app/public/entrega/docs/presentacion-operativa.html",
+      "size": 2042,
+      "sha256": "0a6dff80638aacdbd3f13262e6344bb5195d42ae3f86dce0e0c41cae2e65d144"
+    },
+    {
+      "path": "app/public/entrega/docs/presentacion-tecnica.html",
+      "size": 2224,
+      "sha256": "15973eaf4ee20ce7fc88fd788bcc51cf5bf9084e98bb0f747aef01cdd3d306d8"
+    },
+    {
+      "path": "app/public/entrega/docs/qa.html",
+      "size": 4759,
+      "sha256": "4a99172768f845da53ac467cc18fc6588337f68ab24d9b83752007515efd9174"
+    },
+    {
+      "path": "app/public/entrega/index.html",
+      "size": 5310,
+      "sha256": "8ee74a7e13163c235ee66419eb96a9641e90a572ae3a12f5905d1164b580be23"
+    },
+    {
+      "path": "app/public/entrega/matriz.html",
+      "size": 6338,
+      "sha256": "07de59b211ae35ecdfaea368638018564a54d4bc1f97a758911e04fab07666ed"
+    },
+    {
+      "path": "app/public/entrega/pdf/presentacion-ejecutiva.pdf",
+      "size": 10781,
+      "sha256": "b7b456c83d34e250e061ad85c17c3075f2cc74d87f812a6a03565c4d20790dae"
+    },
+    {
+      "path": "app/public/entrega/pdf/presentacion-operativa.pdf",
+      "size": 8814,
+      "sha256": "022bef50dbba23ea1f0f6a54710c96af69ffa2081fc19d774924c05fb592c767"
+    },
+    {
+      "path": "app/public/entrega/pdf/presentacion-tecnica.pdf",
+      "size": 9485,
+      "sha256": "b2bf42ed7f13980d7e4b98eb96a72468e3abe1b01e30ad922d744fd218c5e598"
+    },
+    {
+      "path": "app/public/entrega/simulador.html",
+      "size": 1935,
+      "sha256": "0714eb162860fb9e05ff94cc47fcb4f050c7801b7809cf30c0596166a9dcc0bf"
+    },
+    {
+      "path": "app/public/index.html",
+      "size": 1217,
+      "sha256": "58e7baf72abc5372ff68dabee20bb9bee3d44c52eea3d3a55de0ace5feee2b10"
+    },
+    {
+      "path": "app/tests/test_backend.py",
+      "size": 52887,
+      "sha256": "1e19ade2f9fadee10729f68fe48b0844456c557c649af912b8ad708e2ce97050"
+    },
+    {
+      "path": "app/tests/test_delivery.py",
+      "size": 3852,
+      "sha256": "ce020d66e9c080acd33a19737bbe147439b195179f76c6d0d42e627a12840531"
+    },
+    {
+      "path": "app/tests/test_que_huevos.py",
+      "size": 6963,
+      "sha256": "7c67f14886d8ac5f063cd8c0863f719c35e40d295e1847d863ad1758fb6facc1"
+    },
+    {
+      "path": "docs/01-diagnostico.md",
+      "size": 6220,
+      "sha256": "27df557e1354485efbb861fd22bfe07ccc9381280b6ad19263e66bff5d03593d"
+    },
+    {
+      "path": "docs/02-diseno.md",
+      "size": 4489,
+      "sha256": "7fae03c51b7174db5cd5560d95a9832dac5079af6c047d980760b7820eaa40fe"
+    },
+    {
+      "path": "docs/03-plan.md",
+      "size": 5504,
+      "sha256": "7b6e972b3ac91e2458b5945c025c186c6f3dff9d241d60fe3739b4b2a256fe29"
+    },
+    {
+      "path": "docs/04-arquitectura.md",
+      "size": 4781,
+      "sha256": "148e9f84482145d51fa3a4322509b9f01cfcf13feea109c37277f6524da4f80e"
+    },
+    {
+      "path": "docs/05-workflows.md",
+      "size": 3949,
+      "sha256": "753e133921a25f53512ba8ac524ec939c7d58e03cedc07475dcc54bbd6c300a9"
+    },
+    {
+      "path": "docs/06-manual.md",
+      "size": 4960,
+      "sha256": "ac747598eddd5a4ac877680b9b519c776b1a926e02d394f0623b45813bc1a1a1"
+    },
+    {
+      "path": "docs/07-propuesta-alcance.md",
+      "size": 2806,
+      "sha256": "4f0dfbefb5a0baf34de210f8df13ededa1a90402a2a67a1ed608ae734636680e"
+    },
+    {
+      "path": "docs/08-antes-despues.md",
+      "size": 1966,
+      "sha256": "a16ea6d07b5a76f1b976dd6973d53718df740e8c184feba997b39ce8ed7dc00e"
+    },
+    {
+      "path": "docs/decisiones.md",
+      "size": 1735,
+      "sha256": "5b82f9e0b2bde765814490a63bce422f994ea405ffd45d7ef5d35dba9eb4e880"
+    },
+    {
+      "path": "docs/inventario-previo.csv",
+      "size": 48265,
+      "sha256": "37f764da640a9ad210df4f08a26666e3d97c479214085b84f16d3836b3936585"
+    },
+    {
+      "path": "docs/inventario-previo.md",
+      "size": 2415,
+      "sha256": "4c5a098b4c3b9c39b1bc187e221a987f2c987db89dfd02b0e175f9d5086f1561"
+    },
+    {
+      "path": "docs/procedencia-codigo.json",
+      "size": 1560,
+      "sha256": "b4bbaa18cd7ebe75e745e74708a9e5f22d29931336562310a3d06b8d58a876ad"
+    },
+    {
+      "path": "docs/qa.md",
+      "size": 3823,
+      "sha256": "7b06c6e8dbfdf4e85c1f44eae1ab5cf7fe523d78fb671b9a80d9bf66c67d2d9c"
+    },
+    {
+      "path": "docs/specs/README.md",
+      "size": 922,
+      "sha256": "f2d5d2849cc103e92bf008d12c6446b4d13f50bc30b199dfe0e18122dbb71306"
+    },
+    {
+      "path": "docs/specs/SPEC-001-evidencia-menu.md",
+      "size": 1805,
+      "sha256": "74791df404a12941fc8564cb1cba15be79ba7b9bcdff1ac7ddd2c9d29be3ffe9"
+    },
+    {
+      "path": "docs/specs/SPEC-002-marca-experiencia.md",
+      "size": 1639,
+      "sha256": "1542f672d3a08c32746d900f82577022ad5947e6dff0f5ee9c6081a54478f8a4"
+    },
+    {
+      "path": "docs/specs/SPEC-003-licencias.md",
+      "size": 1924,
+      "sha256": "900deae4216d2b29228dd52ad349e66db7baeba063e2db65b38345a382008b7b"
+    },
+    {
+      "path": "docs/specs/SPEC-004-pedidos-pagos.md",
+      "size": 1943,
+      "sha256": "41bedd91dfe096cfbec8d10613a10c04632224861b5706cb5f97ebc3eafc1dba"
+    },
+    {
+      "path": "docs/specs/SPEC-005-cms-medios.md",
+      "size": 1792,
+      "sha256": "42c8d339ef13c4c95ac86ed59c8f8d9db24d2840e40520d977d81dda55d8e5d7"
+    },
+    {
+      "path": "docs/specs/SPEC-006-club-experiencia.md",
+      "size": 1703,
+      "sha256": "dbff26c8dfb81437ffcb8a1053e56789d5060a2f5d722d5cf45ef593bff0bb56"
+    },
+    {
+      "path": "docs/specs/SPEC-007-medicion-contenidos.md",
+      "size": 1767,
+      "sha256": "b7c6423ea4e5a92798b03e79feee4a2706416dcf280ed510ba809e81e0a08890"
+    },
+    {
+      "path": "docs/specs/SPEC-008-roles-datos.md",
+      "size": 1671,
+      "sha256": "47aea3129a0979c8d45fecb6444ba0b8c4f565160be331bbcd6d66792bba43e7"
+    },
+    {
+      "path": "docs/specs/SPEC-009-release-operacion.md",
+      "size": 1745,
+      "sha256": "749c66e09a9e609830d1464dc53b98b2d62caa1d24e0cdb69a679cbc0cecdbad"
+    },
+    {
+      "path": "docs/specs/SPEC-010-white-label-evolucion.md",
+      "size": 1918,
+      "sha256": "149f3791cb77a75f17d0724792c1018dce6d5e485f6a7e9a2137905e760416fd"
+    },
+    {
+      "path": "entregables/asistente-marca.md",
+      "size": 2058,
+      "sha256": "77f4ae0b82ef258235eecd5f0539aead81badae7b2627abfe77a451ea7392af7"
+    },
+    {
+      "path": "entregables/content-kit.md",
+      "size": 3397,
+      "sha256": "203d523eab67b8493027ae236c9e1d8aa5fd0ab36f2894d863710a63316ea77b"
+    },
+    {
+      "path": "entregables/cuestionario-validacion.md",
+      "size": 1719,
+      "sha256": "2b52ceee53139c926eebaf5ce07d35c327b31c2ecda269749c3aaa4628e54812"
+    },
+    {
+      "path": "entregables/matriz-entrega.csv",
+      "size": 5272,
+      "sha256": "46091897bb0278c18c8c072757d74e9c971df1c01944790de29833632bcf943d"
+    },
+    {
+      "path": "entregables/presentacion-ejecutiva.md",
+      "size": 1692,
+      "sha256": "31dc5a53e74fb92ba35ba4e9d4062f3c9bdc51031900b6bff3bf5a0fbfefcb78"
+    },
+    {
+      "path": "entregables/presentacion-operativa.md",
+      "size": 1288,
+      "sha256": "2a06a72bb8cd2aa37c911d5e098e0fc7e9cfd1052c0656e1de534bf3dc3a9723"
+    },
+    {
+      "path": "entregables/presentacion-tecnica.md",
+      "size": 1476,
+      "sha256": "6adc309db46b09d163bd3c4c405b32b92e7e2a1eec46b59ed1095abdffec1ad2"
+    },
+    {
+      "path": "factory/README.md",
+      "size": 563,
+      "sha256": "fa6088cb07758eaae6a1df531f99f9de20e8b2eda9f32d9aaca84dc2af0fced8"
+    },
+    {
+      "path": "factory/content.csv",
+      "size": 3136,
+      "sha256": "b09d43058c1b98d88f6753842ff3f6c0ddf5f2f7f8533b5ce23e48ffe512954e"
+    },
+    {
+      "path": "factory/exports/content.csv",
+      "size": 3139,
+      "sha256": "2efe11f65af252118a2b3e7eaf93a06a14f12da94d27dd749b880bc1110af065"
+    },
+    {
+      "path": "factory/exports/content.html",
+      "size": 5780,
+      "sha256": "695d54689ce5ce06ee595f07ace0d5c96f80640e9094a3af2921dda6c58fd28d"
+    },
+    {
+      "path": "factory/exports/content.xlsx",
+      "size": 3532,
+      "sha256": "2e033eab36c86eebc2cb53b8bbe02209f78ad5aeaebf5595317e75d04de4f70d"
+    },
+    {
+      "path": "factory/project.json",
+      "size": 1745,
+      "sha256": "8302a8d3641942f839bc92a396ece7e45167075fc8e3d119563fd280bf2d7b01"
+    },
+    {
+      "path": "factory/sources.json",
+      "size": 5030,
+      "sha256": "a8a80ca0fad1e0fe16e4fe20f60942cf554ce84ad834a4cadd9864b39157fd25"
+    },
+    {
+      "path": "media-hub/data/manifest.json",
+      "size": 1483,
+      "sha256": "df6ec012bf54a5d83b79f93b084a44a5cf3cfbd054b7784b13d0197043f3d573"
+    },
+    {
+      "path": "media-hub/index.html",
+      "size": 1985,
+      "sha256": "c82d8328da2aa2600a9799768431611e2e6d0e661d89b50b749351d4ec9618df"
+    },
+    {
+      "path": "media-hub/media/logo.jpg",
+      "size": 21102,
+      "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2"
+    },
+    {
+      "path": "media-hub/media/playa-ambiente.jpg",
+      "size": 384274,
+      "sha256": "73ad71733b6053ee9a983eb6b7b4f584af1ff3c201f9ad99c461a98e486c9364"
+    },
+    {
+      "path": "media-hub/media/playa-en.pdf",
+      "size": 913573,
+      "sha256": "49dfdcdc017b059848559c53880ba2a43d4b276463838983686c5865158de3f3"
+    },
+    {
+      "path": "media-hub/media/playa-es.pdf",
+      "size": 915522,
+      "sha256": "3f2e921cb655b5de078f46b9f4406b3b8f4b986e549ec90ec5363be518f9ab8e"
+    },
+    {
+      "path": "media-hub/media/tulum-en.pdf",
+      "size": 2669474,
+      "sha256": "7309f4b56c680c4e79b986e7130c355a7ab5c1351c854af826ef01aaa4f98986"
+    },
+    {
+      "path": "media-hub/media/tulum-es.pdf",
+      "size": 2639269,
+      "sha256": "cf03e438e197140c017e8446e469b35bcd3222bee8ef71024542f3d9c56d9542"
+    },
+    {
+      "path": "registry/artifacts.json",
+      "size": 10352,
+      "sha256": "32b494d5e621e4529e49c390463c738c2f83c5831168835ffa8c2c13d903c4e8"
+    },
+    {
+      "path": "registry/qa-results.json",
+      "size": 1125,
+      "sha256": "a8b290171d9fed7054c772e435f6a79176a37aac081d9d70cd63a09abf5e6789"
+    },
+    {
+      "path": "registry/workflow-run.json",
+      "size": 1244,
+      "sha256": "cb780ceedd800db6a5ec6569a3542c4b8d6816715b2f1ca4ba3a499ea8bd140e"
+    },
+    {
+      "path": "research/knowledge.json",
+      "size": 3110,
+      "sha256": "5b8d870861f25aed70f044c8b1595f3dacf3fb1845f34663e3a4211a18abd412"
+    },
+    {
+      "path": "research/menu-curado.json",
+      "size": 84377,
+      "sha256": "e5904fb06653be0baa929ee155a911d7796282bf7fbf40430f3fd4b875931b9c"
+    },
+    {
+      "path": "research/raw/composio-instagram-whatsapp.json",
+      "size": 15274,
+      "sha256": "3fb9d0e8c844bb184a4330175a20f1bcd4bbb07a978b0f5191bc6e78a7001e54"
+    },
+    {
+      "path": "research/raw/composio-public-channels.json",
+      "size": 14406,
+      "sha256": "ea7118e5129719b04a8af716d0f9f4495ede5b74f1717a5a55eaf0a1830470be"
+    },
+    {
+      "path": "research/raw/download-index.json",
+      "size": 6018,
+      "sha256": "728ff2a871e7a901a6232e2e4264182464922d37b82423b8bda424bb792360e2"
+    },
+    {
+      "path": "research/raw/media-downloads.json",
+      "size": 5132,
+      "sha256": "95d6b62ca22eed6b16551d81fc7782ddaaa7f5cac73ac7428b028c185c55ad6a"
+    },
+    {
+      "path": "research/raw/menu-playa.txt",
+      "size": 9428,
+      "sha256": "acc3e0d1619ff4af15939ec589cba255ca591882442c11180ff2cca39891bb26"
+    },
+    {
+      "path": "research/raw/menu-tulum.txt",
+      "size": 2,
+      "sha256": "7060584c3e59f0b2f12f34aa0b40faadf4aa5790a0459f3319852bcd63262cbb"
+    },
+    {
+      "path": "research/raw/site.html",
+      "size": 145140,
+      "sha256": "8316d375cc85c0eea348200aac7767b542dc16fb4d743eecd5e8853ed4c30344"
+    },
+    {
+      "path": "research/raw/tulum.html",
+      "size": 133759,
+      "sha256": "23e313aee4807526ed7662765123c6ebc78ad520858c80c5acd3fda22fb32ad1"
+    },
+    {
+      "path": "research/raw/youtube-oembed.json",
+      "size": 836,
+      "sha256": "a44a002cdb8aad736894ecf43eac45fbdfa7c27c87c2660e33759d1794f68a31"
+    },
+    {
+      "path": "research/sources.json",
+      "size": 6899,
+      "sha256": "40edddb3dc0f14efd6d316e7c2e74d50da09403118a4f8c0a12d84682594ccc3"
+    },
+    {
+      "path": "scripts/backup.py",
+      "size": 1843,
+      "sha256": "fdec5dfb57eea8d7cac5da0e8357734dd2b94bd2ea523379de9e84a9fcbef0c6"
+    },
+    {
+      "path": "scripts/build_delivery.py",
+      "size": 17467,
+      "sha256": "c4d8d03892878dbaff3b99a01b0662033df1537f814a9ea14b6c58fdbaf1d759"
+    },
+    {
+      "path": "scripts/build_seed.py",
+      "size": 11348,
+      "sha256": "23fa32e539f44c0b9da735dba612d741d88e04c446a4a1e677f2531847a419fb"
+    },
+    {
+      "path": "scripts/build_specs.py",
+      "size": 15498,
+      "sha256": "f868d912e1ac23d97a0f2000db92801a6cf43f30e029e44c169e8210b3ba9ed6"
+    },
+    {
+      "path": "scripts/check_project.py",
+      "size": 3404,
+      "sha256": "245c72a56a68344a828763abd395c0648e2b8cacd734b00c5a2a11f7edf0483d"
+    },
+    {
+      "path": "scripts/generate_qr.py",
+      "size": 1369,
+      "sha256": "e8221660cdf0126c1d860a05113ee7ce9a961015fda269cde8a7d0ad9b70cd39"
+    },
+    {
+      "path": "scripts/package.py",
+      "size": 4505,
+      "sha256": "fa7173a277c45cf97bdbe52349170ae5bc18813d68bda0eb6c1a428d714db0f8"
+    },
+    {
+      "path": "scripts/start.sh",
+      "size": 209,
+      "sha256": "af2b2e84ee97f77820bba32083fa92a5d46169bdb9bf7c4bd35f5f32b33ebab5"
+    }
+  ]
+}

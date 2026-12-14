@@ -1,0 +1,10 @@
+{
+  "base_url": "http://127.0.0.1:8108",
+  "scope": "local-preview",
+  "targets": {
+    "playa": "http://127.0.0.1:8108/menu/?branch=playa",
+    "tulum": "http://127.0.0.1:8108/menu/?branch=tulum",
+    "licencias": "http://127.0.0.1:8108/licencias/",
+    "links": "http://127.0.0.1:8108/links/"
+  }
+}

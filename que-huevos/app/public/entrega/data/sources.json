@@ -1,0 +1,143 @@
+{
+  "schema_version": "qh-evidence-1",
+  "observed_at": "2026-12-14",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://quehuevos.com.mx/",
+      "kind": "primary",
+      "coverage": "HTML, enlaces, oferta y formulario",
+      "local": "raw/site.html",
+      "limitations": "No métricas ni validación operativa; revisión visual remota no disponible inicialmente",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "tulum-site",
+      "url": "https://quehuevostulum.com.mx/",
+      "kind": "primary-related",
+      "coverage": "HTML, ubicación, horario, menús y licencias",
+      "local": "raw/tulum.html",
+      "limitations": "Relación de marca pública; entidad legal y operador sin verificar",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/quehuevos_/",
+      "kind": "primary-via-public-extractor",
+      "coverage": "Perfil y muestra pública; no archivo completo",
+      "local": "raw/composio-instagram-whatsapp.json",
+      "limitations": "Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "tiktok",
+      "url": "https://www.tiktok.com/@quehuevos_",
+      "kind": "primary-via-public-extractor",
+      "coverage": "Perfil público; no análisis audiovisual completo",
+      "local": "raw/composio-public-channels.json",
+      "limitations": "Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "facebook",
+      "url": "https://www.facebook.com/quehuevos5th/",
+      "kind": "primary-via-public-extractor",
+      "coverage": "Perfil y fragmentos públicos; no reseñas completas",
+      "local": "raw/composio-public-channels.json",
+      "limitations": "Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "whatsapp",
+      "url": "https://www.whatsapp.com/catalog/5219841696983/?app_absent=0&utm_source=ig",
+      "kind": "primary-via-public-extractor",
+      "coverage": "Intersticial de catálogo; no productos accesibles",
+      "local": "raw/composio-instagram-whatsapp.json",
+      "limitations": "Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "youtube",
+      "url": "https://www.youtube.com/watch?v=1b_4ngqj4c0",
+      "kind": "primary-via-public-extractor",
+      "coverage": "oEmbed y descripción; sin transcripción ni revisión audiovisual",
+      "local": "raw/composio-public-channels.json",
+      "limitations": "Composio CLI / KEENABLE, extracción pública parcial; conteos reportados por proveedor no equivalen a Insights",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "menu-playa-es",
+      "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "kind": "primary-linked-document",
+      "coverage": "2 páginas, ES/EN; selección curada sin copiar descripciones completas",
+      "local": "../media-hub/media/playa-es.pdf",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "3f2e921cb655b5de078f46b9f4406b3b8f4b986e549ec90ec5363be518f9ab8e",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "menu-playa-en",
+      "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/menu%20ingl%20QHP.2026-11-15.pdf",
+      "kind": "primary-linked-document",
+      "coverage": "2 páginas, ES/EN; selección curada sin copiar descripciones completas",
+      "local": "../media-hub/media/playa-en.pdf",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "49dfdcdc017b059848559c53880ba2a43d4b276463838983686c5865158de3f3",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "menu-tulum-en",
+      "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ENG%20-%202026-2.pdf",
+      "kind": "primary-linked-document",
+      "coverage": "2 páginas, ES/EN; selección curada sin copiar descripciones completas",
+      "local": "../media-hub/media/tulum-en.pdf",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "7309f4b56c680c4e79b986e7130c355a7ab5c1351c854af826ef01aaa4f98986",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "menu-tulum-es",
+      "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "kind": "primary-linked-document",
+      "coverage": "2 páginas, ES/EN; selección curada sin copiar descripciones completas",
+      "local": "../media-hub/media/tulum-es.pdf",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "cf03e438e197140c017e8446e469b35bcd3222bee8ef71024542f3d9c56d9542",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "asset-playa-ambiente",
+      "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/rs=w:1600,m",
+      "kind": "primary-public-asset",
+      "coverage": "Imagen pública para revisión local",
+      "local": "../media-hub/media/playa-ambiente.jpg",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "73ad71733b6053ee9a983eb6b7b4f584af1ff3c201f9ad99c461a98e486c9364",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    },
+    {
+      "id": "asset-logo",
+      "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:600,h:600,m",
+      "kind": "primary-public-asset",
+      "coverage": "Imagen pública para revisión local",
+      "local": "../media-hub/media/logo.jpg",
+      "limitations": "Publicación no acredita vigencia operativa o derechos de redistribución",
+      "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2",
+      "observed_at": "2026-12-14",
+      "timezone": "America/Cancun"
+    }
+  ],
+  "coverage_statement": "Fuentes públicas, no corpus exhaustivo, no métricas privadas, ningún mensaje enviado"
+}

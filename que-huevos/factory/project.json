@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "project_id": "que-huevos",
+  "brand": {
+    "name": "Qué Huevos",
+    "tagline": "Las mañanas saben mejor aquí.",
+    "description": "Piloto local para restaurante y licencias de uso de marca; Playa del Carmen y Tulum con información documental por sede.",
+    "accent": "#FFB331"
+  },
+  "niche": "breakfast-brunch",
+  "locale": "es-MX",
+  "timezone": "America/Cancun",
+  "currency": "MXN",
+  "domain": "https://quehuevos.com.mx",
+  "demo": true,
+  "contact": {
+    "email": "",
+    "whatsapp": ""
+  },
+  "conversion": {
+    "label": "Explorar menú o licencia",
+    "goal": "inquiry"
+  },
+  "offers": [
+    {
+      "id": "restaurant",
+      "title": "Menú por sede",
+      "description": "Consulta y recogida de demostración; canales oficiales separados.",
+      "price": null
+    },
+    {
+      "id": "licenses",
+      "title": "Licencias de uso de marca",
+      "description": "Solicitud local de interés; no cotización ni compromiso.",
+      "price": null
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Este piloto recibe pedidos reales?",
+      "answer": "No. Es una demostración local y no envía mensajes ni cobra."
+    }
+  ],
+  "findings": [
+    {
+      "id": "two-journeys",
+      "title": "Dos recorridos comerciales",
+      "detail": "Separar clientes del restaurante y solicitudes de licencia.",
+      "status": "proposal",
+      "source_ids": [
+        "site"
+      ]
+    },
+    {
+      "id": "branch-menu",
+      "title": "Cada sede tiene menú propio",
+      "detail": "La selección documental mantiene precios por sede.",
+      "status": "observed",
+      "source_ids": [
+        "menu-playa-es",
+        "menu-tulum-es"
+      ]
+    }
+  ],
+  "starter": "python-cms",
+  "modules": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "multitenant",
+  "name": "Multimarca y multitenant",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Separar marcas y usuarios en un servicio compartido.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

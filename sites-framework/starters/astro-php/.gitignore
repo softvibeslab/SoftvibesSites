@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+public/admin/config.local.php
+public/admin/storage/*.json
+!public/admin/storage/*.example.json
+public/admin/storage/*.tmp
+public/admin/storage/*.lock
+public/img/*
+!public/img/demo/
+!public/img/.htaccess
+*.log

@@ -1,0 +1,274 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 100,
+          "minLength": 1
+        },
+        "tagline": {
+          "type": "string",
+          "maxLength": 180,
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000,
+          "minLength": 1
+        },
+        "accent": {
+          "type": "string",
+          "maxLength": 7,
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      },
+      "required": [
+        "name",
+        "tagline",
+        "description",
+        "accent"
+      ],
+      "additionalProperties": false
+    },
+    "niche": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+    },
+    "locale": {
+      "type": "string",
+      "maxLength": 20,
+      "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$"
+    },
+    "timezone": {
+      "type": "string",
+      "maxLength": 80,
+      "minLength": 1
+    },
+    "currency": {
+      "type": "string",
+      "maxLength": 3,
+      "pattern": "^[A-Z]{3}$"
+    },
+    "domain": {
+      "type": "string",
+      "maxLength": 255,
+      "minLength": 8
+    },
+    "demo": {
+      "type": "boolean"
+    },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "whatsapp": {
+          "type": "string",
+          "maxLength": 16,
+          "pattern": "^(?:[1-9][0-9]{7,14})?$"
+        }
+      },
+      "required": [
+        "email",
+        "whatsapp"
+      ],
+      "additionalProperties": false
+    },
+    "conversion": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "maxLength": 120,
+          "minLength": 1
+        },
+        "goal": {
+          "enum": [
+            "consultation",
+            "quote",
+            "booking",
+            "inquiry",
+            "application"
+          ]
+        }
+      },
+      "required": [
+        "label",
+        "goal"
+      ],
+      "additionalProperties": false
+    },
+    "offers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 140,
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 1500
+          },
+          "price": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1000000000000.0
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "description",
+          "price"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "faq": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 240,
+            "minLength": 1
+          },
+          "answer": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1
+          }
+        },
+        "required": [
+          "question",
+          "answer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "findings": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 180,
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "maxLength": 3000
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "observed",
+              "declared",
+              "inference",
+              "proposal",
+              "demo",
+              "pending"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "detail",
+          "status",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "starter": {
+      "enum": [
+        "static",
+        "astro-php",
+        "node-editorial",
+        "python-cms"
+      ]
+    },
+    "modules": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "enum": [
+          "multitenant",
+          "commerce",
+          "learning",
+          "mediahub",
+          "voice",
+          "crm",
+          "cinematic"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "brand",
+    "niche",
+    "locale",
+    "timezone",
+    "currency",
+    "domain",
+    "demo",
+    "contact",
+    "conversion",
+    "offers",
+    "faq",
+    "findings",
+    "starter",
+    "modules"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sites project configuration"
+}

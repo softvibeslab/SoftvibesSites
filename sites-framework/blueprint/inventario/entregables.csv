@@ -1,0 +1,34 @@
+family_id,family,modules,source_pattern,current_maturity,business_value,deliverables,phase,acceptance,specs
+F01,Base de conocimiento,evidence,Ambos,documentado,Reduce respuestas inconsistentes,knowledge.json; facts.md,P1,Hechos con estado y source_ids,001;007
+F02,Investigación y extracción,evidence,Ambos,scripts y corpus; adaptar,Conserva contexto y cobertura,sources.json; digest.html,P1,"Fecha, muestra, cobertura y límites",001
+F03,Presencia digital,diagnostics,Ambos,artefactos existentes,Prioriza fricciones de conversión,diagnostico.md; html; pdf,P1,Hallazgo trazable y acción verificable,001
+F04,Marca y diseño,brand,Ambos,implementación de marca específica,Diferencia agencia y negocio,brand.json; tokens.css; design.md,P1,Sin identidad heredada; móvil y contraste,002
+F05,Plan y aceptación,project,Ambos,documentado,Aclara alcance y responsabilidades,roadmap.csv; acceptance.json,P1,"Fases, dueño, dependencia y criterio",001;010
+F06,Landing y sucursales,site;branches,Ambos,implementado en clientes,Convierte visita en siguiente acción,site; branch-pages,P1/P2,Flujo principal y estado de sede correctos,002;004
+F07,Menú QR,catalog,Ambos,implementado en clientes,Carta vigente y navegable,menu; qr,P2,Precio publicado y sede correctos,004
+F08,Carrito y pedidos,commerce;dine-in,Ambos; semánticas diferentes,implementado; extraer,Conserva contexto y registra operación,order-flow; api,P2,"Stock, precios e idempotencia",004
+F09,WhatsApp,conversation-handoff,Ambos,enlace/resumen; no envío automático,Facilita consulta contextual,summary; link; template,P1/P2,No fingir envío; destino validado,004;007
+F10,Checkout y pagos,payments,Chez,código; demo; sandbox pendiente,Cobro y conciliación trazables,checkout; webhook; reconciliation,P2,"Firma, duplicados, tardíos y cuenta",004
+F11,Delivery,fulfillment,Chez,despacho interno; configurable,Ordena cobertura y capacidad,zones; slots; dispatch,P2,CP/cupo/tarifa y rol correctos,004
+F12,CMS editorial,cms,Ambos,implementado; generalizar,Autonomía sin editar código,editor; snapshots; previews,P2,"CAS, roles, publicación y restore",003
+F13,Media Hub,media,Ambos,implementado; generalizar,Reutiliza activos con procedencia,manifest; library; derivatives,P2,Original privado y usos/derechos,003
+F14,Administración,business-console,Ambos,implementado por cliente,Visibilidad y control,dashboard; users; scopes,P2,Acceso por rol/sede y cifras trazables,004;006
+F15,Operación y equipo,fulfillment;dine-in,Ambos,implementaciones diferentes,Coordina servicio y responsables,kitchen; tables; shifts,P2,Transiciones válidas y datos mínimos,004
+F16,Club y fidelización,loyalty,Ambos,visitas vs gasto; configurar,Incentiva retorno medible,member-card; ledger; rewards,P2,No doble canje ni ganancia duplicada,005
+F17,NPS y CSAT,feedback,Ambos,implementado con distinto alcance,Detecta fricción posterior al servicio,survey; dashboard,P2,Elegibilidad y denominador visibles,005
+F18,Experiencia interactiva,experience,Ambos,interfaces específicas,Ayuda a elegir oferta,quiz; guide; recommendations,P1/P2,No inventar disponibilidad o atributos,002;004
+F19,Content Hub,editorial,Chez; Cisne parcial,briefs; publicación redes aparte,Sostiene ejecución editorial,calendar; briefs; matrix.xlsx,P1/P2,Estado editorial distinto de canal publicado,005;007
+F20,Asistente editorial,agent-editor,Cisne; Chez por reglas,adaptador opcional / reglas,Reduce trabajo con control humano,agent-contract; evals; proposals,P3/P4,"Scope, fuente, CAS y coste",007
+F21,Propuesta comercial,sales-artifacts,Ambos,documentado/generadores,Hace revisable la oferta,proposal.md; html; pdf,P1,Alcance y cifras coherentes en formatos,001;002
+F22,Antes/después y simulador,diagnostics;measurement,Ambos,artefactos existentes,Explica cambio e hipótesis,comparison; scenario-calculator,P1,Supuestos explícitos; no ROI inventado,001;005
+F23,Encuesta de mejora,feedback,Ambos,editorial/funcional según caso,Recoge necesidades de dueños y usuarios,questionnaire; analysis,P1/P2,No duplicar NPS ni sumar muestras distintas,005
+F24,Manual y capacitación,handoff,Ambos,documentado/generadores,Facilita adopción por rol,manual.md; pdf; slides,P1,Usuario nuevo completa tareas,001;010
+F25,QR y piezas,brand;qr,Ambos,generadores/piezas,Conecta mesa y canales,svg; png; printable.pdf,P1/P2,Destino/version/sede y marca demo,002
+F26,Hero y multimedia,media;experience,Ambos,fuentes y scripts específicos,Comunica experiencia de marca,hero; posters; video derivatives,P1/P2,"Derechos, fallback y tamaño",002;003
+F27,Corpus de conocimiento,evidence;knowledge,Ambos,paquete local,Permite consulta y agentes contextualizados,corpus; index; manifest,P1,Cobertura y acceso; no subida implícita,001;007
+F28,Ecosistema portable,distribution,Ambos; Framework,implementado parcialmente,Repite el proceso fuera del autor,skills; workflows; examples; installer,P1/P3,Instalación limpia sin rutas privadas,008
+F29,Licencia y plan comercial,agency;entitlements,Ambos como documentos; Framework,condiciones; SaaS nuevo,"Define uso, módulos y servicio",license; plan; entitlements,P3/P4,Derechos definidos; backend aplica plan,006;009
+F30,Infraestructura y respaldo,operations,Ambos,implementado por instancia,Continuidad y recuperación,deploy-template; backup; restore,P2/P5,Restaurar con DB y medios consistentes,008;010
+F31,QA y aceptación,quality,Ambos; Framework,pruebas seleccionadas ejecutadas,Reduce fallos y disputa de alcance,test-report; evidence; acceptance,P0-P5,Prueba actual distinta de antecedente,010
+F32,Mantenimiento de activos,release;media,Ambos,historial y manifest,Actualiza sin perder trabajo,version-log; usage; migration-plan,P3/P5,Actualizar sin sobrescribir contenido,003;008
+F33,Variantes y antecedentes,registry,Ambos; Framework,documentado; reconciliar,Evita editar o desplegar la copia incorrecta,canonical-map; changelog,P0/P1,Canónica y variantes con fecha/motivo,001;008

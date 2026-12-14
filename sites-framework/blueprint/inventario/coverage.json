@@ -1,0 +1,10 @@
+{
+  "root_directories": 91,
+  "collection_members": 4,
+  "skills_by_group": {
+    "codex-local": 23,
+    "agents-local": 430,
+    "framework-canonical": 13
+  },
+  "scope": "Metadata inventory, selected deep reviews; not full functional audit."
+}

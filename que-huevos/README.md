@@ -1,0 +1,62 @@
+# Qué Huevos — piloto white label
+
+Entrega local del 14 de diciembre de 2026 · America/Cancun. Dos objetivos confirmados: clientes del restaurante y expansión mediante licencias de uso de marca. No publicado. Los pedidos, cobros y solicitudes de esta instalación son de demostración.
+
+## Abrir el piloto
+
+Requiere Python 3.10 o superior. El runtime usa únicamente la biblioteca estándar; no instala dependencias ni llama servicios de pago en modo demo.
+
+```sh
+cd que-huevos
+sh scripts/start.sh
+```
+
+En macOS también puedes abrir `START.command`. Si el ZIP perdió permisos de ejecución, usa el comando anterior.
+
+- Sitio y menú: http://127.0.0.1:8108/
+- Licencias: http://127.0.0.1:8108/licencias/
+- Equipo: http://127.0.0.1:8108/admin/
+- Centro privado de entrega: http://127.0.0.1:8108/entrega/
+
+El primer arranque crea cuentas locales y contraseñas nuevas en `app/.local/ACCESOS-LOCALES.txt`. Usa **owner** para revisar todos los módulos. No compartas este archivo. El ZIP excluye credenciales, bases y pruebas de la sesión. Una copia limpia empieza sin pedidos ni solicitudes.
+
+Otro puerto: `QH_PORT=8110 sh scripts/start.sh`. Los cuatro QR incluidos apuntan a `127.0.0.1:8108`; son demostrativos y requieren regeneración con el dominio aprobado antes de imprimir o usar desde otro dispositivo.
+
+## Revisar la entrega
+
+1. [Diagnóstico y evidencia](docs/01-diagnostico.md): 13 fuentes, cobertura parcial de redes y contradicciones.
+2. [Diseño](docs/02-diseno.md): identidad propuesta y recorridos de restaurante y licencias.
+3. [Plan de seis semanas](docs/03-plan.md): hitos, responsables, dependencias y aceptación.
+4. [Diez SPECS](docs/specs/README.md): contratos y pruebas por capacidad.
+5. [Matriz de 33 familias](entregables/matriz-entrega.csv): estado de cada artefacto.
+6. [Manual](docs/06-manual.md) y [QA](docs/qa.md): operación, verificaciones y límites.
+
+El centro de entrega reúne informes HTML, tres presentaciones PDF, calendario XLSX/CSV de 16 piezas, simulador de hipótesis y constructor de briefs por reglas. El corpus de marca y el contrato del asistente están documentados; no hay un agente externo desplegado.
+
+## Qué funciona en local
+
+Sitio ES/EN, menú curado de 102 productos con precios separados para Playa del Carmen y Tulum, variantes, carrito, cotización, recogida y seguimiento demo. CMS versionado, biblioteca de medios, permisos de equipo, propuestas de Club y encuesta. Captación de licencias con consentimiento, bandeja privada y seguimiento. Administración y parte de las variantes permanecen en español.
+
+El motor técnico se adaptó de Chez Waffle, seleccionado por el inventario de desayuno/brunch. Se registró la [procedencia técnica](docs/procedencia-codigo.json); no se transfirieron datos, cuentas ni activos del cliente fuente. Es una instancia por marca, no una plataforma SaaS multiempresa.
+
+## Verificar y empaquetar
+
+```sh
+python3 -m unittest discover -s app/tests -v
+python3 scripts/check_project.py
+python3 scripts/package.py
+```
+
+El empaquetador produce `release/que-huevos-piloto-2026-12-14.zip`, su SHA-256 y `verification.json`. Comprueba CRC, hashes, referencias y arranque desde una extracción temporal limpia. Regenera informes con `python3 scripts/build_delivery.py`. El calendario está en `factory/content.csv`; su exportación usa opcionalmente el framework descrito en `factory/README.md`. Los QR requieren opcionalmente `qrcode` para regenerarse; ya se incluyen los SVG.
+
+Respaldo privado, fuera del directorio de datos:
+
+```sh
+python3 scripts/backup.py --data-dir app/.local --output /tmp/que-huevos-respaldo-nuevo
+```
+
+## Antes de una operación real
+
+Confirmar menú completo, precios, empaque, teléfonos, horarios, operador, derechos de activos y condiciones de licencias. Validar privacidad, pagos, hosting, restauración, accesibilidad y recorridos con el equipo. Las fuentes públicas no sustituyen aprobación operativa. Delivery propio, pagos reales, mensajería, POS y publicación no están activados. El plan detalla estos pendientes.
+
+Nunca servir la raíz como directorio estático: contiene investigación y documentación privada. Utilizar el servidor incluido, que protege `/entrega/`, `/analisis/` y `/media-hub/` por rol.

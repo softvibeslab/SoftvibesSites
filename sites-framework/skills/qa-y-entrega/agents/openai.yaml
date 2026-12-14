@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verificar y entregar"
+  short_description: "Probar recorridos y documentar límites reales"
+  default_prompt: "Usa $qa-y-entrega para trabajar en mi proyecto con evidencia y verificación."

@@ -1,0 +1,16 @@
+{
+  "nombre": "Horizonte Demo",
+  "nombreCorto": "Horizonte Demo",
+  "dominio": "https://example.com",
+  "lema": "Encuentra un lugar para tu siguiente etapa",
+  "descripcion": "Agencia inmobiliaria ficticia: catálogo, zonas y atención personal.",
+  "idioma": "es-MX",
+  "moneda": "MXN",
+  "demo": true,
+  "accent": "#136f63",
+  "telefono": "",
+  "telefonoWa": "",
+  "waMensaje": "Hola, visité el sitio y quiero recibir información.",
+  "agenda": "/contacto",
+  "correo": ""
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construir una landing"
+  short_description: "Generar una experiencia con conversión verificable"
+  default_prompt: "Usa $construir-landing para trabajar en mi proyecto con evidencia y verificación."

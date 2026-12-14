@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "project_id": "studio-demo",
+  "brand": {
+    "name": "Estudio Brisa",
+    "tagline": "Ideas claras. Próximos pasos concretos.",
+    "description": "Acompañamos a pequeños equipos a ordenar su propuesta, comunicarla y convertirla en una experiencia útil.",
+    "accent": "#136f63"
+  },
+  "niche": "professional-services",
+  "locale": "es-MX",
+  "timezone": "America/Mexico_City",
+  "currency": "MXN",
+  "domain": "https://example.com",
+  "demo": true,
+  "contact": {
+    "email": "",
+    "whatsapp": ""
+  },
+  "conversion": {
+    "label": "Prepara tu consulta",
+    "goal": "consultation"
+  },
+  "offers": [
+    {
+      "id": "oferta-1",
+      "title": "Diagnóstico de presencia",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    },
+    {
+      "id": "oferta-2",
+      "title": "Diseño de experiencia",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    },
+    {
+      "id": "oferta-3",
+      "title": "Acompañamiento editorial",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La consulta confirma una contratación?",
+      "answer": "No. Primero se revisan las necesidades, el alcance y las condiciones."
+    },
+    {
+      "question": "¿Los datos de esta página son reales?",
+      "answer": "Este ejemplo utiliza una marca y una oferta ficticias para probar el framework."
+    }
+  ],
+  "findings": [
+    {
+      "id": "hallazgo-1",
+      "title": "Una oferta fácil de entender",
+      "detail": "Hipótesis de demostración: hacer explícito el siguiente paso puede reducir dudas. Se debe validar con usuarios.",
+      "status": "proposal",
+      "source_ids": []
+    }
+  ],
+  "starter": "static",
+  "modules": []
+}

@@ -1,0 +1,30 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Manual de revisión, operación y mantenimiento · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO LOCAL · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>Manual de revisión, operación y mantenimiento</h1>
+<h2>Iniciar</h2>
+<p>Requiere Python 3.11 o posterior. Desde la carpeta del proyecto:</p>
+<pre><code>python3 app/backend/server.py --host 127.0.0.1 --port 8108 --data-dir app/.local --demo</code></pre>
+<p>Abrir http://127.0.0.1:8108/. También puede ejecutarse <code>START.command</code>. El servidor solo escucha en esta computadora. No abrir app/public/index.html directamente: el menú y las funciones necesitan la API. No usar <code>http.server</code> sobre la raíz.</p>
+<p>El primer inicio crea seis cuentas aleatorias en <code>app/.local/ACCESOS-LOCALES.txt</code>. Ese archivo es privado; no incluirlo en capturas, entregas públicas ni ZIP. Si 8108 está ocupado, usar otro puerto; los QR locales deben regenerarse para coincidir. Variables QH_ y Stripe se leen del entorno, no de archivos .env automáticamente.</p>
+<h2>Recorrido restaurante</h2>
+<ol>
+<li>Seleccionar Playa o Tulum, buscar producto y elegir modificadores.</li>
+<li>Revisar selección. Elegir horario y calcular total; el servidor valida precios y cupos.</li>
+<li>Usar nombre/teléfono ficticios y aceptar el aviso del piloto. Crear pedido demo.</li>
+<li>Si se eligió pago online simulado, confirmarlo desde la sesión que creó el pedido. No se abre una pasarela real.</li>
+<li>Como owner/manager, registrar efectivo si corresponde y pasar accepted → preparing → ready → collected.</li>
+<li>Revisar dashboard, Club si había una cuenta cliente, y encuesta del pedido completado.</li>
+</ol>
+<p>Los pedidos de la revisión quedan en la BD local y se identifican como demo. No son ventas. La distribución no los incluye. El gerente/cocina demo tienen alcance Playa por defecto; owner puede revisar ambas sedes. El rol driver existe para la API, pero reparto propio no se activa en esta semilla.</p>
+<h2>Recorrido de licencias</h2>
+<p>Abrir /licencias/, introducir datos ficticios y marcar consentimiento. Se obtiene folio local; no hay envío a la marca. Owner abre Administración → Licencias y registra revisión, calificación, reunión o cierre. El cambio de estado no agenda ni contacta a nadie. Una solicitud no concede territorio ni crea un contrato. Marketing permanece separado.</p>
+<h2>Editor y contenido</h2>
+<p>Owner puede editar global; manager/editor trabajan su sede. Elegir idioma antes de modificar. Guardar crea borrador; vista previa muestra borrador; enviar a revisión y publicar en piloto aplica la nueva versión. Editor no publica. Restaurar genera otro borrador. Un conflicto de versión requiere recargar y comparar; no insistir con una versión antigua.</p>
+<p>Biblioteca: revisar fuente, autor, alt y derechos antes de aprobar medios para publicación. El piloto incorpora solo logo y fachada de fuente pública. Los PDF permanecen en el archivo documental. El calendario de contenidos y los briefs son planificación, no publicaciones programadas.</p>
+<h2>Roles</h2>
+<div class="table-wrap"><table><tr><th>Rol</th><th>Alcance</th><th>Acciones principales</th></tr><tr><td>Owner</td><td>Instancia</td><td>Equipo, licencias, catálogo, CMS, operación y métricas</td></tr><tr><td>Manager</td><td>Sedes asignadas</td><td>Operación, precios, cobros/reembolsos demo, publicación de sede</td></tr><tr><td>Editor</td><td>Sedes asignadas</td><td>Borradores, revisión, biblioteca y briefs</td></tr><tr><td>Kitchen</td><td>Sedes asignadas</td><td>Preparar y marcar listo, sin contacto innecesario</td></tr><tr><td>Driver</td><td>Pedidos asignados</td><td>Estados de reparto por API; sin reparto configurado inicialmente</td></tr><tr><td>Customer</td><td>Cuenta propia</td><td>Club, historial y consentimiento</td></tr></table></div>
+<p>Las pantallas son una selección de la API. Alta de usuarios, uploads, asignación de repartidor y canje avanzado están en backend; no se presentan como botones completos del piloto.</p>
+<h2>Respaldo y recuperación</h2>
+<p><code>python3 scripts/backup.py --data-dir app/.local --output /ruta/privada/respaldo-nuevo</code> utiliza backup de SQLite y copia uploads. La carpeta de salida debe ser nueva. Incluye datos privados; mantener fuera de la distribución. Para restaurar: detener servidor, copiar respaldo a una carpeta privada nueva, verificar <code>PRAGMA integrity_check</code>, y arrancar con <code>--data-dir</code> apuntando allí. No copiar solo el archivo SQLite durante escrituras/WAL.</p>
+<p>Las imágenes originales del Media Hub y la configuración se conservan con el proyecto, no dentro de la BD. Cambiar de computadora puede requerir reimportar el manifest para actualizar rutas absolutas internas de medios. El paquete limpio crea su propia BD y rutas.</p>
+<p>Para reiniciar un escenario, conservar primero respaldo y usar un nuevo directorio de datos. El piloto no contiene una acción de borrado masivo. Retención comercial y solicitudes de eliminación requieren un procedimiento aprobado antes de recibir datos reales; no hay retención programada activa.</p>
+<h2>Mantenimiento propuesto</h2>
+<p>Semanal: revisar enlaces críticos, pedidos pendientes de prueba/operación y publicaciones de la semana. Mensual: confirmar menú, horario, contacto, activos y pruebas de restauración. Tras cambios de precios: generar nueva versión y verificar cotización. Tras actualización técnica: ejecutar suite y verificar ZIP limpio. Registrar decisiones y evidencias, sin secretos.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. No publicado, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

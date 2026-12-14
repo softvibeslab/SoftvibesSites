@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "agency": {
+    "name": "Mi Agencia",
+    "locale": "es-MX",
+    "timezone": "America/Mexico_City",
+    "signature": "",
+    "accent": "#136f63"
+  },
+  "defaults": {
+    "starter": "static",
+    "demo": true
+  },
+  "policy": {
+    "external_actions": "explicit-user-authorization",
+    "private_data": "excluded",
+    "new_niche": "research-current-references"
+  },
+  "notes": "Configuración de agencia; init usa project.json explícito. Las credenciales no se guardan aquí."
+}

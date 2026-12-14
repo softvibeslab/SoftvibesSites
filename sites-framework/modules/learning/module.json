@@ -1,0 +1,9 @@
+{
+  "id": "learning",
+  "name": "Formación y workshop",
+  "status": "recipe",
+  "implemented": false,
+  "summary": "Organizar contenidos, acceso, progreso y evaluación.",
+  "documentation": "README.md",
+  "requires_project_implementation": true
+}

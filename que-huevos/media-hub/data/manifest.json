@@ -1,0 +1,51 @@
+{
+  "observed_at": "2026-12-14",
+  "items": [
+    {
+      "id": "playa-ambiente.jpg",
+      "post_url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/rs=w:1600,m",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "marca",
+        "documental"
+      ],
+      "alt": "Fachada de Qué Huevos en Playa del Carmen",
+      "rights_status": "pending_review",
+      "assets": [
+        {
+          "id": "playa-ambiente.jpg",
+          "kind": "image",
+          "local_path": "media/playa-ambiente.jpg",
+          "download_status": "downloaded",
+          "sha256": "73ad71733b6053ee9a983eb6b7b4f584af1ff3c201f9ad99c461a98e486c9364"
+        }
+      ]
+    },
+    {
+      "id": "logo.jpg",
+      "post_url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:600,h:600,m",
+      "branch_ids": [
+        "playa"
+      ],
+      "tags": [
+        "marca",
+        "documental"
+      ],
+      "alt": "Logo público de Qué Huevos",
+      "rights_status": "pending_review",
+      "assets": [
+        {
+          "id": "logo.jpg",
+          "kind": "image",
+          "local_path": "media/logo.jpg",
+          "download_status": "downloaded",
+          "sha256": "d872a2071172858a00c3e699e983d43a6a308f78a4ba37112f4068dbf18f24c2"
+        }
+      ]
+    }
+  ],
+  "coverage": "2 imágenes primarias, 4 PDF; intentos sociales fallidos documentados",
+  "rights_status": "pending_review"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "project_id": "bakery-demo",
+  "brand": {
+    "name": "Miga Taller",
+    "tagline": "Hecho con calma. Compartido con gusto.",
+    "description": "Un taller ficticio de repostería artesanal para imaginar celebraciones pequeñas y encuentros especiales.",
+    "accent": "#92514e"
+  },
+  "niche": "artisan-food",
+  "locale": "es-MX",
+  "timezone": "America/Mexico_City",
+  "currency": "MXN",
+  "domain": "https://example.com",
+  "demo": true,
+  "contact": {
+    "email": "",
+    "whatsapp": ""
+  },
+  "conversion": {
+    "label": "Prepara tu consulta",
+    "goal": "consultation"
+  },
+  "offers": [
+    {
+      "id": "oferta-1",
+      "title": "Pastel de temporada",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    },
+    {
+      "id": "oferta-2",
+      "title": "Caja para compartir",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    },
+    {
+      "id": "oferta-3",
+      "title": "Mesa de celebración",
+      "description": "Ejemplo ficticio. El alcance, la disponibilidad y las condiciones deben confirmarse antes de contratar.",
+      "price": null
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La consulta confirma una contratación?",
+      "answer": "No. Primero se revisan las necesidades, el alcance y las condiciones."
+    },
+    {
+      "question": "¿Los datos de esta página son reales?",
+      "answer": "Este ejemplo utiliza una marca y una oferta ficticias para probar el framework."
+    }
+  ],
+  "findings": [
+    {
+      "id": "hallazgo-1",
+      "title": "Una oferta fácil de entender",
+      "detail": "Hipótesis de demostración: hacer explícito el siguiente paso puede reducir dudas. Se debe validar con usuarios.",
+      "status": "proposal",
+      "source_ids": []
+    }
+  ],
+  "starter": "static",
+  "modules": []
+}

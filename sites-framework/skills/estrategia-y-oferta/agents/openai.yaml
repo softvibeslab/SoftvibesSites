@@ -1,0 +1,4 @@
+interface:
+  display_name: "Definir estrategia y oferta"
+  short_description: "Conectar audiencia, promesa, prueba y acción"
+  default_prompt: "Usa $estrategia-y-oferta para trabajar en mi proyecto con evidencia y verificación."

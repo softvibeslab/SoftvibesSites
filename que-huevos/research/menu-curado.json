@@ -1,0 +1,3044 @@
+{
+  "observed_at": "2026-12-14",
+  "scope": "curated-not-complete",
+  "operationally_verified": false,
+  "products": [
+    {
+      "id": "playa-001",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "favoritos",
+      "name": "Avocado toast",
+      "name_en": "Avocado toast",
+      "price_cents": 19000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-002",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "favoritos",
+      "name": "Burrito desayuno",
+      "name_en": "Breakfast burrito",
+      "price_cents": 28000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-003",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "favoritos",
+      "name": "Enfrijoladas",
+      "name_en": "Enfrijoladas",
+      "price_cents": 19700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-004",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "favoritos",
+      "name": "Enchiladas suizas con pollo",
+      "name_en": "Chicken Swiss enchiladas",
+      "price_cents": 25000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-005",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "favoritos",
+      "name": "Chilaquiles",
+      "name_en": "Chilaquiles",
+      "price_cents": 17200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [
+        {
+          "id": "salsa",
+          "name": "Salsa",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "green",
+              "name": "Verde",
+              "price_cents": 0
+            },
+            {
+              "id": "red",
+              "name": "Roja",
+              "price_cents": 0
+            }
+          ]
+        }
+      ],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-006",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos a la mexicana con espinacas",
+      "name_en": "Mexican-style scrambled eggs with spinach",
+      "price_cents": 13000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-007",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos a la mexicana con chorizo",
+      "name_en": "Mexican-style scrambled eggs with chorizo",
+      "price_cents": 15000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-008",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos con jamón",
+      "name_en": "Scrambled eggs with ham",
+      "price_cents": 15200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-009",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Estrellados con tocino y papas",
+      "name_en": "Fried eggs, bacon & potatoes",
+      "price_cents": 19000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-010",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Estrellados con arrachera y papas",
+      "name_en": "Fried eggs, steak & potatoes",
+      "price_cents": 24200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-011",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Motuleños",
+      "name_en": "Motuleño eggs",
+      "price_cents": 18000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-012",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Rancheros",
+      "name_en": "Ranchero eggs",
+      "price_cents": 19000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-013",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Rancheros con arrachera",
+      "name_en": "Ranchero eggs & steak",
+      "price_cents": 29700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-014",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Divorciados con chilaquiles",
+      "name_en": "Divorced eggs & chilaquiles",
+      "price_cents": 19000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-015",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Burrito vegetariano",
+      "name_en": "Vegetarian burrito",
+      "price_cents": 27700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-016",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "huevos",
+      "name": "Omelette de queso (3 huevos)",
+      "name_en": "Three-egg cheese omelette",
+      "price_cents": 14000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-017",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de huevo entomatado",
+      "name_en": "Egg tacos in tomato sauce",
+      "price_cents": 14200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-018",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de huevo con chorizo",
+      "name_en": "Egg & chorizo tacos",
+      "price_cents": 16200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-019",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de pollo",
+      "name_en": "Chicken tacos",
+      "price_cents": 20700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-020",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de arrachera",
+      "name_en": "Steak tacos",
+      "price_cents": 25700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-021",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich de queso",
+      "name_en": "Cheese sandwich",
+      "price_cents": 16700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-022",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich vegetariano",
+      "name_en": "Vegetarian sandwich",
+      "price_cents": 22700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-023",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich Scuba",
+      "name_en": "Scuba sandwich",
+      "price_cents": 25700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-024",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "sandwiches",
+      "name": "Hamburguesa a la parrilla",
+      "name_en": "Grilled burger",
+      "price_cents": 25200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-025",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "combos",
+      "name": "Chilaquiles medianos, dos huevos y café",
+      "name_en": "Chilaquiles, two eggs & coffee",
+      "price_cents": 24000,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-026",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "combos",
+      "name": "Pan tostado, fruta, yogurt, granola y café",
+      "name_en": "Toast, fruit, yogurt, granola & coffee",
+      "price_cents": 24200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-027",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "combos",
+      "name": "Waffles medianos, dos huevos, tocino y café",
+      "name_en": "Waffles, two eggs, bacon & coffee",
+      "price_cents": 32200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-028",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "combos",
+      "name": "Mega desayuno con café",
+      "name_en": "Mega breakfast with coffee",
+      "price_cents": 35200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-029",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "dulce",
+      "name": "Hot cakes / waffles / pan francés",
+      "name_en": "Pancakes / waffles / French toast",
+      "price_cents": 28200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [
+        {
+          "id": "dish",
+          "name": "Elige tu platillo",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "pancakes",
+              "name": "Hot cakes",
+              "price_cents": 0
+            },
+            {
+              "id": "waffles",
+              "name": "Waffles",
+              "price_cents": 0
+            },
+            {
+              "id": "french-toast",
+              "name": "Pan francés",
+              "price_cents": 0
+            }
+          ]
+        }
+      ],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-030",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "dulce",
+      "name": "Pan de plátano",
+      "name_en": "Banana bread",
+      "price_cents": 9200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-031",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "dulce",
+      "name": "Pan tostado con mermelada",
+      "name_en": "Toast & jam",
+      "price_cents": 9700,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-032",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Bowl mango y chía",
+      "name_en": "Mango & chia bowl",
+      "price_cents": 23400,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-033",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Bowl frutos rojos y plátano",
+      "name_en": "Berries & banana bowl",
+      "price_cents": 23900,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-034",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Plato de fruta",
+      "name_en": "Fruit plate",
+      "price_cents": 17200,
+      "packaging_cents": 2000,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 1,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-035",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Jugo de naranja",
+      "name_en": "Orange juice",
+      "price_cents": 8200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-036",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Jugo verde",
+      "name_en": "Green juice",
+      "price_cents": 10200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-037",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "fresco",
+      "name": "Limonada de maracuyá",
+      "name_en": "Passionfruit lemonade",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-038",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Avocado toast",
+      "name_en": "Avocado toast",
+      "price_cents": 18700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-039",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Burrito desayuno",
+      "name_en": "Breakfast burrito",
+      "price_cents": 27200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-040",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Burrito vegetariano",
+      "name_en": "Vegetarian burrito",
+      "price_cents": 27700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-041",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Sopes Acapulco",
+      "name_en": "Acapulco sopes",
+      "price_cents": 17700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-042",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Enfrijoladas",
+      "name_en": "Enfrijoladas",
+      "price_cents": 19700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-043",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Enmoladas",
+      "name_en": "Mole enchiladas",
+      "price_cents": 21500,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-044",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Enchiladas suizas",
+      "name_en": "Swiss enchiladas",
+      "price_cents": 24200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-045",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Chilaquiles",
+      "name_en": "Chilaquiles",
+      "price_cents": 17200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [
+        {
+          "id": "salsa",
+          "name": "Salsa",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "green",
+              "name": "Verde",
+              "price_cents": 0
+            },
+            {
+              "id": "red",
+              "name": "Roja",
+              "price_cents": 0
+            }
+          ]
+        }
+      ],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-046",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "favoritos",
+      "name": "Chilaquiles con castacán",
+      "name_en": "Chilaquiles with pork belly",
+      "price_cents": 29700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-047",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos a la mexicana con espinacas",
+      "name_en": "Mexican-style scrambled eggs with spinach",
+      "price_cents": 12700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-048",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos a la mexicana con chorizo",
+      "name_en": "Mexican-style scrambled eggs with chorizo",
+      "price_cents": 14700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-049",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Revueltos con jamón",
+      "name_en": "Scrambled eggs with ham",
+      "price_cents": 15200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-050",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Estrellados con tocino",
+      "name_en": "Fried eggs & bacon",
+      "price_cents": 18200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-051",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Estrellados con arrachera y papas",
+      "name_en": "Fried eggs, steak & potatoes",
+      "price_cents": 24200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-052",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Motuleños",
+      "name_en": "Motuleño eggs",
+      "price_cents": 17200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-053",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Divorciados con chilaquiles",
+      "name_en": "Divorced eggs & chilaquiles",
+      "price_cents": 18200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-054",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Rancheros en cazuela",
+      "name_en": "Ranchero eggs",
+      "price_cents": 18200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-055",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Rancheros con arrachera",
+      "name_en": "Ranchero eggs & steak",
+      "price_cents": 29700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-056",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Benedictinos",
+      "name_en": "Eggs Benedict",
+      "price_cents": 23700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-057",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Omelette de espinacas",
+      "name_en": "Spinach omelette",
+      "price_cents": 16200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-058",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "huevos",
+      "name": "Omelette vegetariano",
+      "name_en": "Vegetarian omelette",
+      "price_cents": 18700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-059",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de birria",
+      "name_en": "Birria tacos",
+      "price_cents": 19000,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-060",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de pollo",
+      "name_en": "Chicken tacos",
+      "price_cents": 20700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-061",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "tacos",
+      "name": "Tacos de arrachera",
+      "name_en": "Steak tacos",
+      "price_cents": 25700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-062",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "tacos",
+      "name": "Quesabirrias",
+      "name_en": "Quesabirrias",
+      "price_cents": 25000,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-063",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich de queso",
+      "name_en": "Cheese sandwich",
+      "price_cents": 16700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-064",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich vegetariano",
+      "name_en": "Vegetarian sandwich",
+      "price_cents": 22700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-065",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Sandwich Scuba",
+      "name_en": "Scuba sandwich",
+      "price_cents": 25700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-066",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Croissant de jamón",
+      "name_en": "Ham croissant",
+      "price_cents": 22700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-067",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Croissant de huevo con tocino",
+      "name_en": "Egg & bacon croissant",
+      "price_cents": 23700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-068",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Bagel New York",
+      "name_en": "New York bagel",
+      "price_cents": 25200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-069",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Smash burger",
+      "name_en": "Smash burger",
+      "price_cents": 24000,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-070",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "sandwiches",
+      "name": "Veggie burger",
+      "name_en": "Veggie burger",
+      "price_cents": 24800,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-071",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Hotcakes",
+      "name_en": "Pancakes",
+      "price_cents": 28200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-072",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Waffles",
+      "name_en": "Waffles",
+      "price_cents": 28200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-073",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Pan francés",
+      "name_en": "French toast",
+      "price_cents": 28200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-074",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Pan de plátano",
+      "name_en": "Banana bread",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-075",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Croissant",
+      "name_en": "Croissant",
+      "price_cents": 5200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-076",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Chocolatín",
+      "name_en": "Pain au chocolat",
+      "price_cents": 6000,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-077",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "dulce",
+      "name": "Tulum roll",
+      "name_en": "Tulum roll",
+      "price_cents": 7400,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-078",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "combos",
+      "name": "Combo de chilaquiles con café",
+      "name_en": "Chilaquiles & coffee combo",
+      "price_cents": 23200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-079",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "combos",
+      "name": "Combo de pan tostado con café",
+      "name_en": "Toast & coffee combo",
+      "price_cents": 24200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-080",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "combos",
+      "name": "Combo de waffles con café",
+      "name_en": "Waffles & coffee combo",
+      "price_cents": 32200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-081",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "combos",
+      "name": "Mega desayuno con café",
+      "name_en": "Mega breakfast with coffee",
+      "price_cents": 35200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-082",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "fresco",
+      "name": "Bowl mango y chía",
+      "name_en": "Mango & chia bowl",
+      "price_cents": 23200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-083",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "fresco",
+      "name": "Bowl frutos rojos y plátano",
+      "name_en": "Berries & banana bowl",
+      "price_cents": 23700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 1,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-084",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "fresco",
+      "name": "Jugo de naranja",
+      "name_en": "Orange juice",
+      "price_cents": 8200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-085",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "fresco",
+      "name": "Jugo verde",
+      "name_en": "Green juice",
+      "price_cents": 10200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-086",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "fresco",
+      "name": "Limonada de maracuyá",
+      "name_en": "Passionfruit lemonade",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "modifiers": [],
+      "description": "",
+      "description_en": "",
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-86",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Americano",
+      "name_en": "Americano",
+      "price_cents": 5200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-87",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Espresso",
+      "name_en": "Espresso",
+      "price_cents": 5200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-88",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Capuccino",
+      "name_en": "Cappuccino",
+      "price_cents": 8700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-89",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Latte",
+      "name_en": "Latte",
+      "price_cents": 8700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-90",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Flat white",
+      "name_en": "Flat white",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-91",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Dirty chai latte",
+      "name_en": "Dirty chai latte",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-92",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Matcha latte",
+      "name_en": "Matcha latte",
+      "price_cents": 8200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 1000
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "playa-cafe-93",
+      "branch_ids": [
+        "playa"
+      ],
+      "category_id": "cafe",
+      "name": "Chocolate",
+      "name_en": "Hot chocolate",
+      "price_cents": 6200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+      "source_page": 2,
+      "source_id": "menu-playa-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "tulum": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-94",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Americano",
+      "name_en": "Americano",
+      "price_cents": 5200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-95",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Espresso",
+      "name_en": "Espresso",
+      "price_cents": 5200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-96",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Capuccino",
+      "name_en": "Cappuccino",
+      "price_cents": 8700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-97",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Latte",
+      "name_en": "Latte",
+      "price_cents": 8700,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-98",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Flat white",
+      "name_en": "Flat white",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-99",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Dirty chai latte",
+      "name_en": "Dirty chai latte",
+      "price_cents": 9200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-100",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Matcha latte",
+      "name_en": "Matcha latte",
+      "price_cents": 8200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 1000
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    },
+    {
+      "id": "tulum-cafe-101",
+      "branch_ids": [
+        "tulum"
+      ],
+      "category_id": "cafe",
+      "name": "Chocolate",
+      "name_en": "Hot chocolate",
+      "price_cents": 6200,
+      "packaging_cents": 0,
+      "available": true,
+      "price_verified": false,
+      "stock": null,
+      "description": "Caliente o frío, a tu gusto.",
+      "description_en": "Hot or iced, your way.",
+      "modifiers": [
+        {
+          "id": "temperature",
+          "name": "Temperatura",
+          "required": true,
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "hot",
+              "name": "Caliente",
+              "price_cents": 0
+            },
+            {
+              "id": "iced",
+              "name": "Frío",
+              "price_cents": 500
+            }
+          ]
+        }
+      ],
+      "source_url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+      "source_page": 2,
+      "source_id": "menu-tulum-es",
+      "source_observed_at": "2026-12-14",
+      "branch_overrides": {
+        "playa": {
+          "available": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "playa-es.pdf",
+    "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/men%C3%BA%20esp%20QHP.2026-11-15.pdf",
+    "bytes": 915522,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "playa-en.pdf",
+    "url": "https://img1.wsimg.com/blobby/go/294322d8-b7d8-41bc-a6fb-5c899e18503b/menu%20ingl%20QHP.2026-11-15.pdf",
+    "bytes": 913573,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "tulum-en.pdf",
+    "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ENG%20-%202026-2.pdf",
+    "bytes": 2669474,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "tulum-es.pdf",
+    "url": "https://img1.wsimg.com/blobby/go/9d0ac697-d42d-4e41-bdf9-a2f5cc3d4a6e/MENU%20QH%20TULUM%20ESP%20-%202026%20flat%20(1).pdf",
+    "bytes": 2639269,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "playa-ambiente.jpg",
+    "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/que%20huevos.jpg/:/rs=w:1600,m",
+    "bytes": 384274,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "logo.jpg",
+    "url": "https://img1.wsimg.com/isteam/ip/294322d8-b7d8-41bc-a6fb-5c899e18503b/logo.que.huevos.jpg/:/rs=w:600,h:600,m",
+    "bytes": 21102,
+    "status": "downloaded",
+    "rights_status": "pending_review",
+    "observed_at": "2026-12-14"
+  },
+  {
+    "id": "social-13.jpg",
+    "url": "https://scontent.faep34-1.fna.fbcdn.net/v/t39.30808-6/743744301_1512540184224471_4849846680963369024_n.jpg?&c&ctp=s160x160&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=5TeyXrIA7PkQ7kNvwGGINeo&_nc_oc=AdrP0dh7KnlyIN6s4T4klzHXWTNyHlPmmqAkwkcqOfd8dSrd567IN8qmBWnYoYD0rvs&_nc_zt=23&_nc_ht=scontent.faep34-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQUoKi8ybzOF4NqMu01NSKdmt336QSe3IZ3Q206z6RvGKw&oe=6B258850",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  },
+  {
+    "id": "social-14.jpg",
+    "url": "https://scontent.faep34-1.fna.fbcdn.net/v/t39.30808-6/742489636_1512540177557805_8620578173009671773_n.jpg?&c&ctp=s160x160&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=uCbo-v2AcDkQ7kNvwHRaWJR&_nc_oc=AdoDn4QW8W8AV4QgD0wzBqfM_tQWHrrXi_i2yKpnhcJIBRdTBi8_DSRucUf9oOWV2ss&_nc_zt=23&_nc_ht=scontent.faep34-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQVz2JmBYgiXvPO-4zMlJuffwwNDE2UyXgCU6dZiquShkQ&oe=6B259AF2",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  },
+  {
+    "id": "social-15.jpg",
+    "url": "https://scontent.feze12-1.fna.fbcdn.net/v/t39.30808-6/743965940_1512540134224476_6431312470143147934_n.jpg?&c&ctp=s160x160&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=vsfiazEQzlAQ7kNvwF_0_wE&_nc_oc=Adruv9lCMXsbZzXPs-AMnywf0UasENgFMK3YUsspLof802zp_WwyxQEoPZa2_mb8UJc&_nc_zt=23&_nc_ht=scontent.feze12-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQWEYCt4Qhw-t-r6GUG7Za9aefojw7lmt3RqKTwl12kOSg&oe=6B25908B",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  },
+  {
+    "id": "social-16.jpg",
+    "url": "https://scontent.feze12-1.fna.fbcdn.net/v/t39.30808-6/746377744_1512540120891144_353196815708662372_n.jpg?&c&ctp=s160x160&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=bWQRxnvmlscQ7kNvwElPkHY&_nc_oc=AdqV2BfXRBs-z3J5kpj1xrlSDnmXpjqWXGrQGAMzBZevddUxGUuuyMtayecCIYPSVZ0&_nc_zt=23&_nc_ht=scontent.feze12-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQWsj7VFTrDjd_H6SOlGy4liHpEBXfZ1XyLvG4kWSUTyWg&oe=6B258149",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  },
+  {
+    "id": "social-17.jpg",
+    "url": "https://scontent.feze12-1.fna.fbcdn.net/v/t39.30808-6/742530914_1511681654310324_270912389302902064_n.jpg?&c&ctp=s160x160&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=kPdcmQax3SIQ7kNvwE1lS3y&_nc_oc=AdqdDU0L4JNQeD6FNg6AZtlajHOB36X39A-iGXKKtnbJ2yNnp1-zUsmWDdFDeqWZiBI&_nc_zt=23&_nc_ht=scontent.feze12-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQWzyi85it3ihOzMRcN7l9D7MEkN4fa7pYUHKrcsnt6fZA&oe=6B256EA5",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  },
+  {
+    "id": "social-18.jpg",
+    "url": "https://scontent.feze12-1.fna.fbcdn.net/v/t39.30808-6/742595077_1511681644310325_5501760023124587588_n.jpg?&c&ctp=s160x160&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=8a6525&_nc_ohc=te6uhoN0I7AQ7kNvwHptiMX&_nc_oc=AdqoMAwNYC_SPtgWvv8yWj-ncggAWaKX7f2LVEdRmcAa5xbVIyXgYddozuOyqcAfHeI&_nc_zt=23&_nc_ht=scontent.feze12-1.fna&_nc_gid=ipqNlAV8_xvgJZ9Vo9JiZw&_nc_ss=7b389&oh=00_AQXeCZlDPxO9oDK5y7RbJj9kg4JBxpD-NLYUDhnJ8FNAdA&oe=6B259D3B",
+    "status": "failed",
+    "error": "HTTP Error 400: Client side resizing not allowed"
+  }
+]

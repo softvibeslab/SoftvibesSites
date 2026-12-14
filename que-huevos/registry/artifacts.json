@@ -1,0 +1,303 @@
+{
+  "schema_version": "qh-artifacts-1",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "family_id": "F01",
+      "family": "Base de conocimiento",
+      "status": "documentado",
+      "path": "research/knowledge.json",
+      "business_value": "Reduce respuestas inconsistentes",
+      "limit": "Hechos públicos, aprobación operativa pendiente",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F02",
+      "family": "Investigación y extracción",
+      "status": "documentado",
+      "path": "research/sources.json",
+      "business_value": "Conserva contexto y cobertura",
+      "limit": "13 fuentes, no corpus social completo",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F03",
+      "family": "Presencia digital",
+      "status": "documentado",
+      "path": "docs/01-diagnostico.md",
+      "business_value": "Prioriza fricciones de conversión",
+      "limit": "Sin ventas/Insights privados",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F04",
+      "family": "Marca y diseño",
+      "status": "implementado-demo",
+      "path": "docs/02-diseno.md",
+      "business_value": "Diferencia agencia y negocio",
+      "limit": "Revisión visual parcial; alcance y pendientes en docs/qa.md",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F05",
+      "family": "Plan y aceptación",
+      "status": "documentado",
+      "path": "docs/03-plan.md",
+      "business_value": "Aclara alcance y responsabilidades",
+      "limit": "Estimaciones, no cotización",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F06",
+      "family": "Landing y sucursales",
+      "status": "implementado-demo",
+      "path": "app/public/index.html",
+      "business_value": "Convierte visita en siguiente acción",
+      "limit": "Local, no publicado",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F07",
+      "family": "Menú QR",
+      "status": "implementado-demo",
+      "path": "app/config/seed.json",
+      "business_value": "Carta vigente y navegable",
+      "limit": "102 productos curados; PDF completo enlazado",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F08",
+      "family": "Carrito y pedidos",
+      "status": "implementado-demo",
+      "path": "app/backend/service.py",
+      "business_value": "Conserva contexto y registra operación",
+      "limit": "Recogida demo; no mesas/POS",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F09",
+      "family": "WhatsApp",
+      "status": "enlaces-oficiales",
+      "path": "docs/01-diagnostico.md",
+      "business_value": "Facilita consulta contextual",
+      "limit": "No mensajes ni inventario WhatsApp extraído",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F10",
+      "family": "Checkout y pagos",
+      "status": "simulacion-y-adaptador",
+      "path": "app/backend/payments.py",
+      "business_value": "Cobro y conciliación trazables",
+      "limit": "No claves ni cobros externos",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F11",
+      "family": "Delivery",
+      "status": "desactivado-especificado",
+      "path": "docs/specs/SPEC-004-pedidos-pagos.md",
+      "business_value": "Ordena cobertura y capacidad",
+      "limit": "Sin CP/tarifas verificadas; usar canales oficiales",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F12",
+      "family": "CMS editorial",
+      "status": "implementado-demo",
+      "path": "app/public/assets/team.js",
+      "business_value": "Autonomía sin editar código",
+      "limit": "Publicación solo en esta instalación",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F13",
+      "family": "Media Hub",
+      "status": "archivo-parcial",
+      "path": "media-hub/data/manifest.json",
+      "business_value": "Reutiliza activos con procedencia",
+      "limit": "2 imágenes y 4 PDF, no archivo completo de redes",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F14",
+      "family": "Administración",
+      "status": "implementado-demo",
+      "path": "app/public/assets/team.js",
+      "business_value": "Visibilidad y control",
+      "limit": "Datos del piloto, sin ventas históricas",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F15",
+      "family": "Operación y equipo",
+      "status": "implementado-demo",
+      "path": "docs/06-manual.md",
+      "business_value": "Coordina servicio y responsables",
+      "limit": "UI de pickup; reparto/asignación avanzada por API",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F16",
+      "family": "Club y fidelización",
+      "status": "propuesta-funcional-demo",
+      "path": "app/backend/service.py",
+      "business_value": "Incentiva retorno medible",
+      "limit": "Beneficios sin aprobación comercial; canje por API",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F17",
+      "family": "NPS y CSAT",
+      "status": "implementado-demo",
+      "path": "app/backend/service.py",
+      "business_value": "Detecta fricción posterior al servicio",
+      "limit": "Solo pedidos demo completados",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F18",
+      "family": "Experiencia interactiva",
+      "status": "simulador-hipotesis",
+      "path": "app/public/entrega/simulador.html",
+      "business_value": "Ayuda a elegir oferta",
+      "limit": "No pronóstico ni ROI",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F19",
+      "family": "Content Hub",
+      "status": "borradores-editables",
+      "path": "factory/content.csv",
+      "business_value": "Sostiene ejecución editorial",
+      "limit": "16piezas, sin programación externa",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F20",
+      "family": "Asistente editorial",
+      "status": "constructor-local-reglas",
+      "path": "app/public/entrega/brief-builder.html",
+      "business_value": "Reduce trabajo con control humano",
+      "limit": "No LLM ni publicación social",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F21",
+      "family": "Propuesta comercial",
+      "status": "alcance-sin-precio",
+      "path": "docs/07-propuesta-alcance.md",
+      "business_value": "Hace revisable la oferta",
+      "limit": "Precio y soporte por cotizar",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F22",
+      "family": "Antes/después y simulador",
+      "status": "documentado",
+      "path": "docs/08-antes-despues.md",
+      "business_value": "Explica cambio e hipótesis",
+      "limit": "Comparación de fuentes públicas, no auditoría interna",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F23",
+      "family": "Encuesta de mejora",
+      "status": "cuestionario-editable",
+      "path": "entregables/cuestionario-validacion.md",
+      "business_value": "Recoge necesidades de dueños y usuarios",
+      "limit": "Respuestas pendientes del negocio",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F24",
+      "family": "Manual y capacitación",
+      "status": "manual-y-presentacion",
+      "path": "docs/06-manual.md",
+      "business_value": "Facilita adopción por rol",
+      "limit": "Capacitación documental, no sesión con terceros",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F25",
+      "family": "QR y piezas",
+      "status": "QR-locales",
+      "path": "app/public/assets/qr/destinos.json",
+      "business_value": "Conecta mesa y canales",
+      "limit": "No imprimir QR localhost para uso público",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F26",
+      "family": "Hero y multimedia",
+      "status": "vista-previa-derechos-pendientes",
+      "path": "app/public/assets/img/playa-ambiente.jpg",
+      "business_value": "Comunica experiencia de marca",
+      "limit": "Permiso comercial de medios pendiente",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F27",
+      "family": "Corpus de conocimiento",
+      "status": "corpus-sin-agente",
+      "path": "entregables/asistente-marca.md",
+      "business_value": "Permite consulta y agentes contextualizados",
+      "limit": "No chatbot conectado",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F28",
+      "family": "Ecosistema portable",
+      "status": "paquete-verificado",
+      "path": "scripts/package.py",
+      "business_value": "Repite el proceso fuera del autor",
+      "limit": "Sin BD, secretos ni dependencias externas",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F29",
+      "family": "Licencia y plan comercial",
+      "status": "propuesto",
+      "path": "docs/specs/SPEC-010-white-label-evolucion.md",
+      "business_value": "Define uso, módulos y servicio",
+      "limit": "Agency/SaaS y condiciones legales pendientes",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F30",
+      "family": "Infraestructura y respaldo",
+      "status": "herramienta-local",
+      "path": "scripts/backup.py",
+      "business_value": "Continuidad y recuperación",
+      "limit": "Hosting, monitoreo y retención no activados",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F31",
+      "family": "QA y aceptación",
+      "status": "tests-y-revision-limitada",
+      "path": "docs/qa.md",
+      "business_value": "Reduce fallos y disputa de alcance",
+      "limit": "No carga/pentest ni remoto comercial",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F32",
+      "family": "Mantenimiento de activos",
+      "status": "procedimiento-documentado",
+      "path": "docs/06-manual.md",
+      "business_value": "Actualiza sin perder trabajo",
+      "limit": "Sin automatización/cron externo",
+      "approval": "local-review-only"
+    },
+    {
+      "family_id": "F33",
+      "family": "Variantes y antecedentes",
+      "status": "procedencia-tecnica",
+      "path": "docs/procedencia-codigo.json",
+      "business_value": "Evita editar o desplegar la copia incorrecta",
+      "limit": "Inventario técnico privado; fuentes intactas",
+      "approval": "local-review-only"
+    }
+  ]
+}
