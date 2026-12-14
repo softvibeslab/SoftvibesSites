@@ -1,0 +1,83 @@
+{
+  "schema_version": "brand-1",
+  "name": "Qué Huevos",
+  "wordmark": "QUE HUEVOS",
+  "slug": "que-huevos",
+  "tagline": "Las mañanas saben mejor aquí",
+  "tagline_en": "Good mornings start here.",
+  "description": "Qué Huevos: desayunos, lunch y café en Playa del Carmen y Tulum. Piloto local de menú por sede y licencias de uso de marca.",
+  "kicker": "BREAKFAST · LUNCH · CAFÉ",
+  "region": "Riviera Maya",
+  "logo": "/assets/egg.svg",
+  "theme_color": "#ffb331",
+  "colors": {
+    "cream": "#f7f3e8",
+    "ink": "#242720",
+    "sun": "#ffb331",
+    "orange": "#d95a26",
+    "green": "#dce4c8"
+  },
+  "contact": {
+    "email": "",
+    "website": "https://quehuevos.com.mx/",
+    "order_greeting": "Hola {name}, mi pedido es {number}."
+  },
+  "social": [
+    {"id": "instagram", "url": "https://www.instagram.com/quehuevos_/", "label": "Instagram"},
+    {"id": "tiktok", "url": "https://www.tiktok.com/@quehuevos_", "label": "TikTok"},
+    {"id": "facebook", "url": "https://www.facebook.com/quehuevos5th/", "label": "Facebook"}
+  ],
+  "channels": [
+    {
+      "url": "https://quehuevos.com.mx/",
+      "label_es": "Web Playa",
+      "label_en": "Web Playa",
+      "note_es": "Enlace externo proporcionado o relacionado desde la marca.",
+      "note_en": "External link supplied or linked by the brand."
+    },
+    {
+      "url": "https://quehuevostulum.com.mx/",
+      "label_es": "Web Tulum",
+      "label_en": "Web Tulum",
+      "note_es": "Enlace externo proporcionado o relacionado desde la marca.",
+      "note_en": "External link supplied or linked by the brand."
+    },
+    {
+      "url": "https://www.whatsapp.com/catalog/5219841696983/?app_absent=0&utm_source=ig",
+      "label_es": "Catálogo WhatsApp",
+      "label_en": "WhatsApp catalog",
+      "note_es": "Enlace externo proporcionado o relacionado desde la marca.",
+      "note_en": "External link supplied or linked by the brand."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1b_4ngqj4c0",
+      "label_es": "Sistemático · Rico Sabroso y Delicioso",
+      "label_en": "Sistemático · Rico Sabroso y Delicioso",
+      "note_es": "Videoclip de 2022; Qué Huevos aparece como patrocinador en su descripción.",
+      "note_en": "2022 music video; Qué Huevos is credited as sponsor in its description."
+    }
+  ],
+  "order_links": {
+    "playa": [
+      {"url": "https://wa.me/529841696983", "label_es": "WhatsApp", "label_en": "WhatsApp", "event": "official_order_click", "channel": "whatsapp"},
+      {"url": "https://rappi.app.link/Que_Huevos", "label_es": "Rappi", "label_en": "Rappi", "event": "official_order_click", "channel": "rappi"}
+    ],
+    "tulum": [
+      {"url": "https://quehuevostulum.com.mx/", "label_es": "Sitio oficial Tulum", "label_en": "Official Tulum site", "event": "official_order_click", "channel": "local"}
+    ]
+  },
+  "ticker": ["HUEVOS A TU MANERA", "COFFEE TIME", "CARIBBEAN MORNINGS", "GOOD VIBES"],
+  "hero_alt_es": "Fachada de Qué Huevos en Playa del Carmen, bajo palapa y árboles",
+  "hero_alt_en": "Qué Huevos storefront under a palapa and trees in Playa del Carmen",
+  "hero_caption_kicker": "QUINTA AVENIDA · CALLE 48",
+  "hero_caption_title": "PLAYA DEL CARMEN ↗",
+  "footer_places": "Playa del Carmen · Tulum",
+  "footer_line": "Breakfast, lunch & good mornings.",
+  "database_file": "que-huevos.sqlite3",
+  "orders_export": "que-huevos-orders.csv",
+  "demo_email_domain": "demo.quehuevos.local",
+  "credentials_heading": "QUÉ HUEVOS · SOLO DEMOSTRACIÓN",
+  "currency": "MXN",
+  "locale": "es-MX",
+  "timezone": "America/Cancun"
+}

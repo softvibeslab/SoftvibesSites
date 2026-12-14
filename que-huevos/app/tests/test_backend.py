@@ -106,6 +106,12 @@ class BackendTests(unittest.TestCase):
         result=self.admin.call('POST','/admin/orders/'+order['id']+'/refund',{'amount_cents':amount,'reason':'Test refund','idempotency_key':key})
         self.assertEqual(result.status,200,result.body)
         return result.body
+    def authorize(self, action, destination, client=None):
+        client = client or self.admin
+        response = client.call('POST', '/admin/authorizations', {
+            'action': action, 'destination': destination, 'granted_by': 'owner-de-prueba', 'note': 'prueba'})
+        self.assertEqual(response.status, 201, response.body)
+        return response.body['id']
 
     def test_price_tampering_and_modifiers(self):
         invalid=self.client.call('POST','/quotes',{'branch_id':'playa','modality':'pickup','items':[{'product_id':'waffle','quantity':1,'price_cents':1}]})
@@ -183,7 +189,7 @@ class BackendTests(unittest.TestCase):
         version=saved.body['draft']['version']
         self.assertEqual(self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':version}).status,409)
         review=self.admin.call('POST','/cms/submit',{'scope':'global','lang':'es','expected_version':version})
-        published=self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version']})
+        published=self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version'],'authorization_id':self.authorize('publish','cms:global:es')})
         self.assertEqual(published.status,200,published.body)
         self.assertEqual(self.client.call('GET','/bootstrap').body['content']['hero_title'],'New')
         restored=self.admin.call('POST','/cms/restore',{'scope':'global','lang':'es','version_id':original,'expected_version':published.body['draft']['version']})
@@ -330,7 +336,7 @@ class BackendTests(unittest.TestCase):
         self.assertEqual(approved.status,200)
         draft=self.admin.call('PUT','/cms/content',{'scope':'global','lang':'es','expected_version':1,'data':{'hero_title':'Photo','hero_image':media['url']}})
         review=self.admin.call('POST','/cms/submit',{'scope':'global','lang':'es','expected_version':draft.body['draft']['version']})
-        self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version']})
+        self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version'],'authorization_id':self.authorize('publish','cms:global:es')})
         self.assertTrue(self.app.media_file(media['id'],'')[0].is_file())
 
     def test_last_owner_production_fail_closed_and_empty_metrics(self):

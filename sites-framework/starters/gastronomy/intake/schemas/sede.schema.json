@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sede del intake",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "timezone", "status", "verified", "ordering_enabled"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]{1,60}$"},
+    "name": {"type": "string", "minLength": 1, "maxLength": 160},
+    "city": {"type": "string", "maxLength": 120},
+    "address": {"type": "string", "maxLength": 300},
+    "timezone": {"type": "string", "minLength": 1, "maxLength": 80},
+    "hours": {"type": "object"},
+    "whatsapp": {"type": ["string", "null"]},
+    "phone": {"type": ["string", "null"]},
+    "operator_id": {"type": "string", "maxLength": 100},
+    "tax_rate_bps": {"type": "integer", "minimum": 0, "maximum": 10000},
+    "tax_verified": {"type": "boolean"},
+    "packaging_flat_cents": {"type": "integer", "minimum": 0, "maximum": 100000},
+    "packaging_verified": {"type": "boolean"},
+    "capacity_per_slot": {"type": "integer", "minimum": 1, "maximum": 1000},
+    "capacity_is_assumption": {"type": "boolean"},
+    "maps_url": {"type": "string", "maxLength": 500},
+    "website": {"type": "string", "maxLength": 300},
+    "source_id": {"type": "string", "maxLength": 80},
+    "status": {"enum": ["unverified", "active", "temporarily_closed"]},
+    "verified": {"const": false},
+    "ordering_enabled": {"type": "boolean"},
+    "paused": {"type": "boolean"},
+    "delivery_zones": {"type": "array"}
+  }
+}

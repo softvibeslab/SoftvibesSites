@@ -26,6 +26,36 @@ ROLES = STAFF | {'customer'}
 COMPLETE = {'delivered', 'collected'}
 TERMINAL = COMPLETE | {'cancelled', 'expired'}
 WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
+SENSITIVE_ACTIONS = {'publish', 'import_production', 'price_change', 'send_message', 'point_domain'}
+DEFAULT_BRAND = {
+    'name': 'Restaurante', 'wordmark': 'RESTAURANTE', 'slug': 'restaurante', 'tagline': '', 'tagline_en': '',
+    'description': '', 'kicker': '', 'region': '', 'logo': '/assets/egg.svg', 'theme_color': '#242720',
+    'colors': {}, 'contact': {'order_greeting': 'Hola {name}, mi pedido es {number}.'}, 'social': [], 'channels': [],
+    'order_links': {}, 'ticker': [], 'footer_places': '', 'footer_line': '',
+    'database_file': 'restaurant.sqlite3', 'orders_export': 'orders.csv', 'demo_email_domain': 'demo.local',
+    'credentials_heading': 'SOLO DEMOSTRACIÓN', 'currency': 'MXN', 'locale': 'es-MX',
+    'license_capture_approved': False,
+}
+
+def merge_brand(app_dir, seed):
+    """La marca visible sale de brand.json y del seed. El código no fija el nombre del cliente."""
+    file_brand = {}
+    path = Path(app_dir) / 'config' / 'brand.json'
+    if path.is_file():
+        file_brand = json.loads(path.read_text(encoding='utf-8'))
+        if not isinstance(file_brand, dict):
+            raise ValueError('brand.json debe ser un objeto.')
+    seed_brand = seed.get('brand') if isinstance(seed.get('brand'), dict) else {}
+    merged = {**DEFAULT_BRAND, **file_brand, **seed_brand}
+    for key in ('colors', 'contact'):
+        merged[key] = {**(DEFAULT_BRAND.get(key) or {}), **(file_brand.get(key) or {}), **(seed_brand.get(key) or {})}
+    if not merged.get('wordmark'):
+        merged['wordmark'] = str(merged.get('name') or 'RESTAURANTE').upper()
+    filename = merged.get('database_file') or 'restaurant.sqlite3'
+    if not isinstance(filename, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,79}', filename):
+        raise ValueError('database_file de la marca es inválido.')
+    merged['database_file'] = filename
+    return merged
 
 def normalize_base_url(value, demo):
     """Use a configured public origin; never infer it from proxy/client headers."""
@@ -67,18 +97,18 @@ class Application:
         if not demo:
             if len(self.env.get('QH_SECRET', '')) < 32:
                 raise ValueError('Production requiere QH_SECRET de al menos 32 caracteres.')
-        self.stripe = Stripe(self.base_url, self.env)
-        if demo and self.stripe.key.startswith('sk_live_'):
-            raise ValueError('Demo nunca admite claves Stripe live.')
-        self.storage = Database(data_dir)
         self.seed_path = Path(seed_path or self.app_dir / 'config' / 'seed.json')
         seed_config = json.loads(self.seed_path.read_text())
+        self.brand = merge_brand(self.app_dir, seed_config)
         ids = [b.get('id') for b in seed_config.get('branches', [])]
         if not ids or any(not isinstance(b, str) or not re.fullmatch(r'[a-z0-9-]{1,60}', b) for b in ids) or len(ids) != len(set(ids)):
             raise ValueError('Se requieren IDs de sucursales únicos y válidos.')
         self.branch_ids = set(ids)
         self.default_branch = ids[0]
-        self.brand = seed_config.get('brand', {'name': 'Qué Huevos'})
+        self.stripe = Stripe(self.base_url, self.env)
+        if demo and self.stripe.key.startswith('sk_live_'):
+            raise ValueError('Demo nunca admite claves Stripe live.')
+        self.storage = Database(data_dir, self.brand['database_file'])
         with self.storage.transaction() as db:
             mode = db.execute("SELECT value FROM meta WHERE key='mode'").fetchone()
             if mode and mode['value'] != self.mode:
@@ -135,7 +165,7 @@ class Application:
         if self.demo:
             for role in ('owner', 'manager', 'editor', 'kitchen', 'driver', 'customer'):
                 password = secrets.token_urlsafe(15)
-                mail = role + '@demo.quehuevos.local'
+                mail = role + '@' + (self.brand.get('demo_email_domain') or 'demo.local')
                 branches = [] if role in ('owner', 'customer') else [self.default_branch]
                 db.execute('INSERT INTO users VALUES(?,?,?,?,?,?,1,0,?)',
                     (uid('usr_'), mail, 'Demo ' + role, password_hash(password), role, dumps(branches), now()))
@@ -143,7 +173,7 @@ class Application:
             destination = self.storage.directory / 'ACCESOS-LOCALES.txt'
             fd = os.open(destination, os.O_CREAT | os.O_WRONLY | os.O_EXCL, 0o600)
             with os.fdopen(fd, 'w') as handle:
-                handle.write('QUÉ HUEVOS · SOLO DEMOSTRACIÓN\nNo publicar ni compartir este archivo.\n\n' + '\n'.join(credentials) + '\n')
+                handle.write(str(self.brand.get('credentials_heading') or 'SOLO DEMOSTRACIÓN') + '\nNo publicar ni compartir este archivo.\n\n' + '\n'.join(credentials) + '\n')
         else:
             mail = email(self.env.get('QH_ADMIN_EMAIL', ''))
             password = self.env.get('QH_ADMIN_PASSWORD', '')
@@ -573,6 +603,8 @@ class Application:
             if row['archived'] and not admin:
                 continue
             product = loads(row['data'])
+            if not admin and product.get('publication_status') == 'draft':
+                continue
             if not admin and product.get('branch_ids') and branch_id not in product['branch_ids']:
                 continue
             product.pop('branch_overrides', None)
@@ -842,7 +874,12 @@ class Application:
                 + f"Sucursal: {branch['name']}\nFolio: {order['number']}\nTotal: MXN ${order['total_cents']/100:.2f}\n"
                 + 'Seguimiento de prueba: ' + self.base_url + tracking_url)
         elif branch.get('whatsapp'):
-            message = f"Hola Qué Huevos, mi pedido es {order['number']}. Total MXN ${order['total_cents']/100:.2f}. " + self.base_url + tracking_url
+            template = (self.brand.get('contact') or {}).get('order_greeting') or 'Hola {name}, mi pedido es {number}.'
+            try:
+                greeting = template.format(name=self.brand.get('name') or 'el negocio', number=order['number'])
+            except (KeyError, IndexError, ValueError):
+                greeting = f"Hola {self.brand.get('name') or 'el negocio'}, mi pedido es {order['number']}."
+            message = greeting + f" Total MXN ${order['total_cents']/100:.2f}. " + self.base_url + tracking_url
             if self.demo:
                 message = 'DEMOSTRACIÓN · PEDIDO DE PRUEBA. NO PREPARAR NI COBRAR. ' + message
             whatsapp = 'https://wa.me/' + branch['whatsapp'].lstrip('+') + '?' + urlencode({'text': message})
@@ -886,7 +923,7 @@ class Application:
             fail(409, 'operator_unverified', 'La entidad receptora de esta sucursal no coincide con la cuenta de pago autorizada.')
         if order['payment_url']:
             return {'url': order['payment_url'], 'provider': 'stripe', 'mode': self.stripe.mode}
-        checkout = self.stripe.checkout(order)
+            checkout = self.stripe.checkout(order, self.brand.get('name') or 'Pedido')
         if not checkout.get('id') or not str(checkout.get('url', '')).startswith('https://checkout.stripe.com/'):
             fail(502, 'provider_response', 'Respuesta inválida de la pasarela.')
         ctx.db.execute('UPDATE orders SET stripe_checkout_id=?,payment_url=?,updated_at=? WHERE id=?', (checkout['id'], checkout['url'], now(), order['id']))
@@ -1089,6 +1126,16 @@ class Application:
         if path == '/admin/branches' and method == 'GET':
             branches = self.permitted_branches(ctx, roles=STAFF)
             return {'items': [self.branch(ctx.db, branch) for branch in branches]}
+        if path == '/admin/branches' and method == 'POST':
+            return self.create_branch(ctx, body)
+        if path == '/admin/categories' and method == 'POST':
+            return self.create_category(ctx, body)
+        if path == '/admin/catalog/import' and method == 'POST':
+            return self.import_catalog(ctx, body)
+        if path == '/admin/authorizations' and method == 'GET':
+            return self.list_authorizations(ctx)
+        if path == '/admin/authorizations' and method == 'POST':
+            return self.grant_authorization(ctx, body)
         if path == '/admin/drivers' and method == 'GET':
             branches = self.permitted_branches(ctx, q.get('branch_id'))
             return {'items': [{'id': r['id'], 'name': r['name'], 'branch_ids': loads(r['branch_ids'])} for r in ctx.db.execute("SELECT * FROM users WHERE role='driver' AND active=1") if set(loads(r['branch_ids'])) & set(branches)]}
@@ -1340,6 +1387,7 @@ class Application:
         if set(body) - allowed:
             fail(400, 'offer_fields', 'Campos de oferta inválidos.')
         data = dict(row)
+        previous_price, previous_verified = row['price_cents'], row['price_verified']
         if 'price_cents' in body:
             data['price_cents'] = integer(body['price_cents'], 'price_cents', 1, 1000000)
         if 'available' in body:
@@ -1354,6 +1402,8 @@ class Application:
         ctx.db.execute('UPDATE offers SET price_cents=?,available=?,stock=?,price_verified=?,version=version+1 WHERE branch_id=? AND product_id=?',
             (data['price_cents'], data['available'], data['stock'], data['price_verified'], branch_id, product_id))
         self.audit(ctx, 'offer.update', product_id, branch_id, {'changes': body, 'previous_version': row['version']})
+        if data['price_cents'] != previous_price or data['price_verified'] != previous_verified:
+            self.record_sensitive(ctx, 'price_change', 'offer:' + branch_id + ':' + product_id, 'Cambio de precio o de vigencia')
         return {'offer': dict(ctx.db.execute('SELECT * FROM offers WHERE branch_id=? AND product_id=?', (branch_id, product_id)).fetchone())}
 
     def edit_branch(self, ctx, branch_id, body):
@@ -1401,7 +1451,7 @@ class Application:
 
     def edit_product(self, ctx, product_id, body, method):
         self.require(ctx, {'owner'})
-        allowed = {'id', 'category_id', 'name', 'name_en', 'description', 'description_en', 'image', 'modifiers', 'tags', 'source_url', 'archived', 'packaging_cents', 'price_cents'}
+        allowed = {'id', 'category_id', 'name', 'name_en', 'description', 'description_en', 'image', 'modifiers', 'tags', 'source_url', 'archived', 'packaging_cents', 'price_cents', 'branch_ids', 'sku', 'slug'}
         if set(body) - allowed:
             fail(400, 'product_fields', 'Campos de producto inválidos.')
         if method == 'POST' and product_id:
@@ -1413,6 +1463,13 @@ class Application:
         product['id'] = product_id or text(body.get('id') or uid('prod_'), 'id', 100, True)
         if not re.fullmatch(r'[A-Za-z0-9_-]+', product['id']):
             fail(400, 'product_id', 'Identificador inválido.')
+        if 'branch_ids' in body:
+            branch_ids = body['branch_ids']
+            known = {row['id'] for row in ctx.db.execute('SELECT id FROM branches')}
+            if (not isinstance(branch_ids, list) or not branch_ids or len(set(branch_ids)) != len(branch_ids)
+                    or any(not isinstance(item, str) or item not in known for item in branch_ids)):
+                fail(400, 'branch_ids', 'Sucursales inválidas.')
+            product['branch_ids'] = branch_ids
         self.validate_product(product, ctx.db)
         for key in ('name_en', 'description', 'description_en'):
             if key in product:
@@ -1422,12 +1479,241 @@ class Application:
         archived = int(boolean(body.get('archived', bool(old['archived']) if old else False), 'archived'))
         if old:
             ctx.db.execute('UPDATE products SET data=?,archived=?,version=version+1 WHERE id=?', (dumps(product), archived, product['id']))
+            for branch_id in product.get('branch_ids') or []:
+                if not ctx.db.execute('SELECT 1 FROM offers WHERE branch_id=? AND product_id=?', (branch_id, product['id'])).fetchone():
+                    ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)', (branch_id, product['id'], product.get('price_cents', 0)))
         else:
             ctx.db.execute('INSERT INTO products(id,data,archived) VALUES(?,?,?)', (product['id'], dumps(product), archived))
-            for branch in ctx.db.execute('SELECT id FROM branches'):
-                ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)', (branch['id'], product['id'], product.get('price_cents', 0)))
+            targets = product.get('branch_ids') or [row['id'] for row in ctx.db.execute('SELECT id FROM branches')]
+            for branch_id in targets:
+                ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)', (branch_id, product['id'], product.get('price_cents', 0)))
         self.audit(ctx, 'product.update' if old else 'product.create', product['id'], details={'archived': bool(archived)})
         return {'product': product | {'archived': bool(archived)}}
+
+    def require_authorization(self, ctx, action, destination, authorization_id):
+        if action not in SENSITIVE_ACTIONS:
+            fail(400, 'authorization_action', 'Acción sensible no reconocida.')
+        if not isinstance(authorization_id, str) or not authorization_id:
+            fail(403, 'authorization_required', 'Esta acción requiere una autorización registrada para este destino.')
+        row = ctx.db.execute('SELECT * FROM authorizations WHERE id=?', (authorization_id,)).fetchone()
+        if not row or row['action'] != action or row['destination'] != destination:
+            fail(403, 'authorization_required', 'La autorización no corresponde a esta acción y destino.')
+        if ctx.db.execute('SELECT 1 FROM authorization_uses WHERE authorization_id=?', (authorization_id,)).fetchone():
+            fail(409, 'authorization_used', 'Esa autorización ya se usó.')
+        return row
+
+    def record_authorization_use(self, ctx, row, result):
+        ctx.db.execute('INSERT INTO authorization_uses(authorization_id,action,destination,actor_id,result,created_at) VALUES(?,?,?,?,?,?)',
+            (row['id'], row['action'], row['destination'], ctx.user['id'] if ctx.user else None, result, now()))
+
+    def record_sensitive(self, ctx, action, destination, note):
+        """Deja constancia append-only de una acción que ya ejecutó una persona autenticada."""
+        granted_by = text(ctx.user['name'] if ctx.user else 'sistema', 'granted_by', 120, True)
+        auth_id = uid('auth_')
+        ctx.db.execute('INSERT INTO authorizations(id,action,destination,granted_by,actor_id,note,created_at) VALUES(?,?,?,?,?,?,?)',
+            (auth_id, action, destination, granted_by, ctx.user['id'] if ctx.user else None, note, now()))
+        row = ctx.db.execute('SELECT * FROM authorizations WHERE id=?', (auth_id,)).fetchone()
+        self.record_authorization_use(ctx, row, 'recorded')
+        return auth_id
+
+    def grant_authorization(self, ctx, body):
+        self.require(ctx, {'owner'})
+        allowed = {'action', 'destination', 'granted_by', 'note'}
+        if set(body) - allowed:
+            fail(400, 'authorization_fields', 'Campos de autorización inválidos.')
+        action = body.get('action')
+        if action not in SENSITIVE_ACTIONS:
+            fail(400, 'authorization_action', 'Acción sensible no reconocida.')
+        destination = text(body.get('destination', ''), 'destination', 200, True)
+        granted_by = text(body.get('granted_by', ''), 'granted_by', 120, True)
+        note = text(body.get('note', ''), 'note', 500)
+        auth_id = uid('auth_')
+        ctx.db.execute('INSERT INTO authorizations(id,action,destination,granted_by,actor_id,note,created_at) VALUES(?,?,?,?,?,?,?)',
+            (auth_id, action, destination, granted_by, ctx.user['id'], note, now()))
+        row = ctx.db.execute('SELECT * FROM authorizations WHERE id=?', (auth_id,)).fetchone()
+        self.audit(ctx, 'authorization.grant', auth_id, details={'action': action, 'destination': destination, 'granted_by': granted_by})
+        return Response({'id': row['id'], 'action': row['action'], 'destination': row['destination'], 'granted_by': row['granted_by'], 'created_at': row['created_at']}, 201)
+
+    def list_authorizations(self, ctx):
+        self.require(ctx, {'owner'})
+        grants = [dict(row) for row in ctx.db.execute('SELECT id,action,destination,granted_by,actor_id,note,created_at FROM authorizations ORDER BY created_at,id')]
+        uses = [dict(row) for row in ctx.db.execute('SELECT id,authorization_id,action,destination,actor_id,result,created_at FROM authorization_uses ORDER BY id')]
+        return {'grants': grants, 'uses': uses}
+
+    def create_branch(self, ctx, body):
+        self.require(ctx, {'owner'})
+        allowed = {'id', 'name', 'city', 'address', 'timezone', 'status', 'hours', 'whatsapp', 'phone', 'delivery_zones',
+                   'operator_id', 'tax_rate_bps', 'packaging_flat_cents', 'capacity_per_slot', 'capacity_is_assumption',
+                   'maps_url', 'website', 'source_id', 'ordering_enabled'}
+        if set(body) - allowed:
+            fail(400, 'branch_fields', 'Campos de sucursal inválidos.')
+        branch_id = text(body.get('id', ''), 'id', 60, True)
+        if not re.fullmatch(r'[a-z0-9-]{1,60}', branch_id):
+            fail(400, 'branch_id', 'Identificador de sucursal inválido.')
+        if ctx.db.execute('SELECT 1 FROM branches WHERE id=?', (branch_id,)).fetchone():
+            fail(409, 'branch_exists', 'La sucursal ya existe.')
+        branch = {
+            'id': branch_id,
+            'name': text(body.get('name', ''), 'name', 160, True),
+            'city': text(body.get('city', ''), 'city', 120),
+            'address': text(body.get('address', ''), 'address', 300),
+            'timezone': body.get('timezone') or self.brand.get('timezone') or 'America/Cancun',
+            'status': body.get('status', 'unverified'),
+            'verified': False,
+            'ordering_enabled': boolean(body.get('ordering_enabled', False), 'ordering_enabled'),
+            'paused': False,
+            'hours': body.get('hours') or {},
+            'whatsapp': body.get('whatsapp'),
+            'phone': body.get('phone'),
+            'delivery_zones': body.get('delivery_zones') or [],
+            'operator_id': text(body.get('operator_id') or ('operator-pending-' + branch_id), 'operator_id', 100, True),
+            'tax_verified': False,
+            'tax_rate_bps': body.get('tax_rate_bps', 0),
+            'packaging_flat_cents': body.get('packaging_flat_cents', 0),
+            'packaging_verified': False,
+            'capacity_per_slot': body.get('capacity_per_slot', 12),
+            'capacity_is_assumption': boolean(body.get('capacity_is_assumption', True), 'capacity_is_assumption'),
+            'maps_url': body.get('maps_url') or '',
+            'website': body.get('website') or '',
+            'source_id': text(body.get('source_id', ''), 'source_id', 80),
+        }
+        if branch['maps_url'] and not str(branch['maps_url']).startswith('https://'):
+            fail(400, 'url', 'El mapa debe usar HTTPS.')
+        integer(branch['tax_rate_bps'], 'tax_rate_bps', 0, 10000)
+        self.validate_branch(branch)
+        ctx.db.execute('INSERT INTO branches(id,data) VALUES(?,?)', (branch_id, dumps(branch)))
+        self.branch_ids.add(branch_id)
+        self.audit(ctx, 'branch.create', branch_id, branch_id, {'name': branch['name']})
+        return Response({'branch': self.branch(ctx.db, branch_id)}, 201)
+
+    def create_category(self, ctx, body):
+        self.require(ctx, {'owner'})
+        if set(body) - {'id', 'name', 'name_en'}:
+            fail(400, 'category_fields', 'Campos de categoría inválidos.')
+        category_id = text(body.get('id', ''), 'id', 60, True)
+        if not re.fullmatch(r'[a-z0-9-]{1,60}', category_id):
+            fail(400, 'category_id', 'Identificador de categoría inválido.')
+        data = {'id': category_id, 'name': text(body.get('name', ''), 'name', 160, True), 'name_en': text(body.get('name_en', ''), 'name_en', 160)}
+        old = ctx.db.execute('SELECT data FROM categories WHERE id=?', (category_id,)).fetchone()
+        if old:
+            if loads(old['data']) == data:
+                return {'category': data, 'created': False}
+            fail(409, 'category_exists', 'La categoría ya existe con otros datos.')
+        ctx.db.execute('INSERT INTO categories VALUES(?,?)', (category_id, dumps(data)))
+        self.audit(ctx, 'category.create', category_id, details={'name': data['name']})
+        return Response({'category': data, 'created': True}, 201)
+
+    def import_catalog(self, ctx, body):
+        """Carga sedes, categorías y productos. Reejecutar la misma carga no duplica. Nace en borrador."""
+        self.require(ctx, {'owner'})
+        if set(body) - {'authorization_id', 'destination', 'branches', 'categories', 'products'}:
+            fail(400, 'import_fields', 'Campos de importación inválidos.')
+        destination = text(body.get('destination', 'catalog'), 'destination', 200, True)
+        grant = self.require_authorization(ctx, 'import_production', destination, body.get('authorization_id'))
+        counts = {'branches': {'created': 0, 'updated': 0, 'unchanged': 0},
+                  'categories': {'created': 0, 'updated': 0, 'unchanged': 0},
+                  'products': {'created': 0, 'updated': 0, 'unchanged': 0}}
+        warnings = []
+        for raw in body.get('branches') or []:
+            if not isinstance(raw, dict) or not re.fullmatch(r'[a-z0-9-]{1,60}', str(raw.get('id', ''))):
+                fail(400, 'branch_id', 'Sucursal de importación inválida.')
+            branch = {**raw, 'verified': False, 'tax_verified': False, 'packaging_verified': False, 'price_verified': False}
+            branch['ordering_enabled'] = False
+            branch.setdefault('status', 'unverified')
+            branch.setdefault('paused', False)
+            branch.setdefault('hours', {})
+            branch.setdefault('delivery_zones', [])
+            self.validate_branch(branch)
+            current = ctx.db.execute('SELECT data FROM branches WHERE id=?', (branch['id'],)).fetchone()
+            if not current:
+                ctx.db.execute('INSERT INTO branches(id,data) VALUES(?,?)', (branch['id'], dumps(branch)))
+                self.branch_ids.add(branch['id'])
+                counts['branches']['created'] += 1
+                continue
+            stored = loads(current['data'])
+            comparable = {key: stored.get(key) for key in ('name', 'address', 'hours', 'whatsapp', 'phone', 'timezone', 'city')}
+            incoming = {key: branch.get(key) for key in comparable}
+            if comparable == incoming:
+                counts['branches']['unchanged'] += 1
+            else:
+                stored.update({key: branch.get(key) for key in ('name', 'city', 'address', 'timezone', 'hours', 'whatsapp', 'phone', 'maps_url', 'website', 'source_id')})
+                self.validate_branch(stored)
+                ctx.db.execute('UPDATE branches SET data=?,version=version+1 WHERE id=?', (dumps(stored), branch['id']))
+                counts['branches']['updated'] += 1
+        for raw in body.get('categories') or []:
+            if not isinstance(raw, dict) or not re.fullmatch(r'[a-z0-9-]{1,60}', str(raw.get('id', ''))):
+                fail(400, 'category_id', 'Categoría de importación inválida.')
+            data = {'id': raw['id'], 'name': text(raw.get('name', ''), 'name', 160, True), 'name_en': text(raw.get('name_en', ''), 'name_en', 160)}
+            current = ctx.db.execute('SELECT data FROM categories WHERE id=?', (data['id'],)).fetchone()
+            if not current:
+                ctx.db.execute('INSERT INTO categories VALUES(?,?)', (data['id'], dumps(data)))
+                counts['categories']['created'] += 1
+            elif loads(current['data']) == data:
+                counts['categories']['unchanged'] += 1
+            else:
+                ctx.db.execute('UPDATE categories SET data=? WHERE id=?', (dumps(data), data['id']))
+                counts['categories']['updated'] += 1
+        seen = set()
+        for raw in body.get('products') or []:
+            if not isinstance(raw, dict):
+                fail(400, 'product', 'Producto de importación inválido.')
+            if raw.get('price_verified') is True or raw.get('publication_status') not in (None, 'draft'):
+                fail(400, 'publication_status', 'La importación solo crea borradores con precio sin verificar.')
+            product = dict(raw)
+            product['publication_status'] = 'draft'
+            product['price_verified'] = False
+            product_id = text(product.get('id') or '', 'id', 80, True)
+            if not re.fullmatch(r'[a-z0-9-]{1,60}', product_id):
+                fail(400, 'product_id', 'Identificador de producto inválido.')
+            natural = product.get('sku') or product.get('slug') or product_id
+            if natural in seen:
+                fail(400, 'product_id', 'La carga repite una llave de producto.')
+            seen.add(natural)
+            branch_ids = product.get('branch_ids') or []
+            known = {row['id'] for row in ctx.db.execute('SELECT id FROM branches')}
+            if not isinstance(branch_ids, list) or not branch_ids or any(item not in known for item in branch_ids):
+                fail(400, 'branch_ids', 'El producto apunta a una sede que no existe.')
+            self.validate_product(product, ctx.db)
+            existing = ctx.db.execute('SELECT * FROM products WHERE id=?', (product_id,)).fetchone()
+            if not existing and (product.get('sku') or product.get('slug')):
+                for row in ctx.db.execute('SELECT * FROM products'):
+                    stored = loads(row['data'])
+                    if (product.get('sku') and stored.get('sku') == product['sku']) or (product.get('slug') and stored.get('slug') == product['slug']):
+                        existing = row
+                        product_id = row['id']
+                        product['id'] = product_id
+                        break
+            if not existing:
+                ctx.db.execute('INSERT INTO products(id,data,archived) VALUES(?,?,0)', (product_id, dumps(product)))
+                for branch_id in branch_ids:
+                    price = product.get('branch_overrides', {}).get(branch_id, {}).get('price_cents', product.get('price_cents', 0))
+                    ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)',
+                        (branch_id, product_id, price or 0))
+                counts['products']['created'] += 1
+                continue
+            stored = loads(existing['data'])
+            stored.update({key: product.get(key) for key in ('name', 'name_en', 'description', 'description_en', 'category_id', 'sku', 'slug', 'branch_ids', 'modifiers', 'packaging_cents', 'price_cents', 'source_id', 'source_page', 'source_observed_at', 'branch_overrides')})
+            stored['publication_status'] = stored.get('publication_status') or 'draft'
+            stored['price_verified'] = False
+            if dumps(stored) == existing['data']:
+                counts['products']['unchanged'] += 1
+            else:
+                ctx.db.execute('UPDATE products SET data=?,version=version+1 WHERE id=?', (dumps(stored), product_id))
+                counts['products']['updated'] += 1
+            for branch_id in branch_ids:
+                price = stored.get('branch_overrides', {}).get(branch_id, {}).get('price_cents', stored.get('price_cents', 0)) or 0
+                offer = ctx.db.execute('SELECT * FROM offers WHERE branch_id=? AND product_id=?', (branch_id, product_id)).fetchone()
+                if not offer:
+                    ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)',
+                        (branch_id, product_id, price))
+                elif offer['price_cents'] != price:
+                    ctx.db.execute('UPDATE offers SET price_cents=?,price_verified=0,version=version+1 WHERE branch_id=? AND product_id=?',
+                        (price, branch_id, product_id))
+                    self.record_sensitive(ctx, 'price_change', 'offer:' + branch_id + ':' + product_id, 'Precio actualizado por importación')
+                    warnings.append({'product_id': product_id, 'branch_id': branch_id, 'message': 'Precio actualizado y queda sin verificar'})
+        self.record_authorization_use(ctx, grant, 'imported')
+        self.audit(ctx, 'catalog.import', grant['id'], details={'counts': counts, 'destination': destination})
+        return {'ok': True, 'counts': counts, 'warnings': warnings, 'publication_status': 'draft', 'price_verified': False, 'authorization_id': grant['id']}
 
     def admin_lists(self, ctx, path, q):
         branches = self.permitted_branches(ctx, q.get('branch_id'))
@@ -1483,7 +1769,10 @@ class Application:
             values = [order[k] for k in ('number', 'branch_id', 'created_at', 'status', 'payment_status', 'total_cents', 'paid_cents', 'refunded_cents')] + ['mxn']
             writer.writerow(["'" + str(v) if isinstance(v, str) and v.lstrip().startswith(('=', '+', '-', '@', '\t', '\r')) else v for v in values])
         self.audit(ctx, 'orders.export', branch_id=q.get('branch_id'), details={'branches': branches})
-        return Response(output.getvalue(), headers={'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="que-huevos-orders.csv"'})
+        filename = self.brand.get('orders_export') or 'orders.csv'
+        if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,79}', str(filename)):
+            filename = 'orders.csv'
+        return Response(output.getvalue(), headers={'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="' + filename + '"'})
 
     def admin_users(self, ctx, method, user_id, body):
         self.require(ctx, {'owner'})
@@ -1632,6 +1921,7 @@ class Application:
                     self.require(ctx, {'owner', 'manager'})
                     if state['draft']['status'] != 'review':
                         fail(409, 'cms_review', 'Envía el borrador a revisión antes de publicarlo.')
+                    grant = self.require_authorization(ctx, 'publish', 'cms:' + scope + ':' + lang, body.get('authorization_id'))
                     status = 'published'
                 self.validate_content(ctx, data, status == 'published')
                 version_id, version = uid('ver_'), expected + 1
@@ -1641,6 +1931,7 @@ class Application:
                     fail(409, 'cms_conflict', 'El contenido cambió durante la operación.')
                 if status == 'published':
                     ctx.db.execute('UPDATE cms SET published_id=? WHERE scope=? AND lang=?', (version_id, scope, lang))
+                    self.record_authorization_use(ctx, grant, 'published')
                 self.audit(ctx, 'cms.' + (path.rsplit('/', 1)[-1]), version_id, None if scope == 'global' else scope, {'scope': scope, 'lang': lang, 'version': version})
                 return self.content_state(ctx.db, scope, lang)
         if path == '/cms/media' and method == 'GET':
