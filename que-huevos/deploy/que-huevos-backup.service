@@ -1,0 +1,15 @@
+[Unit]
+Description=Que Huevos private daily snapshot
+After=que-huevos.service
+
+[Service]
+Type=oneshot
+User=que-huevos
+Group=que-huevos
+ExecStart=/bin/sh /srv/que-huevos/current/deploy/backup-daily.sh
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/que-huevos /var/backups/que-huevos

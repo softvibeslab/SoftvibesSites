@@ -35,7 +35,7 @@ class DeliveryTests(unittest.TestCase):
                     with urlopen(Request(base+path,headers={'Cookie':'qh_session='+token}),timeout=5) as r:
                         return r.status,r.headers.get('Content-Type',''),r.read()
                 except HTTPError as e:return e.code,e.headers.get('Content-Type',''),e.read()
-            for path in ['/','/licencias/','/menu/','/links/']:
+            for path in ['/','/licencias/','/menu/','/links/','/informe/']:
                 self.assertEqual(get(path)[0],200,path)
             for path in ['/entrega/','/entrega/data/content.xlsx','/media-hub/media/playa-es.pdf']:
                 self.assertEqual(get(path)[0],401,path)
@@ -46,6 +46,29 @@ class DeliveryTests(unittest.TestCase):
                 status,content_type,body=get(path,owner.token)
                 self.assertEqual(status,200);self.assertTrue(body.startswith(magic));self.assertIn(mime,content_type)
             self.assertEqual(get('/entrega/',owner.token)[0],200)
+        finally:
+            http.shutdown();http.server_close();thread.join()
+
+    def test_zip_delivery_is_private_for_anonymous_and_customer(self):
+        project=Path(self.tmp.name)/'zip-project'
+        directory=project/'app/public/entrega/paquetes';directory.mkdir(parents=True)
+        (directory/'example.zip').write_bytes(b'PK\x03\x04delivery-fixture')
+        app=Application(Path(self.tmp.name)/'zip-data',seed_path=self.root/'app/config/seed.json',demo=True,project_dir=project,env={})
+        class ZipHandler(Handler): pass
+        ZipHandler.app=app
+        http=ThreadingHTTPServer(('127.0.0.1',0),ZipHandler)
+        thread=threading.Thread(target=http.serve_forever,daemon=True);thread.start()
+        try:
+            url='http://127.0.0.1:'+str(http.server_port)+'/entrega/paquetes/example.zip'
+            for role,status in [(None,401),('customer',403),('owner',200)]:
+                c=Client(app)
+                if role:c.login(role)
+                request=Request(url,headers={'Cookie':'qh_session='+c.token})
+                try:
+                    with urlopen(request,timeout=5) as response:
+                        self.assertEqual(response.status,status)
+                        self.assertTrue(response.read().startswith(b'PK'))
+                except HTTPError as e:self.assertEqual(e.code,status)
         finally:
             http.shutdown();http.server_close();thread.join()
 

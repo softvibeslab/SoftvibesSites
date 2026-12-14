@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATE = '2026-12-14'
 TOP = {'README.md', 'AGENTS.md', '.gitignore', 'START.command', 'app', 'scripts',
        'docs', 'research', 'media-hub', 'entregables', 'registry', 'factory',
-       'assets', 'analisis'}
+       'assets', 'analisis', 'deploy'}
 DENY = {'.local', '__pycache__', '.git', '.venv', 'node_modules', 'backups',
         '.DS_Store', 'ACCESOS-LOCALES.txt'}
 

@@ -1,7 +1,19 @@
 {
   "date": "2026-12-14",
   "project": "que-huevos",
-  "external_writes": [],
+  "external_writes": [
+    {
+      "type": "github",
+      "scope": "feat/white-label-que-huevos-2026-12-14",
+      "authorized_by": "user"
+    },
+    {
+      "type": "vps-demo-deployment",
+      "scope": "que-huevos only",
+      "authorized_by": "user",
+      "dns_and_tls": "pending-domain-confirmation"
+    }
+  ],
   "steps": [
     {
       "stage": "inventory",
@@ -50,8 +62,8 @@
     },
     {
       "stage": "activate",
-      "status": "not-authorized",
-      "evidence": "docs/03-plan.md"
+      "status": "server-installed-dns-pending",
+      "evidence": "docs/10-despliegue.md"
     }
   ]
 }

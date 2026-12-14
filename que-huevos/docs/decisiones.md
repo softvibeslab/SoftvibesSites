@@ -15,3 +15,7 @@
 | D11 | 2026-12-14 | Validación nativa Chrome | Host de browser no disponible; revisión funcional por app de Chrome |
 
 Pendientes del negocio: contactos definitivos, relación/operadores de sedes, carta completa, empaque, inventario/alérgenos, derechos de medios, privacidad, condiciones de licencia, responsable y SLA de expansión, Club y receptor de cobro.
+
+## Publicación solicitada el 14 de diciembre
+
+El usuario autorizó subir la demostración y un informe a quehuevos.softvibes.art. Se instaló una instancia aislada; no se activan cobros ni mensajes. El registro creado por el usuario se observó en softvibes.space; queda pendiente su confirmación de dominio final antes de emitir HTTPS.

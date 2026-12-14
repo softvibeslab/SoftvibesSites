@@ -4,7 +4,7 @@ Fecha: 14 de diciembre de 2026 · America/Cancun. Entorno local, Python/SQLite y
 
 ## Verificación automatizada
 
-**Resultado final: 41 pruebas aprobadas en 15.400 segundos.** Sintaxis de los tres módulos JavaScript verificada con `node --check`.
+**Resultado final: 42 pruebas aprobadas en 16.435 segundos.** Sintaxis de los tres módulos JavaScript verificada con `node --check`.
 
 Comando reproducible: `python3 -m unittest discover -s app/tests -v`.
 
@@ -35,3 +35,7 @@ Pagos externos, correo/WhatsApp, publicaciones, delivery propio y plataforma Age
 ## Aceptación del negocio
 
 Revisar los recorridos, resolver [el cuestionario](../entregables/cuestionario-validacion.md), registrar decisiones y elegir alcance según [el plan](03-plan.md). Entregar el ZIP no publica ni habilita transacciones reales.
+
+## Preparación para publicación
+
+La suite incorpora el informe público y la protección de ZIP frente a visitantes y cuentas cliente. QR regenerados para https://quehuevos.softvibes.art. Despliegue y DNS se registran por separado en docs/10-despliegue.md; no se confunde el estado local con disponibilidad pública.
