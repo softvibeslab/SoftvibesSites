@@ -70,11 +70,14 @@ Para cargar una instancia ya arrancada, el owner llama `POST /api/v1/admin/catal
 
 También existen `POST /api/v1/admin/branches` y `POST /api/v1/admin/categories`. Al crear un producto se puede mandar `branch_ids` para no abrirlo en todas las sedes.
 
-## 5. Bitácora
+## 5. Dos bitácoras, no una
 
-Acciones: `publish`, `import_production`, `price_change`, `send_message`, `point_domain`.
+Hay dos registros separados. Una autorización del archivo no autoriza una llamada a la API, ni al revés.
 
-Cada registro guarda quién aprobó, cuándo, la acción y el destino. No hay edición ni borrado. Publicar (`POST /api/v1/cms/publish`) e importar a la instancia exigen una autorización previa que coincida con el destino (`cms:global:es`, `catalog`, `intake`, …) y la marcan como usada. Un cambio de precio queda anotado en la misma bitácora con la persona que lo hizo.
+- **Archivo JSONL** (`--authorizations`): lo usa `--grant` y `--apply` para escribir un `seed.json`. No vive en el repositorio.
+- **Tabla de la instancia** (`POST /api/v1/admin/authorizations`): la usa el runtime. Publicar (`POST /api/v1/cms/publish`) e importar el catálogo (`POST /api/v1/admin/catalog/import`) consumen una fila cuyo destino coincida (`cms:global:es`, `catalog`, …). Un cambio de precio se anota ahí, con la persona que lo hizo, no en el JSONL.
+
+Acciones: `publish`, `import_production`, `price_change`, `send_message`, `point_domain`. Ninguno de los dos registros se edita ni se borra.
 
 La marca del runtime sale de `que-huevos/app/config/brand.json` (y los datos operativos del seed). Otro cliente reemplaza ese archivo y su seed; no hace falta renombrar el código. Las variables de proceso `QH_*` siguen siendo secretos y configuración del proceso, no el nombre visible.
 

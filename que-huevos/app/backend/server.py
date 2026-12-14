@@ -17,7 +17,7 @@ from security import APIError
 from service import Application
 
 PUBLIC_ROUTES = {'', 'menu', 'sucursales', 'pedir', 'checkout', 'pedido', 'pago-demo', 'club', 'opina', 'privacidad', 'terminos', 'experiencia', 'admin', 'operacion', 'cms', 'ayuda', 'ecosistema', 'qr', 'licencias', 'links'}
-STATIC_EXTENSIONS = {'.html', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg', '.ico', '.woff', '.woff2', '.ttf', '.mp4', '.webm', '.vtt', '.srt', '.txt', '.csv', '.xlsx', '.pdf'}
+STATIC_EXTENSIONS = {'.html', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg', '.ico', '.woff', '.woff2', '.ttf', '.mp4', '.webm', '.vtt', '.srt', '.txt', '.csv', '.xlsx', '.pdf', '.zip', '.sha256'}
 
 def request_client_ip(peer, real_ip, trust_loopback_proxy=False):
     """Trust one proxy-overwritten IP only from an explicitly enabled local proxy."""

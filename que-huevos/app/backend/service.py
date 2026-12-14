@@ -28,7 +28,7 @@ TERMINAL = COMPLETE | {'cancelled', 'expired'}
 WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
 SENSITIVE_ACTIONS = {'publish', 'import_production', 'price_change', 'send_message', 'point_domain'}
 DEFAULT_BRAND = {
-    'name': 'Restaurante', 'wordmark': 'RESTAURANTE', 'slug': 'restaurante', 'tagline': '', 'tagline_en': '',
+    'name': 'Restaurante', 'wordmark': '', 'slug': 'restaurante', 'tagline': '', 'tagline_en': '',
     'description': '', 'kicker': '', 'region': '', 'logo': '/assets/egg.svg', 'theme_color': '#242720',
     'colors': {}, 'contact': {'order_greeting': 'Hola {name}, mi pedido es {number}.'}, 'social': [], 'channels': [],
     'order_links': {}, 'ticker': [], 'footer_places': '', 'footer_line': '',
@@ -46,9 +46,9 @@ def merge_brand(app_dir, seed):
         if not isinstance(file_brand, dict):
             raise ValueError('brand.json debe ser un objeto.')
     seed_brand = seed.get('brand') if isinstance(seed.get('brand'), dict) else {}
-    merged = {**DEFAULT_BRAND, **file_brand, **seed_brand}
+    merged = {**DEFAULT_BRAND, **seed_brand, **file_brand}
     for key in ('colors', 'contact'):
-        merged[key] = {**(DEFAULT_BRAND.get(key) or {}), **(file_brand.get(key) or {}), **(seed_brand.get(key) or {})}
+        merged[key] = {**(DEFAULT_BRAND.get(key) or {}), **(seed_brand.get(key) or {}), **(file_brand.get(key) or {})}
     if not merged.get('wordmark'):
         merged['wordmark'] = str(merged.get('name') or 'RESTAURANTE').upper()
     filename = merged.get('database_file') or 'restaurant.sqlite3'
@@ -923,7 +923,7 @@ class Application:
             fail(409, 'operator_unverified', 'La entidad receptora de esta sucursal no coincide con la cuenta de pago autorizada.')
         if order['payment_url']:
             return {'url': order['payment_url'], 'provider': 'stripe', 'mode': self.stripe.mode}
-            checkout = self.stripe.checkout(order, self.brand.get('name') or 'Pedido')
+        checkout = self.stripe.checkout(order, self.brand.get('name') or 'Pedido')
         if not checkout.get('id') or not str(checkout.get('url', '')).startswith('https://checkout.stripe.com/'):
             fail(502, 'provider_response', 'Respuesta inválida de la pasarela.')
         ctx.db.execute('UPDATE orders SET stripe_checkout_id=?,payment_url=?,updated_at=? WHERE id=?', (checkout['id'], checkout['url'], now(), order['id']))
@@ -1466,8 +1466,8 @@ class Application:
         if 'branch_ids' in body:
             branch_ids = body['branch_ids']
             known = {row['id'] for row in ctx.db.execute('SELECT id FROM branches')}
-            if (not isinstance(branch_ids, list) or not branch_ids or len(set(branch_ids)) != len(branch_ids)
-                    or any(not isinstance(item, str) or item not in known for item in branch_ids)):
+            if (not isinstance(branch_ids, list) or not branch_ids or any(not isinstance(item, str) for item in branch_ids)
+                    or len(set(branch_ids)) != len(branch_ids) or any(item not in known for item in branch_ids)):
                 fail(400, 'branch_ids', 'Sucursales inválidas.')
             product['branch_ids'] = branch_ids
         self.validate_product(product, ctx.db)
@@ -1692,7 +1692,8 @@ class Application:
                 counts['products']['created'] += 1
                 continue
             stored = loads(existing['data'])
-            stored.update({key: product.get(key) for key in ('name', 'name_en', 'description', 'description_en', 'category_id', 'sku', 'slug', 'branch_ids', 'modifiers', 'packaging_cents', 'price_cents', 'source_id', 'source_page', 'source_observed_at', 'branch_overrides')})
+            fields = ('name', 'name_en', 'description', 'description_en', 'category_id', 'sku', 'slug', 'branch_ids', 'modifiers', 'packaging_cents', 'price_cents', 'source_id', 'source_page', 'source_observed_at', 'branch_overrides')
+            stored.update({key: product[key] for key in fields if key in product and product[key] is not None})
             stored['publication_status'] = stored.get('publication_status') or 'draft'
             stored['price_verified'] = False
             if dumps(stored) == existing['data']:
@@ -1701,7 +1702,7 @@ class Application:
                 ctx.db.execute('UPDATE products SET data=?,version=version+1 WHERE id=?', (dumps(stored), product_id))
                 counts['products']['updated'] += 1
             for branch_id in branch_ids:
-                price = stored.get('branch_overrides', {}).get(branch_id, {}).get('price_cents', stored.get('price_cents', 0)) or 0
+                price = (stored.get('branch_overrides') or {}).get(branch_id, {}).get('price_cents', stored.get('price_cents', 0)) or 0
                 offer = ctx.db.execute('SELECT * FROM offers WHERE branch_id=? AND product_id=?', (branch_id, product_id)).fetchone()
                 if not offer:
                     ctx.db.execute('INSERT INTO offers(branch_id,product_id,price_cents,available,stock,price_verified) VALUES(?,?,?,0,0,0)',

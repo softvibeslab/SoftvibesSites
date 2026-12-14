@@ -1,10 +1,10 @@
 {
-  "base_url": "http://127.0.0.1:8108",
-  "scope": "local-preview",
+  "base_url": "https://quehuevos.softvibes.art",
+  "scope": "requires-release-approval",
   "targets": {
-    "playa": "http://127.0.0.1:8108/menu/?branch=playa",
-    "tulum": "http://127.0.0.1:8108/menu/?branch=tulum",
-    "licencias": "http://127.0.0.1:8108/licencias/",
-    "links": "http://127.0.0.1:8108/links/"
+    "playa": "https://quehuevos.softvibes.art/menu/?branch=playa",
+    "tulum": "https://quehuevos.softvibes.art/menu/?branch=tulum",
+    "licencias": "https://quehuevos.softvibes.art/licencias/",
+    "links": "https://quehuevos.softvibes.art/links/"
   }
 }

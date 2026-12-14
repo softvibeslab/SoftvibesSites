@@ -336,7 +336,8 @@ class BackendTests(unittest.TestCase):
         self.assertEqual(approved.status,200)
         draft=self.admin.call('PUT','/cms/content',{'scope':'global','lang':'es','expected_version':1,'data':{'hero_title':'Photo','hero_image':media['url']}})
         review=self.admin.call('POST','/cms/submit',{'scope':'global','lang':'es','expected_version':draft.body['draft']['version']})
-        self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version'],'authorization_id':self.authorize('publish','cms:global:es')})
+        published=self.admin.call('POST','/cms/publish',{'scope':'global','lang':'es','expected_version':review.body['draft']['version'],'authorization_id':self.authorize('publish','cms:global:es')})
+        self.assertEqual(published.status,200,published.body)
         self.assertTrue(self.app.media_file(media['id'],'')[0].is_file())
 
     def test_last_owner_production_fail_closed_and_empty_metrics(self):

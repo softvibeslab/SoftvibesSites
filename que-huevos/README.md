@@ -1,8 +1,12 @@
 # Qué Huevos — piloto white label
 
-Entrega local del 14 de diciembre de 2026 · America/Cancun. Dos objetivos confirmados: clientes del restaurante y expansión mediante licencias de uso de marca. No publicado. Los pedidos, cobros y solicitudes de esta instalación son de demostración.
+Entrega del 14 de diciembre de 2026 · America/Cancun. Dos objetivos confirmados: clientes del restaurante y expansión mediante licencias de uso de marca. Demostración publicada en **https://quehuevos.softvibes.art/**; [estado del dominio y despliegue](docs/10-despliegue.md). Pedidos, cobros y solicitudes siguen siendo simulados.
 
 ## Abrir el piloto
+
+Sitio: https://quehuevos.softvibes.art/ · Informe: https://quehuevos.softvibes.art/informe/ · Equipo y entregables: https://quehuevos.softvibes.art/entrega/ (requiere sesión).
+
+### Ejecutar en local
 
 Requiere Python 3.10 o superior. El runtime usa únicamente la biblioteca estándar; no instala dependencias ni llama servicios de pago en modo demo.
 
@@ -17,10 +21,11 @@ En macOS también puedes abrir `START.command`. Si el ZIP perdió permisos de ej
 - Licencias: http://127.0.0.1:8108/licencias/
 - Equipo: http://127.0.0.1:8108/admin/
 - Centro privado de entrega: http://127.0.0.1:8108/entrega/
+- Informe ejecutivo: http://127.0.0.1:8108/informe/
 
 El primer arranque crea cuentas locales y contraseñas nuevas en `app/.local/ACCESOS-LOCALES.txt`. Usa **owner** para revisar todos los módulos. No compartas este archivo. El ZIP excluye credenciales, bases y pruebas de la sesión. Una copia limpia empieza sin pedidos ni solicitudes.
 
-Otro puerto: `QH_PORT=8110 sh scripts/start.sh`. Los cuatro QR incluidos apuntan a `127.0.0.1:8108`; son demostrativos y requieren regeneración con el dominio aprobado antes de imprimir o usar desde otro dispositivo.
+Otro puerto: `QH_PORT=8110 sh scripts/start.sh`. Los cuatro QR se regeneraron para el dominio de publicación; verificar DNS y destinos antes de imprimir. Para una prueba local: `python3 scripts/generate_qr.py --base-url http://127.0.0.1:8108`.
 
 ## Revisar la entrega
 
@@ -57,6 +62,6 @@ python3 scripts/backup.py --data-dir app/.local --output /tmp/que-huevos-respald
 
 ## Antes de una operación real
 
-Confirmar menú completo, precios, empaque, teléfonos, horarios, operador, derechos de activos y condiciones de licencias. Validar privacidad, pagos, hosting, restauración, accesibilidad y recorridos con el equipo. Las fuentes públicas no sustituyen aprobación operativa. Delivery propio, pagos reales, mensajería, POS y publicación no están activados. El plan detalla estos pendientes.
+Confirmar menú completo, precios, empaque, teléfonos, horarios, operador, derechos de activos y condiciones de licencias. Validar privacidad, pagos, hosting, restauración, accesibilidad y recorridos con el equipo. Las fuentes públicas no sustituyen aprobación operativa. Delivery propio, pagos reales, mensajería y POS no están activados. La autorización de publicar la demo no activa esos servicios. El plan detalla estos pendientes.
 
 Nunca servir la raíz como directorio estático: contiene investigación y documentación privada. Utilizar el servidor incluido, que protege `/entrega/`, `/analisis/` y `/media-hub/` por rol.

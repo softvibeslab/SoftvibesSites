@@ -33,7 +33,7 @@ class OnboardingTests(unittest.TestCase):
         brand = json.loads((target / 'brand.json').read_text(encoding='utf-8'))
         self.assertEqual(brand['name'], 'Casa Demo')
         self.assertEqual(brand['colors']['sun'], '#8a4b2f')
-        self.assertNotIn('Qué Huevos', json.dumps(brand))
+        self.assertNotIn('Qué Huevos', json.dumps(brand, ensure_ascii=False))
         onboarding = json.loads((target / 'onboarding.json').read_text(encoding='utf-8'))
         self.assertEqual(onboarding['phase'], 'F0')
         self.assertEqual([item['id'] for item in onboarding['phases']], [phase for phase, _name in fw.ONBOARDING_PHASES])

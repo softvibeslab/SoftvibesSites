@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-14T08:22:55.074402-05:00",
+  "origin": "https://quehuevos.softvibes.art",
+  "dns": {
+    "1.1.1.1": [
+      "76.13.231.12"
+    ],
+    "8.8.8.8": [
+      "76.13.231.12"
+    ]
+  },
+  "tls_verified": true,
+  "http_checks_without_dns_override_from_vps": {
+    "/": 200,
+    "/informe/": 200,
+    "/menu/": 200,
+    "/licencias/": 200,
+    "/entrega/": 401,
+    "/entrega/paquetes/que-huevos-piloto-2026-12-14.zip": 401,
+    "/app/.local/ACCESOS-LOCALES.txt": 404
+  },
+  "browser_on_user_computer": "homepage and report loaded normally; delivery redirects to staff login",
+  "local_curl": "OS resolver retained negative cache; browser and independent DNS lookups passed",
+  "verified_release": "20261214-03"
+}

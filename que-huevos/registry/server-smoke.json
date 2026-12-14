@@ -1,0 +1,16 @@
+{
+  "server_smoke": "passed",
+  "branch_products": {
+    "playa": 45,
+    "tulum": 57
+  },
+  "quote_tulum_mxn": 207,
+  "license_lead": "fictitious test stored",
+  "secure_cookie": true,
+  "private_downloads_verified": [
+    "que-huevos-piloto-2026-12-14.zip",
+    "softvibes-white-label-2026-12-14.zip"
+  ],
+  "stage": "initial installation before DNS",
+  "public_dns_at_check": "pending user action"
+}

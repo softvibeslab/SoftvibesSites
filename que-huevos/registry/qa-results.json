@@ -2,20 +2,20 @@
   "date": "2026-12-14",
   "timezone": "America/Cancun",
   "command": "python3 -m unittest discover -s app/tests -v",
-  "tests": 41,
+  "tests": 42,
   "failures": 0,
   "errors": 0,
-  "duration_seconds": 15.4,
+  "duration_seconds": 16.435,
   "javascript_syntax": "3 modules passed",
-  "scope": "local demo; temporary databases and loopback HTTP",
+  "scope": "demo plus public report, protected ZIP downloads and loopback HTTP",
   "tested_file_sha256": {
     "app/backend/service.py": "6d3f998db5e3b0ed13c8dc83139a086a5417cc593b37d1a7cab56f6267ab7082",
     "app/backend/db.py": "5108e9bb63598c8198b64fd857667363b26d8fce52daaa292c1f75899500bafc",
-    "app/backend/server.py": "bc6e8ce8cf8e2f786fd8e9363690d4ed5c73b8102208aa0ecdde2a02d0810d95",
+    "app/backend/server.py": "2a49fafdc5f11f5596c911335acd147af1348c29e731bbe53dad1aa60531ced0",
     "app/backend/payments.py": "de0d3a64bb4db8b9893a304601a2f5a2f21219bd070d4877bec4384416b1c8ff",
     "app/backend/security.py": "e176158240421fb9ebbe28c2f33bf0c5c48b7fe4e93a1f03bdc7d97dfbf5448e",
     "app/tests/test_backend.py": "1e19ade2f9fadee10729f68fe48b0844456c557c649af912b8ad708e2ce97050",
-    "app/tests/test_delivery.py": "ce020d66e9c080acd33a19737bbe147439b195179f76c6d0d42e627a12840531",
+    "app/tests/test_delivery.py": "ebfd30ccbb1eb4088a78318c77d3339b72154efebdc5883943435cc8c8965985",
     "app/tests/test_que_huevos.py": "7c67f14886d8ac5f063cd8c0863f719c35e40d295e1847d863ad1758fb6facc1"
   }
 }

@@ -12,8 +12,9 @@ import intake
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Importa el intake de un restaurante. El default es dry-run.')
     parser.add_argument('--intake', help='Carpeta con negocio.csv, branding.csv, sedes.csv, categorias.csv y productos.csv')
-    parser.add_argument('--dry-run', action='store_true', help='Solo valida y muestra el reporte')
-    parser.add_argument('--apply', action='store_true', help='Escribe seed.json si hay una autorización sin usar')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--dry-run', action='store_true', help='Solo valida y muestra el reporte')
+    mode.add_argument('--apply', action='store_true', help='Escribe seed.json si hay una autorización sin usar')
     parser.add_argument('--output', help='Ruta del seed.json a escribir con --apply')
     parser.add_argument('--report', help='Si se indica, guarda el reporte JSON en esta ruta')
     parser.add_argument('--grant', action='store_true', help='Agrega una autorización a la bitácora')

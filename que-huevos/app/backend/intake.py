@@ -6,10 +6,11 @@ salen siempre como no verificados: marcarlos vigentes es una aprobación humana.
 from __future__ import annotations
 
 import csv
+import io
 import json
 import re
 import secrets
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
@@ -50,16 +51,29 @@ def read_table(directory, name):
     path = Path(directory) / f'{name}.csv'
     if not path.is_file():
         raise IntakeError(f'Falta {name}.csv')
-    with path.open(encoding='utf-8-sig', newline='') as handle:
-        reader = csv.DictReader(handle)
-        if reader.fieldnames != FILES[name]:
-            raise IntakeError(f'{name}.csv: el encabezado no coincide con la plantilla')
-        rows = []
-        for number, row in enumerate(reader, 2):
-            if None in row or any(value is None for value in row.values()):
-                raise IntakeError(f'{name}.csv:{number}: número de columnas inválido')
-            rows.append((number, {key: (value or '').strip() for key, value in row.items()}))
+    try:
+        raw = path.read_text(encoding='utf-8-sig')
+    except UnicodeDecodeError as exc:
+        raise IntakeError(f'{name}.csv no es UTF-8') from exc
+    reader = csv.DictReader(io.StringIO(raw))
+    if reader.fieldnames != FILES[name]:
+        raise IntakeError(f'{name}.csv: el encabezado no coincide con la plantilla')
+    rows = []
+    for number, row in enumerate(reader, 2):
+        if None in row or any(value is None for value in row.values()):
+            raise IntakeError(f'{name}.csv:{number}: número de columnas inválido')
+        rows.append((number, {key: (value or '').strip() for key, value in row.items()}))
     return rows
+
+
+def _valid_date(value):
+    if not DATE.fullmatch(value or ''):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
 
 
 def _pesos(value, field, low, high, errors, file, row, empty_zero=False):
@@ -117,7 +131,7 @@ def parse_options(value, errors, row):
     seen = set()
     for raw in [part.strip() for part in value.split(';') if part.strip()]:
         bits = raw.split(':', 3)
-        if len(bits) != 4 or not SLUG.fullmatch(bits[0]) or not bits[1].isdigit() or not bits[2].isdigit():
+        if len(bits) != 4 or not SLUG.fullmatch(bits[0]) or not re.fullmatch(r'\d+', bits[1] or '') or not re.fullmatch(r'\d+', bits[2] or ''):
             _issue(errors, 'productos.csv', row, 'opciones', 'Formato: grupo:min:max:id=nombre=precio|id=nombre=precio')
             continue
         options = []
@@ -265,10 +279,10 @@ def preview(directory):
             _issue(errors, 'productos.csv', row_n, 'nombre', 'Falta el nombre')
         price = _pesos(row['precio_mxn'], 'precio_mxn', 0, 10000, errors, 'productos.csv', row_n)
         packaging = _pesos(row['empaque_mxn'], 'empaque_mxn', 0, 1000, errors, 'productos.csv', row_n, empty_zero=True)
-        if not row['fuente'] or not DATE.fullmatch(row['observado']):
+        if not row['fuente'] or not _valid_date(row['observado']):
             _issue(errors, 'productos.csv', row_n, 'fuente', 'Cada producto necesita fuente y fecha observada AAAA-MM-DD')
         page = row['pagina']
-        if page and not page.isdigit():
+        if page and not re.fullmatch(r'\d+', page):
             _issue(errors, 'productos.csv', row_n, 'pagina', 'La página debe ser un entero')
         modifiers = parse_options(row['opciones'], errors, row_n)
         option_count += sum(len(group['options']) for group in modifiers)

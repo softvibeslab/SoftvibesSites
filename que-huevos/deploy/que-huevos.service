@@ -1,0 +1,27 @@
+[Unit]
+Description=Que Huevos demonstration application
+After=network.target
+
+[Service]
+Type=simple
+User=que-huevos
+Group=que-huevos
+WorkingDirectory=/srv/que-huevos/current
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=QH_BASE_URL=https://quehuevos.softvibes.art
+Environment=QH_TRUST_LOOPBACK_PROXY=1
+ExecStart=/usr/bin/python3 app/backend/server.py --host 127.0.0.1 --port 8118 --data-dir /var/lib/que-huevos --demo
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/que-huevos
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LimitNOFILE=4096
+MemoryMax=384M
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+{
+  "authenticated_https": "passed",
+  "certificate_hostname_verified": true,
+  "secure_cookie": true,
+  "protected_downloads": [
+    {
+      "name": "que-huevos-piloto-2026-12-14.zip",
+      "sha256": "9431ed30262ae4324fbaeb6cf7aed898cd8376cc506fa70dc96476e3a81d0ab9"
+    },
+    {
+      "name": "softvibes-white-label-2026-12-14.zip",
+      "sha256": "a9cf9dd104d807c99e535f4e6cb560c6dd21cb08e760203087ff8dafe17dc932"
+    }
+  ],
+  "verified_release": "20261214-02"
+}

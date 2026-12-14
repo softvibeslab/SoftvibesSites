@@ -26,6 +26,10 @@ Abrir http://127.0.0.1:8108/. El primer arranque genera credenciales locales nue
 
 ## Verificación
 
-Qué Huevos: 41 pruebas aprobadas, 103 enlaces del portal comprobados y arranque desde ZIP limpio con dos sedes, 102 productos, dos medios y cero pedidos/solicitudes. Framework: 39 pruebas de su distribución según registro de validación. Los ZIP tienen CRC y SHA-256 verificados.
+Qué Huevos: 42 pruebas aprobadas, 109 enlaces del portal comprobados y arranque desde ZIP limpio con dos sedes, 102 productos, dos medios y cero pedidos/solicitudes. Framework: 39 pruebas de su distribución según registro de validación. Los ZIP tienen CRC y SHA-256 verificados.
 
 No se incluyen bases locales, contraseñas, sesiones, dependencias instaladas ni cambios pendientes de otros clientes. Los activos públicos de Qué Huevos conservan su procedencia y derechos pendientes de aprobación; la investigación de redes tiene cobertura parcial. El SaaS multiempresa está especificado como evolución, no implementado.
+
+## Publicación de la demostración
+
+[Informe ejecutivo](que-huevos/docs/09-informe-ejecutivo.md) · [Estado del despliegue](que-huevos/docs/10-despliegue.md). Aplicación activa en https://quehuevos.softvibes.art/ con HTTPS y renovación automática. Informe público en /informe/; centro de entrega y ZIP protegidos por sesión. Código de despliegue y respaldos incluido, sin credenciales.
