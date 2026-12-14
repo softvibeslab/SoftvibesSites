@@ -4,9 +4,9 @@
 
 ## Estado
 
-Aplicación instalada y verificada dentro del VPS de Softvibes. Dominio solicitado: `quehuevos.softvibes.art`. DNS y HTTPS pendientes de confirmación del dominio final y propagación. El conector de Hostinger devolvió que su cuenta no administra `softvibes.art`; el usuario está configurando el registro DNS.
+Aplicación activa en **https://quehuevos.softvibes.art/** con HTTPS válido. Registro A confirmado en los nameservers autoritativos, Cloudflare y Google. Sitio e informe abiertos normalmente en Chrome; rutas HTTPS verificadas también desde el VPS sin fijar la IP. Certificado dedicado de Let's Encrypt, con renovación automática y vencimiento actual el 14 de marzo de 2027.
 
-## Publicación preparada
+## Publicación disponible
 
 - Sitio, menú por sede, licencias, Club y acceso de equipo.
 - `/informe/`: informe ejecutivo público, con hallazgos, alcance, límites y plan.
@@ -22,7 +22,7 @@ Respaldo diario habilitado, a las 23:35 de Cancún aproximadamente (04:35 UTC de
 
 ## Evidencia
 
-- 42 pruebas automatizadas aprobadas para la versión preparada.
+- 42 pruebas automatizadas aprobadas para la versión desplegada.
 - 109 enlaces del centro de entrega comprobados.
 - Paquetes transferidos al VPS y SHA-256 coincidente.
 - API remota: 45 productos de Playa y 57 de Tulum, sin mezcla de sede.
@@ -33,10 +33,14 @@ Respaldo diario habilitado, a las 23:35 de Cancún aproximadamente (04:35 UTC de
 - Respaldo ejecutado y restaurado en copia temporal: integrity_check correcto y conteos coincidentes.
 - Informe observado en Chrome de escritorio; no se amplía la revisión visual a dispositivos no probados.
 
-Los resultados técnicos se conservan en `registry/server-smoke.json`, `registry/server-backup-check.json` y el informe de verificación pública cuando esté disponible.
+Los resultados técnicos se conservan en `registry/server-smoke.json`, `registry/server-backup-check.json`, `registry/public-verification.json` y `registry/https-private-verification.json`.
 
 ## Límites
 
 Es una demostración publicada para revisión, no operación comercial. No hay cobros reales, pedidos enviados a cocina, mensajes a la marca ni automatización de redes. Usar datos ficticios. Aprobar condiciones operativas, privacidad, medios, idiomas y accesibilidad antes de activar usos comerciales.
 
 La versión anterior en GitHub permanece como referencia de entrega; los cambios de publicación se incorporan a la misma rama del proyecto, sin merge a `main`.
+
+## Comprobaciones HTTPS
+
+Sitio, informe, menú, licencias y acceso del equipo respondieron HTTP 200 usando el dominio y validación TLS completa contra el VPS. Entregables y ZIP sin sesión: 401; código y credenciales por HTTP: 404. La verificación privada comprueba login, cookie Secure y descargas con hash coincidente sin extraer credenciales del servidor. La comprobación final sin fijar IP y la revisión en Chrome quedaron registradas; el resolver del sistema local conservó temporalmente la respuesta negativa anterior.

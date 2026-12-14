@@ -1,8 +1,8 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Informe técnico de despliegue · Qué Huevos</title><link rel="stylesheet" href="/entrega/assets/docs.css"></head><body><header><a href="/entrega/">QUÉ HUEVOS / CENTRO DE ENTREGA</a><span>PILOTO DEMO · 14 DIC 2026 · REVISIÓN PRIVADA</span><a href="/admin/">Volver al equipo →</a></header><main><h1>Informe técnico de despliegue</h1>
 <p>14 de diciembre de 2026 · Demostración autorizada por el usuario.</p>
 <h2>Estado</h2>
-<p>Aplicación instalada y verificada dentro del VPS de Softvibes. Dominio solicitado: <code>quehuevos.softvibes.art</code>. DNS y HTTPS pendientes de confirmación del dominio final y propagación. El conector de Hostinger devolvió que su cuenta no administra <code>softvibes.art</code>; el usuario está configurando el registro DNS.</p>
-<h2>Publicación preparada</h2>
+<p>Aplicación activa en <strong>https://quehuevos.softvibes.art/</strong> con HTTPS válido. Registro A confirmado en los nameservers autoritativos, Cloudflare y Google. Sitio e informe abiertos normalmente en Chrome; rutas HTTPS verificadas también desde el VPS sin fijar la IP. Certificado dedicado de Let&#x27;s Encrypt, con renovación automática y vencimiento actual el 14 de marzo de 2027.</p>
+<h2>Publicación disponible</h2>
 <ul>
 <li>Sitio, menú por sede, licencias, Club y acceso de equipo.</li>
 <li><code>/informe/</code>: informe ejecutivo público, con hallazgos, alcance, límites y plan.</li>
@@ -15,7 +15,7 @@
 <p>Respaldo diario habilitado, a las 23:35 de Cancún aproximadamente (04:35 UTC del día siguiente, con hasta dos minutos de variación). Se conserva en el VPS; no equivale a un respaldo externo. No hay purga automática de respaldos. Revisar retención y espacio con el responsable de operación.</p>
 <h2>Evidencia</h2>
 <ul>
-<li>42 pruebas automatizadas aprobadas para la versión preparada.</li>
+<li>42 pruebas automatizadas aprobadas para la versión desplegada.</li>
 <li>109 enlaces del centro de entrega comprobados.</li>
 <li>Paquetes transferidos al VPS y SHA-256 coincidente.</li>
 <li>API remota: 45 productos de Playa y 57 de Tulum, sin mezcla de sede.</li>
@@ -26,7 +26,9 @@
 <li>Respaldo ejecutado y restaurado en copia temporal: integrity_check correcto y conteos coincidentes.</li>
 <li>Informe observado en Chrome de escritorio; no se amplía la revisión visual a dispositivos no probados.</li>
 </ul>
-<p>Los resultados técnicos se conservan en <code>registry/server-smoke.json</code>, <code>registry/server-backup-check.json</code> y el informe de verificación pública cuando esté disponible.</p>
+<p>Los resultados técnicos se conservan en <code>registry/server-smoke.json</code>, <code>registry/server-backup-check.json</code>, <code>registry/public-verification.json</code> y <code>registry/https-private-verification.json</code>.</p>
 <h2>Límites</h2>
 <p>Es una demostración publicada para revisión, no operación comercial. No hay cobros reales, pedidos enviados a cocina, mensajes a la marca ni automatización de redes. Usar datos ficticios. Aprobar condiciones operativas, privacidad, medios, idiomas y accesibilidad antes de activar usos comerciales.</p>
-<p>La versión anterior en GitHub permanece como referencia de entrega; los cambios de publicación se incorporan a la misma rama del proyecto, sin merge a <code>main</code>.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. Demostración, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>
+<p>La versión anterior en GitHub permanece como referencia de entrega; los cambios de publicación se incorporan a la misma rama del proyecto, sin merge a <code>main</code>.</p>
+<h2>Comprobaciones HTTPS</h2>
+<p>Sitio, informe, menú, licencias y acceso del equipo respondieron HTTP 200 usando el dominio y validación TLS completa contra el VPS. Entregables y ZIP sin sesión: 401; código y credenciales por HTTP: 404. La verificación privada comprueba login, cookie Secure y descargas con hash coincidente sin extraer credenciales del servidor. La comprobación final sin fijar IP y la revisión en Chrome quedaron registradas; el resolver del sistema local conservó temporalmente la respuesta negativa anterior.</p></main><footer>Softvibes · Fuentes y propuestas con estado explícito. Demostración, sin mensajes ni cobros. Los datos de esta instalación no representan resultados comerciales.</footer></body></html>

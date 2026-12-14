@@ -1,8 +1,12 @@
 # Qué Huevos — piloto white label
 
-Entrega del 14 de diciembre de 2026 · America/Cancun. Dos objetivos confirmados: clientes del restaurante y expansión mediante licencias de uso de marca. Publicación de demostración autorizada y preparada en el VPS; [estado del dominio y despliegue](docs/10-despliegue.md). Pedidos, cobros y solicitudes siguen siendo simulados.
+Entrega del 14 de diciembre de 2026 · America/Cancun. Dos objetivos confirmados: clientes del restaurante y expansión mediante licencias de uso de marca. Demostración publicada en **https://quehuevos.softvibes.art/**; [estado del dominio y despliegue](docs/10-despliegue.md). Pedidos, cobros y solicitudes siguen siendo simulados.
 
 ## Abrir el piloto
+
+Sitio: https://quehuevos.softvibes.art/ · Informe: https://quehuevos.softvibes.art/informe/ · Equipo y entregables: https://quehuevos.softvibes.art/entrega/ (requiere sesión).
+
+### Ejecutar en local
 
 Requiere Python 3.10 o superior. El runtime usa únicamente la biblioteca estándar; no instala dependencias ni llama servicios de pago en modo demo.
 

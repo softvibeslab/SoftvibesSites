@@ -18,4 +18,4 @@ Pendientes del negocio: contactos definitivos, relación/operadores de sedes, ca
 
 ## Publicación solicitada el 14 de diciembre
 
-El usuario autorizó subir la demostración y un informe a quehuevos.softvibes.art. Se instaló una instancia aislada; no se activan cobros ni mensajes. El registro creado por el usuario se observó en softvibes.space; queda pendiente su confirmación de dominio final antes de emitir HTTPS.
+El usuario autorizó subir la demostración y un informe a quehuevos.softvibes.art. Se instaló una instancia aislada; no se activan cobros ni mensajes. Se completó el registro A en softvibes.art mediante la sesión autenticada de Hostinger y se activó HTTPS en el dominio solicitado. El registro separado en softvibes.space no se modificó.

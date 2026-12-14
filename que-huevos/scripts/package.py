@@ -77,7 +77,7 @@ print(json.dumps(counts))
                     'files':len(files)+1, 'crc':'passed', 'manifest_hashes':'passed',
                     'clean_extraction':fresh, 'content_check':content_check,
                     'excluded':['runtime databases','local credentials','uploads in .local', 'caches','environment secrets'],
-                    'published':False}
+                    'publishes_on_execution':False}
     (release/'verification.json').write_text(json.dumps(verification,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(verification, ensure_ascii=False))
 

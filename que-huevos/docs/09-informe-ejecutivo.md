@@ -2,6 +2,8 @@
 
 14 de diciembre de 2026 · Softvibes · Piloto de demostración.
 
+[Sitio publicado](https://quehuevos.softvibes.art/) · [Acceso al centro de entrega](https://quehuevos.softvibes.art/entrega/). HTTPS activo; los documentos de equipo requieren sesión.
+
 ## Resultado
 
 Se construyó una experiencia digital para dos objetivos confirmados: ayudar a los clientes a explorar el restaurante y organizar el interés por licencias de uso de marca. El piloto une sitio, menú por sede, pedidos simulados, administración, contenidos y seguimiento de solicitudes en una misma aplicación.
@@ -48,7 +50,7 @@ Los documentos completos, las presentaciones, el calendario y las descargas se c
 
 ## Verificación y límites
 
-La versión inicial superó **41 pruebas automatizadas**, una revisión de **103 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
+La versión desplegada superó **42 pruebas automatizadas**, una revisión de **109 enlaces** del centro de entrega y arranque desde una extracción limpia del ZIP. Se probaron separación de sedes, importes, variantes, roles, idempotencia, seguimiento B2B, rutas privadas y restauración de respaldo. También se observó un pedido ficticio de Tulum de $207 MXN y el formulario de licencias en Chrome, con revisión móvil parcial.
 
 Las verificaciones de publicación se registran por separado en el informe técnico de despliegue. No se presentan las pruebas del piloto como una auditoría completa de seguridad, accesibilidad o capacidad comercial.
 

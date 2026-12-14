@@ -32,4 +32,4 @@ No se incluyen bases locales, contraseñas, sesiones, dependencias instaladas ni
 
 ## Publicación de la demostración
 
-[Informe ejecutivo](que-huevos/docs/09-informe-ejecutivo.md) · [Estado del despliegue](que-huevos/docs/10-despliegue.md). Aplicación instalada en el VPS; dominio final, DNS y HTTPS pendientes de confirmación del usuario. Código de despliegue y respaldos incluido, sin credenciales.
+[Informe ejecutivo](que-huevos/docs/09-informe-ejecutivo.md) · [Estado del despliegue](que-huevos/docs/10-despliegue.md). Aplicación activa en https://quehuevos.softvibes.art/ con HTTPS y renovación automática. Informe público en /informe/; centro de entrega y ZIP protegidos por sesión. Código de despliegue y respaldos incluido, sin credenciales.
