@@ -16,7 +16,7 @@ El usuario confirmó que desea las tres vías. Construirlas en secuencia reduce 
 
 | Base | Aporte comprobado en esta revisión | Límite |
 |---|---|---|
-| `sites-framework/` | 13 skills, 13 workflows, cuatro starters, CLI, esquemas, exportación y empaquetado | Sus siete módulos opcionales son recetas; no son aplicaciones conectadas |
+| `sites-framework/` | 13 skills, workflows, starters (incluido gastronomy), CLI, esquemas, exportación y empaquetado | Sus siete módulos opcionales son recetas; no son aplicaciones conectadas |
 | Cisne Negro | CMS editorial, publicación, medios privados/públicos, pedidos de mesa, cuentas, cobros, cortes y Pasaporte | Aplicación de una marca; código e identidad acoplados; distintas generaciones en el árbol |
 | Chez Waffle | Pedidos multisucursal, precios en servidor, roles, stock/cupos, pagos, reembolsos, puntos, encuestas y 33 familias de entrega | Demostración; una instancia/una entidad receptora de pagos; no SaaS multitenant |
 | MenuVibes | Referencia existente de negocio/tenant, branding, Supabase Auth y esquema RLS | Revisión documental y de esquema; no se probó su servicio remoto ni se propone sustituirlo |

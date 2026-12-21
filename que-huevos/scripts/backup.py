@@ -3,14 +3,16 @@
 import argparse,contextlib,json,os,shutil,sqlite3
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--data-dir',required=True);p.add_argument('--output',required=True);a=p.parse_args()
-src=Path(a.data_dir).resolve();out=Path(a.output).resolve();dbfile=src/'que-huevos.sqlite3'
-if not dbfile.is_file():p.error('Database not found.')
+src=Path(a.data_dir).resolve();out=Path(a.output).resolve()
+files=sorted(path for path in src.glob('*.sqlite3') if path.is_file())
+if len(files)!=1:p.error('Se esperaba una base SQLite en el directorio de datos.')
+dbfile=files[0]
 root=Path(__file__).resolve().parents[1]
 if out.is_relative_to(root/'app/public'):p.error('Backups cannot be public.')
 if out.is_relative_to(src):p.error('Backup output must be outside the source data directory.')
 if out.exists():p.error('Output must be a new private directory.')
 out.mkdir(parents=True,mode=0o700);os.chmod(out,0o700)
-with contextlib.closing(sqlite3.connect('file:'+str(dbfile)+'?mode=ro',uri=True)) as source,contextlib.closing(sqlite3.connect(out/'que-huevos.sqlite3')) as target:
+with contextlib.closing(sqlite3.connect('file:'+str(dbfile)+'?mode=ro',uri=True)) as source,contextlib.closing(sqlite3.connect(out/dbfile.name)) as target:
     source.backup(target)
     integrity=target.execute('PRAGMA integrity_check').fetchone()[0]
     if integrity!='ok':raise RuntimeError(integrity)

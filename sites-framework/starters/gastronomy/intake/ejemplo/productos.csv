@@ -1,0 +1,2 @@
+id,sku,slug,sedes,categoria,nombre,nombre_en,descripcion,descripcion_en,precio_mxn,empaque_mxn,opciones,fuente,pagina,observado
+chilaquiles,sku-chilaquiles,chilaquiles,centro,desayunos,Chilaquiles verdes,Green chilaquiles,Ejemplo ficticio,Fictitious example,145,20,salsa:0:1:verde=Verde=0|roja=Roja=15,menu-demo,2,2026-12-14

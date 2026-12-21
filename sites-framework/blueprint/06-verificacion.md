@@ -18,7 +18,7 @@ Estas suites usan datos temporales/ficticios. La suite de CMS de Cisne incluye p
 ## Otras comprobaciones
 
 - `framework.py doctor`: core_ready=true; Python observado 3.14.7; Node, npm, PHP, Git y Hermes detectados.
-- `framework.py list`: cuatro starters implemented; módulos opcionales declarados como recetas.
+- `framework.py list`: cuatro starters implemented en la validación del 2026-12-14; módulos opcionales declarados como recetas. Después se añadió el starter `gastronomy`.
 - `scripts/check_docs.py`: **falló** por un enlace no distribuido desde README a `docs/VALIDATION.md`; 13 skills y 71 enlaces locales revisados por ese script. No se corrigió dentro de este encargo de análisis; quedó en WL-001.
 - Composio CLI instalada: versión observada 0.6.6. No se ejecutaron acciones SaaS ni se consultaron cuentas.
 - Catálogo raíz parseado: 50 entradas. Carpetas raíz visibles: 91. Inventario histórico: 79 del 2 de diciembre. El inventario de este paquete añade cuatro miembros de colecciones, sin contarlos otra vez como carpetas raíz.

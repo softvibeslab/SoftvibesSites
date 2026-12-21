@@ -1,0 +1,38 @@
+{
+  "schema_version": "brand-1",
+  "name": "Casa Demo",
+  "wordmark": "CASA DEMO",
+  "slug": "casa-demo",
+  "tagline": "Una mesa de ejemplo",
+  "tagline_en": "A sample table",
+  "description": "Restaurante ficticio para probar el starter. No es un negocio real.",
+  "kicker": "DESAYUNO · COMIDA",
+  "region": "",
+  "logo": "/assets/logo.svg",
+  "theme_color": "#8a4b2f",
+  "colors": {
+    "cream": "#f7f3e8",
+    "ink": "#242720",
+    "sun": "#8a4b2f",
+    "orange": "#8a4b2f",
+    "green": "#dce4c8"
+  },
+  "contact": {
+    "email": "hola@example.com",
+    "website": "https://example.com",
+    "order_greeting": "Hola {name}, mi pedido es {number}."
+  },
+  "social": [],
+  "channels": [],
+  "order_links": {},
+  "ticker": ["MENÚ DEL DÍA"],
+  "footer_places": "Ciudad Demo",
+  "footer_line": "Ejemplo local. Nada se publica solo.",
+  "database_file": "casa-demo.sqlite3",
+  "orders_export": "casa-demo-orders.csv",
+  "demo_email_domain": "demo.casa-demo.local",
+  "credentials_heading": "CASA DEMO · SOLO DEMOSTRACIÓN",
+  "currency": "MXN",
+  "locale": "es-MX",
+  "timezone": "America/Cancun"
+}

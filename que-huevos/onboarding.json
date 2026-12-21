@@ -1,0 +1,27 @@
+{
+  "schema_version": "onboarding-1",
+  "client_slug": "que-huevos",
+  "phase": "F6",
+  "phases": [
+    {"id": "F0", "name": "Primer contacto y encuadre", "status": "done"},
+    {"id": "F1", "name": "Diagnóstico de presencia", "status": "done"},
+    {"id": "F2", "name": "Marca y activos", "status": "done"},
+    {"id": "F3", "name": "Sedes y operación", "status": "done"},
+    {"id": "F4", "name": "Menú: importación", "status": "done"},
+    {"id": "F5", "name": "Configuración y construcción", "status": "done"},
+    {"id": "F6", "name": "Preview y QA", "status": "in_progress"},
+    {"id": "F7", "name": "Aprobación y entrega", "status": "pending"},
+    {"id": "F8", "name": "Post-lanzamiento", "status": "pending"}
+  ],
+  "gates": {
+    "G1": {"status": "pending", "approver": "roger", "label": "Alcance, preset y contacto"},
+    "G2": {"status": "pending", "approver": "cliente", "label": "Hechos de sedes"},
+    "G3": {"status": "pending", "approver": "cliente+roger", "label": "Menú y precios"},
+    "G4": {"status": "pending", "approver": "roger", "label": "QA firmado"},
+    "G5": {"status": "pending", "approver": "cliente", "label": "Aceptación de la entrega"},
+    "G6": {"status": "pending", "approver": "roger+cliente", "label": "Publicar, dominio, pagos y mensajes"}
+  },
+  "open_questions": [],
+  "authorizations": [],
+  "artifacts": ["app/config/brand.json", "app/config/seed.json", "intake/"]
+}

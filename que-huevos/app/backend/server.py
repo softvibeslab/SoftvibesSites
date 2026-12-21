@@ -262,7 +262,7 @@ def configured_base_url(demo, port, env=None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Qué Huevos · servidor local/API')
+    parser = argparse.ArgumentParser(description='Runtime de restaurante · servidor local/API')
     parser.add_argument('--port', type=int, default=8108)
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--data-dir', default=str(Path(__file__).resolve().parents[1] / '.local'))
@@ -288,7 +288,7 @@ def main():
         parser.error(str(error))
     server = ThreadingHTTPServer((args.host, args.port), Handler)
     server.app = app
-    print(f'Qué Huevos [{app.mode}] {app.base_url}', flush=True)
+    print(f'{app.brand.get("name", "Restaurante")} [{app.mode}] {app.base_url}', flush=True)
     print('Datos privados: ' + str(data_dir), flush=True)
     if args.demo:
         print('Accesos de demostración: ' + str(data_dir / 'ACCESOS-LOCALES.txt'), flush=True)

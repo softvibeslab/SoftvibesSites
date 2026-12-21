@@ -35,7 +35,7 @@ Contrato de `project.json` versión 1.0:
 
 1. `skills/`, `workflows/`, `knowledge/`: procedimientos y conocimiento original destilado, cargado según tarea.
 2. `schemas/`, `templates/`, `registry/`: contratos y selección de bases.
-3. `starters/`: implementaciones independientes static, astro-php, node-editorial y python-cms. Cada una documenta runtime y limitaciones.
+3. `starters/`: implementaciones independientes static, astro-php, node-editorial, python-cms y gastronomy. Cada una documenta runtime y limitaciones. Gastronomy deja `brand.json`, `onboarding.json` e `intake/` para un restaurante; el motor de menú lee esa marca y no la trae escrita en el código.
 4. `modules/`: recetas y contratos de módulos opcionales; no se presentan como sistemas externos ya conectados.
 5. `adapters/`: instrucciones y empaquetado para Hermes, Codex y Claude.
 6. `scripts/`, `tests/`: generadores, exportadores, auditoría, instalación y release verificable.

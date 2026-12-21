@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Marca del intake",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 120},
+    "tagline": {"type": "string", "maxLength": 180},
+    "description": {"type": "string", "maxLength": 1000},
+    "logo": {"type": "string", "maxLength": 300},
+    "email": {"type": "string", "maxLength": 200},
+    "whatsapp": {"type": "string", "maxLength": 20},
+    "website": {"type": "string", "maxLength": 300},
+    "colors": {
+      "type": "object",
+      "additionalProperties": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}
+    }
+  }
+}

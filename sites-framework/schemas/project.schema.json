@@ -231,7 +231,8 @@
         "static",
         "astro-php",
         "node-editorial",
-        "python-cms"
+        "python-cms",
+        "gastronomy"
       ]
     },
     "modules": {

@@ -231,6 +231,70 @@ def read_content(path, source_ids):
     return rows
 
 
+ONBOARDING_PHASES = [
+    ('F0', 'Primer contacto y encuadre'),
+    ('F1', 'Diagnóstico de presencia'),
+    ('F2', 'Marca y activos'),
+    ('F3', 'Sedes y operación'),
+    ('F4', 'Menú: importación'),
+    ('F5', 'Configuración y construcción'),
+    ('F6', 'Preview y QA'),
+    ('F7', 'Aprobación y entrega'),
+    ('F8', 'Post-lanzamiento'),
+]
+ONBOARDING_GATES = {
+    'G1': ('roger', 'Alcance, preset y contacto'),
+    'G2': ('cliente', 'Hechos de sedes'),
+    'G3': ('cliente+roger', 'Menú y precios'),
+    'G4': ('roger', 'QA firmado'),
+    'G5': ('cliente', 'Aceptación de la entrega'),
+    'G6': ('roger+cliente', 'Publicar, dominio, pagos y mensajes'),
+}
+
+
+def default_onboarding(slug):
+    return {
+        'schema_version': 'onboarding-1',
+        'client_slug': slug,
+        'phase': 'F0',
+        'phases': [
+            {'id': phase_id, 'name': name, 'status': 'in_progress' if phase_id == 'F0' else 'pending'}
+            for phase_id, name in ONBOARDING_PHASES
+        ],
+        'gates': {
+            gate: {'status': 'pending', 'approver': approver, 'label': label}
+            for gate, (approver, label) in ONBOARDING_GATES.items()
+        },
+        'open_questions': [],
+        'authorizations': [],
+        'artifacts': ['brand.json', 'intake/'],
+    }
+
+
+def check_onboarding(data):
+    errors = schema_check(data, read_json(ROOT / 'schemas/onboarding.schema.json'))
+    if errors:
+        return errors
+    ids = [item['id'] for item in data['phases']]
+    expected = [phase_id for phase_id, _name in ONBOARDING_PHASES]
+    if ids != expected:
+        errors.append('onboarding.phases: se requieren F0 a F8, en ese orden y sin repetir')
+    return errors
+
+
+def check_brand_file(data):
+    if not isinstance(data, dict) or not str(data.get('name', '')).strip():
+        return ['brand.json: falta name']
+    colors = data.get('colors') or {}
+    if not isinstance(colors, dict):
+        return ['brand.json: colors debe ser un objeto']
+    errors = []
+    for key, value in colors.items():
+        if not isinstance(value, str) or not re.fullmatch(r'#[0-9a-fA-F]{6}', value):
+            errors.append(f'brand.json: color {key} inválido')
+    return errors
+
+
 def load_project(directory):
     directory = Path(directory).resolve()
     project = read_json(directory / 'project.json')
@@ -239,6 +303,14 @@ def load_project(directory):
     if errors:
         raise FrameworkError('\n'.join(errors))
     rows = read_content(directory / 'content.csv', {s['id'] for s in sources['sources']})
+    if (directory / 'brand.json').is_file():
+        errors = check_brand_file(read_json(directory / 'brand.json'))
+        if errors:
+            raise FrameworkError('\n'.join(errors))
+    if (directory / 'onboarding.json').is_file():
+        errors = check_onboarding(read_json(directory / 'onboarding.json'))
+        if errors:
+            raise FrameworkError('\n'.join(errors))
     return project, sources, rows
 
 
@@ -289,6 +361,57 @@ def render_project(directory):
     return site
 
 
+def materialize_restaurant(staging, project):
+    """Escribe marca, expediente e intake en la raíz. No copia datos de otro cliente."""
+    brand = {
+        'schema_version': 'brand-1',
+        'name': project['brand']['name'],
+        'wordmark': project['brand']['name'].upper(),
+        'slug': project['project_id'],
+        'tagline': project['brand']['tagline'],
+        'tagline_en': '',
+        'description': project['brand']['description'],
+        'kicker': project['niche'].replace('-', ' ').upper(),
+        'region': '',
+        'logo': '',
+        'theme_color': project['brand']['accent'],
+        'colors': {
+            'cream': '#f7f3e8', 'ink': '#242720', 'sun': project['brand']['accent'],
+            'orange': project['brand']['accent'], 'green': '#dce4c8',
+        },
+        'contact': {
+            'email': project['contact'].get('email', ''),
+            'whatsapp': project['contact'].get('whatsapp', ''),
+            'website': project['domain'],
+            'order_greeting': 'Hola {name}, mi pedido es {number}.',
+        },
+        'social': [], 'channels': [], 'order_links': {},
+        'ticker': [project['brand']['name']],
+        'footer_places': '',
+        'footer_line': 'Ejemplo local. Nada se publica solo.' if project['demo'] else '',
+        'database_file': project['project_id'] + '.sqlite3',
+        'orders_export': project['project_id'] + '-orders.csv',
+        'demo_email_domain': 'demo.' + project['project_id'] + '.local',
+        'credentials_heading': project['brand']['name'].upper() + ' · SOLO DEMOSTRACIÓN',
+        'currency': project['currency'],
+        'locale': project['locale'],
+        'timezone': project['timezone'],
+    }
+    write_json(staging / 'brand.json', brand)
+    write_json(staging / 'onboarding.json', default_onboarding(project['project_id']))
+    intake_dest = staging / 'intake'
+    if intake_dest.exists():
+        shutil.rmtree(intake_dest)
+    shutil.copytree(ROOT / 'starters' / 'gastronomy' / 'intake', intake_dest)
+    demo = '<p>Demostración ficticia · precios sin verificar</p>' if project['demo'] else ''
+    atomic_text(staging / 'site' / 'index.html', f'''<!doctype html>
+<html lang="{esc(project['locale'])}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>{esc(project['brand']['name'])}</title>
+<style>body{{font:18px system-ui;margin:0;background:#f7f3e8;color:#242720}}main{{max-width:720px;margin:48px auto;padding:0 20px}}h1{{font-size:48px;line-height:1.05}}</style></head>
+<body>{demo}<main><p>Restaurante</p><h1>{esc(project['brand']['name'])}</h1><p>{esc(project['brand']['tagline'])}</p>
+<p>{esc(project['brand']['description'])}</p><p>El menú entra por <code>intake/</code>. La vista previa no publica ni marca precios como verificados.</p></main></body></html>''')
+
+
 def init_project(config, output, starter=None):
     config = Path(config).resolve()
     project = read_json(config)
@@ -336,9 +459,15 @@ def init_project(config, output, starter=None):
                 if not shutil.which('node'):
                     raise FrameworkError('Node requerido para configurar Astro; consultar doctor')
                 subprocess.run(['node', str(configure), '--config', str(staging / 'project.json')], cwd=staging / 'site', check=True, capture_output=True, text=True)
+        if project['starter'] == 'gastronomy':
+            materialize_restaurant(staging, project)
+            load_project(staging)
         (staging / 'docs').mkdir()
         write_json(staging / 'docs/selection.json', {'starter': project['starter'], 'niche': project['niche'], 'origin': 'neutral-framework', 'demo': project['demo'], 'external_actions_authorized': False})
-        (staging / 'README.md').write_text('# ' + project['brand']['name'] + '\n\nProyecto generado desde Sites Framework.\n\n- Edita project.json, sources.json y content.csv.\n- Valida desde el framework con `python3 scripts/framework.py validate RUTA_PROYECTO`.\n- Static: `python3 -m http.server 8080 --directory site`. Los CMS tienen README dentro de site/.\n- El diagnóstico no debe contener datos privados. Las acciones externas necesitan autorización explícita.\n', encoding='utf-8')
+        extra = ''
+        if project['starter'] == 'gastronomy':
+            extra = '- Restaurante: edita brand.json, onboarding.json e intake/. site/README.md explica el motor.\n- El dry-run del menú no escribe. Publicar o importar exige autorización.\n'
+        (staging / 'README.md').write_text('# ' + project['brand']['name'] + '\n\nProyecto generado desde Sites Framework.\n\n- Edita project.json, sources.json y content.csv.\n' + extra + '- Valida desde el framework con `python3 scripts/framework.py validate RUTA_PROYECTO`.\n- Static: `python3 -m http.server 8080 --directory site`. Los CMS tienen README dentro de site/.\n- El diagnóstico no debe contener datos privados. Las acciones externas necesitan autorización explícita.\n', encoding='utf-8')
         staging.rename(target)
     except Exception:
         shutil.rmtree(staging, ignore_errors=True)
@@ -527,6 +656,10 @@ def pack(output, root=ROOT):
     return target
 
 
+def starter_ids():
+    return [item['id'] for item in read_json(ROOT / 'registry/catalog.json')['starters']]
+
+
 def doctor():
     return {'python': sys.version.split()[0], 'core_ready': sys.version_info >= (3, 11), 'optional_tools': {name: bool(shutil.which(name)) for name in ['node', 'npm', 'php', 'git', 'hermes']}, 'note': 'El núcleo requiere Python 3.11+. Cada starter documenta requisitos propios; detectar un ejecutable no confirma una conexión o sesión.'}
 
@@ -536,7 +669,7 @@ def main(argv=None):
     sub = parser.add_subparsers(dest='command', required=True)
     sub.add_parser('doctor')
     sub.add_parser('list')
-    p = sub.add_parser('init'); p.add_argument('--config', required=True); p.add_argument('--output', required=True); p.add_argument('--starter', choices=['static', 'astro-php', 'node-editorial', 'python-cms'])
+    p = sub.add_parser('init'); p.add_argument('--config', required=True); p.add_argument('--output', required=True); p.add_argument('--starter', choices=starter_ids())
     for name in ('validate', 'render'):
         p = sub.add_parser(name); p.add_argument('project')
     p = sub.add_parser('matrix'); p.add_argument('project'); p.add_argument('--format', choices=['csv', 'xlsx', 'html'], required=True)

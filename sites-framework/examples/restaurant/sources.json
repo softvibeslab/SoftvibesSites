@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "src-demo",
+      "title": "Fuente ficticia del restaurante de ejemplo",
+      "url": "https://example.com",
+      "consulted_at": "2026-12-14",
+      "status": "demo",
+      "notes": "No es investigación de un negocio real ni evidencia comercial."
+    }
+  ]
+}

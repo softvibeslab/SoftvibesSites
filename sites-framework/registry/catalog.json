@@ -60,6 +60,21 @@
       "checks": [
         "README.md del starter"
       ]
+    },
+    {
+      "id": "gastronomy",
+      "status": "implemented",
+      "runtime": "Python 3.11+; el motor de menú vive en el runtime de restaurante y lee brand.json",
+      "niches": [
+        "gastronomy",
+        "restaurant",
+        "artisan-food"
+      ],
+      "path": "starters/gastronomy",
+      "checks": [
+        "tests/test_onboarding.py",
+        "README.md del starter"
+      ]
     }
   ],
   "module_status": "Los módulos en modules/ son recetas con criterios de aceptación; no incluyen servicios externos conectados.",
