@@ -1,0 +1,56 @@
+{
+  "observed_at": "2026-12-14",
+  "timezone": "America/Cancun",
+  "scope": "Rediseño solicitado; restaurante Playa y extensión de marca, sin acciones en canales externos.",
+  "google": {
+    "rating": 4.5,
+    "reviews": 1785,
+    "capture": "CUA native Chrome, ficha y panel de reseñas visibles",
+    "place_data_id": "0x8f4e432a92d636c7:0xf20ce7d973712874",
+    "sample": "10 reseñas visibles bajo Más relevantes; muestra no representativa",
+    "themes": [
+      "Burrito, chilaquiles, café, ambiente y atención reciben elogios en la muestra.",
+      "También se mencionan precio elevado, irregularidad de producto y esperas."
+    ],
+    "relative_dates": "No convertidas en fechas exactas."
+  },
+  "tripadvisor": {
+    "rating": 4.2,
+    "reviews": 136,
+    "selected": "ManxMannReview, febrero 2026, resumen sobre visitas repetidas y chilaquiles",
+    "excluded": "Reseña sobre Tulum dentro de la ficha de Playa",
+    "limitations": "Fragmentos pueden estar traducidos automáticamente. El sitio no reproduce citas literales."
+  },
+  "rappi": {
+    "store_id": 1923210872,
+    "branch": "playa",
+    "visible_rating": 4.9,
+    "visible_reviews": 194,
+    "rating_published": false,
+    "menu_images_found": 58,
+    "images_downloaded": 26,
+    "images_public": 21,
+    "mapped_menu_products": 17,
+    "excluded_reference_image_ids": [
+      1821172,
+      23666825,
+      1821173,
+      1821357,
+      1821143
+    ],
+    "availability_observed": "No disponible en la sesión consultada; no se infiere cierre permanente.",
+    "prices": "Se conservan los precios PDF; no se importan promociones ni importes Rappi.",
+    "capture": "Página pública guardada desde Chrome; se conserva solo metadata de producto e imágenes, no la sesión del navegador."
+  },
+  "uber_eats": {
+    "result": "not_verified",
+    "reason": "Resultados por marca y ciudad no identificaron una ficha inequívoca; no se añade enlace de compra ficticio."
+  },
+  "decisions": [
+    "Logo oficial; negro, blanco y yema. Verde palma como extensión de la ambientación documentada.",
+    "Fotos del catálogo de Playa vinculadas por ID y sede; imágenes referenciales fuera del sitio.",
+    "Tres resúmenes de reseñas con autor, plataforma, enlace y fecha de consulta; una opinión mixta conservada.",
+    "FAQ resuelve ubicación, horarios, dieta/alergias, diferencia por sede y canal de pedido.",
+    "Botones de compra real redirigen a Rappi y WhatsApp; carrito propio permanece demo."
+  ]
+}

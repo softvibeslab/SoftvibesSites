@@ -8,7 +8,9 @@
   "description": "Qué Huevos: desayunos, lunch y café en Playa del Carmen y Tulum. Demostración de menú por sede y licencias de uso de marca.",
   "kicker": "BREAKFAST · LUNCH · CAFÉ",
   "region": "Riviera Maya",
-  "logo": "/assets/egg.svg",
+  "logo": "/assets/img/logo.jpg",
+  "footer_logo": "/assets/egg.svg",
+  "venue_experience": true,
   "theme_color": "#ffb331",
   "colors": {
     "cream": "#f7f3e8",
@@ -63,7 +65,7 @@
       {"url": "https://rappi.app.link/Que_Huevos", "label_es": "Rappi", "label_en": "Rappi", "event": "official_order_click", "channel": "rappi"}
     ],
     "tulum": [
-      {"url": "https://quehuevostulum.com.mx/", "label_es": "Sitio oficial Tulum", "label_en": "Official Tulum site", "event": "official_order_click", "channel": "local"}
+      {"url": "https://www.rappi.com.mx/restaurantes/1930419602-que-huevos", "label_es": "Rappi · Tulum", "label_en": "Rappi · Tulum", "event": "official_order_click", "channel": "rappi"}
     ]
   },
   "ticker": ["HUEVOS A TU MANERA", "COFFEE TIME", "CARIBBEAN MORNINGS", "GOOD VIBES"],

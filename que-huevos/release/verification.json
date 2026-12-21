@@ -1,9 +1,9 @@
 {
   "zip": "que-huevos-piloto-2026-12-14.zip",
   "date": "2026-12-14",
-  "sha256": "4bd9af7e9970aab327351b5255efb4b6064d0c0894d4bd9e3f7a2077d26c8020",
-  "bytes": 7844814,
-  "files": 157,
+  "sha256": "d1a92ef49b82fedd0227334c4b694fc26686f8561ba1b0fe3870bc0c710798fb",
+  "bytes": 20066988,
+  "files": 349,
   "crc": "passed",
   "manifest_hashes": "passed",
   "clean_extraction": {
@@ -11,17 +11,19 @@
     "products": 102,
     "orders": 0,
     "license_leads": 0,
-    "media": 2
+    "media": 36
   },
   "content_check": {
     "products": 102,
     "branches": 2,
-    "sources": 13,
+    "sources": 28,
     "specs": 10,
+    "public_menu_photos": 21,
+    "venue_gallery_photos": 9,
     "artifact_families": 33,
     "editorial_rows": 16,
     "pdf_decks": 3,
-    "portal_links_checked": 109,
+    "portal_links_checked": 195,
     "status": "passed"
   },
   "excluded": [

@@ -95,7 +95,8 @@ class RuntimeOnboardingTests(unittest.TestCase):
     def test_brand_comes_from_configuration(self):
         self.assertEqual(self.app.brand['name'], 'Qué Huevos')
         self.assertEqual(self.app.brand['colors']['sun'], '#ffb331')
-        self.assertEqual(self.app.brand['logo'], '/assets/egg.svg')
+        self.assertEqual(self.app.brand['logo'], '/assets/img/logo.jpg')
+        self.assertTrue(self.app.brand['venue_experience'])
         self.assertTrue(str(self.app.storage.path).endswith('que-huevos.sqlite3'))
         data = self.owner.call('GET', '/bootstrap').body
         self.assertEqual(data['brand']['name'], 'Qué Huevos')

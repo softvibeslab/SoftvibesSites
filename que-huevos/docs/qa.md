@@ -39,3 +39,16 @@ Revisar los recorridos, resolver [el cuestionario](../entregables/cuestionario-v
 ## Preparación para publicación
 
 La suite incorpora el informe público y la protección de ZIP frente a visitantes y cuentas cliente. QR regenerados para https://quehuevos.softvibes.art. Despliegue y DNS se registran por separado en docs/10-despliegue.md; no se confunde el estado local con disponibilidad pública.
+
+## Actualización de marca del 14-dic-2026
+
+- 42 pruebas Python aprobadas (16.107 s), ejecutadas con permisos de loopback. El primer intento en sandbox bloqueó seis pruebas HTTP al abrir puertos; al permitir loopback pasaron todas.
+- Comprobaciones Node aprobadas: aislamiento de fotos por sede, 17 correspondencias, exclusión de cinco imágenes referenciales, búsqueda por acentos/idioma, filtro visual, conservación de precios y render ES/EN con título CMS escapado.
+- HTML de portada ES/EN comprobado: etiquetas equilibradas. Manifiestos, archivos y hashes: correctos. 113 enlaces internos del centro de entrega comprobados.
+- Las 26 imágenes se inspeccionaron visualmente; 21 se incorporan y cinco rotuladas como referenciales quedan fuera de la web.
+- Fuentes oficiales, Google y Rappi se observaron directamente en Chrome. **La revisión visual del rediseño renderizado quedó bloqueada por fallos del servicio de navegador** (`browser access host unavailable` y continuación expirada). No se atribuyen al rediseño las pruebas visuales de la versión anterior.
+- Se implementaron reglas responsive hasta 320 px y reduced-motion; queda pendiente comprobar visualmente esos tamaños, teclado y lectores de pantalla con el nuevo diseño. No hay medición Lighthouse/Core Web Vitals de esta versión.
+
+Las verificaciones de publicación y HTTP de esta actualización se registran en `registry/brand-refresh-verification.json`.
+
+La actualización respondió correctamente en 37 comprobaciones HTTPS: rutas públicas, recursos y hashes de las 21 fotos, catálogos 45/57, documentación privada denegada sin sesión y fuentes internas inaccesibles. Se conservaron los datos de ejecución; integridad SQLite correcta. Evidencia: `registry/brand-refresh-https.json`.

@@ -1,0 +1,246 @@
+{
+  "release": "20261214-05",
+  "origin": "https://quehuevos.softvibes.art",
+  "tls": "verified using normal DNS and hostname validation",
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1275,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/menu/",
+      "status": 200,
+      "bytes": 1275,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/licencias/",
+      "status": 200,
+      "bytes": 1275,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/informe/",
+      "status": 200,
+      "bytes": 10550,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/assets/app.js",
+      "status": 200,
+      "bytes": 38756,
+      "type": "text/javascript; charset=utf-8",
+      "sha256": "4056db54ff6ddb49bde7d514d28c38e869cfa657f4a755e50eb37fcd7e37a815"
+    },
+    {
+      "path": "/assets/tropical.css",
+      "status": 200,
+      "bytes": 19038,
+      "type": "text/css; charset=utf-8",
+      "sha256": "67f914161386db79a1e1196f88be89213aa94253b69fe1ccedb9ecd5637f1f0a"
+    },
+    {
+      "path": "/assets/brand-data.js",
+      "status": 200,
+      "bytes": 8457,
+      "type": "text/javascript; charset=utf-8",
+      "sha256": "d36d98046f6315faae1b1f84bcaa5826e1c4859f3a203f2fae1c87eedcc6bba8"
+    },
+    {
+      "path": "/assets/brand-content.js",
+      "status": 200,
+      "bytes": 866,
+      "type": "text/javascript; charset=utf-8",
+      "sha256": "32348b6dbd62f68e7cb3559ffd75b125e5f29edf4aeaa64323d317aca930ca05"
+    },
+    {
+      "path": "/assets/brand-sections.js",
+      "status": 200,
+      "bytes": 16585,
+      "type": "text/javascript; charset=utf-8",
+      "sha256": "a43867265453c5ff191610c96d7cdd2b999efa9b64240fb8e5a42e6737559a25"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821294.webp",
+      "status": 200,
+      "bytes": 110446,
+      "type": "image/webp",
+      "sha256": "28285e1bb1b936f44bfd90098783ce89ac2e4a96c9adf5c284abd1e42bfed4a6"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821326.webp",
+      "status": 200,
+      "bytes": 65618,
+      "type": "image/webp",
+      "sha256": "2a9807a46de0edeaa36c8ea045f6655e876f67d482b68ae1544fbee6712c5e1c"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821140.webp",
+      "status": 200,
+      "bytes": 78612,
+      "type": "image/webp",
+      "sha256": "9804173a4304d4f006512235a292abaac9ff2e82453f505e14100f9e82fa7494"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821342.webp",
+      "status": 200,
+      "bytes": 76574,
+      "type": "image/webp",
+      "sha256": "8b6702fffbcdc0541d1c16f95932398c40732c34f5c1efc7a4a6cf63ce4f2243"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821153.webp",
+      "status": 200,
+      "bytes": 83176,
+      "type": "image/webp",
+      "sha256": "a1440879202d0bc465c444d76adb041c261e39191f8dee4fce398fba177bd44e"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821230.webp",
+      "status": 200,
+      "bytes": 99950,
+      "type": "image/webp",
+      "sha256": "1d6e550e27515100a0f17c68fc139f54918348315df7c39e55c80f4626d21fc8"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821213.webp",
+      "status": 200,
+      "bytes": 88892,
+      "type": "image/webp",
+      "sha256": "53b77e0dcc6fb484e6e07260db74300d3fb7ec53928c3c27404d29b116325377"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821276.webp",
+      "status": 200,
+      "bytes": 67118,
+      "type": "image/webp",
+      "sha256": "4942f0b07a7abcad6afb8ae2f07f4e8b33c36c27ef2aee3175cb2db554701c8b"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821214.webp",
+      "status": 200,
+      "bytes": 83990,
+      "type": "image/webp",
+      "sha256": "312c31a5fb339ecdd39164a5ffbdec43621cac58f7ec3cdc6fff693371670639"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821356.webp",
+      "status": 200,
+      "bytes": 90314,
+      "type": "image/webp",
+      "sha256": "9fbcdbed678c025b9b0020fa46d539c7fa25a0a2445578d41896a5fecd812042"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821216.webp",
+      "status": 200,
+      "bytes": 35460,
+      "type": "image/webp",
+      "sha256": "a7031b10809bbf8fc1eb706ad30c091fab6438e7e1ad0d03386b8cd11dde86c4"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821154.webp",
+      "status": 200,
+      "bytes": 59602,
+      "type": "image/webp",
+      "sha256": "328778fa80e74f8ff6b37fec2a466f82e18de0e5d8c0a905e576c55c4329e022"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821151.webp",
+      "status": 200,
+      "bytes": 47066,
+      "type": "image/webp",
+      "sha256": "d47717c7bb42980b6c85455701f88c4d79d8e286c7df3b0567a001bfa38b1c56"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821235.webp",
+      "status": 200,
+      "bytes": 60578,
+      "type": "image/webp",
+      "sha256": "4d78515d9f1c2bed0ddd747024e3a36c4db96ab01402a16bcce64bb5f7408ee6"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821161.webp",
+      "status": 200,
+      "bytes": 82850,
+      "type": "image/webp",
+      "sha256": "189d86b87c78990aa145b003eedf87dd13ab8e2fb6cb9e7af29e0257294b7d0f"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821282.webp",
+      "status": 200,
+      "bytes": 62104,
+      "type": "image/webp",
+      "sha256": "577f0cbe850857612a94aaaf8221779083c1883c0a4ad22d14be3b6371bc37af"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821221.webp",
+      "status": 200,
+      "bytes": 43966,
+      "type": "image/webp",
+      "sha256": "fe313fc7fb2e4ee4b90d88c15225d2720e5b8911129a83139617980c336c02a1"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821340.webp",
+      "status": 200,
+      "bytes": 152182,
+      "type": "image/webp",
+      "sha256": "2a52c1908688c61a0d927a8b735576fe16368e16e4f5d629c2b1374cddedd7f9"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821184.webp",
+      "status": 200,
+      "bytes": 50352,
+      "type": "image/webp",
+      "sha256": "03ee485c1d2f49196e0cff862a0837f4c4fb03aae92445eecd47296b7f68de29"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821178.webp",
+      "status": 200,
+      "bytes": 45300,
+      "type": "image/webp",
+      "sha256": "7179d21793f459747e4f7c76019abe62da053f31db88ec99b9a7e9484266686a"
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821334.webp",
+      "status": 200,
+      "bytes": 83904,
+      "type": "image/webp",
+      "sha256": "7ee34ef80c45543b5bffdf6a1ec72a117ffa55a6a9ab13eedac15509f8790f06"
+    },
+    {
+      "path": "/api/v1/bootstrap?branch_id=playa",
+      "status": 200,
+      "products": 45,
+      "branch_isolation": true
+    },
+    {
+      "path": "/api/v1/bootstrap?branch_id=tulum",
+      "status": 200,
+      "products": 57,
+      "branch_isolation": true
+    },
+    {
+      "path": "/entrega/",
+      "status": 401
+    },
+    {
+      "path": "/entrega/paquetes/que-huevos-piloto-2026-12-14.zip",
+      "status": 401
+    },
+    {
+      "path": "/research/refresh-evidence.json",
+      "status": 404
+    },
+    {
+      "path": "/app/.local/ACCESOS-LOCALES.txt",
+      "status": 404
+    },
+    {
+      "path": "/assets/img/menu/rappi-1821172.webp",
+      "status": 404
+    }
+  ],
+  "status": "passed"
+}
